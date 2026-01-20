@@ -1,0 +1,135 @@
+
+g++ -g program.cpp -o program
+
+gdb program
+gdb program core
+gdb --args program arg1 arg2
+gdb --tui program
+
+====================================
+help
+help <command>
+info
+quit
+
+----
+start
+
+step  =  s
+next  =  n
+continue  =  c
+
+break  =  b
+break <function name | filename:line | memory address>
+
+catch throw
+
+info break  =  info breakpoints
+delete
+delete <breakpoint #>
+
+----
+where  =  info stack  =  backtrace
+
+frame
+info frame
+
+up
+down
+frame <level>
+
+----
+list
+list <start_line,end_line>
+info source
+
+----
+print  =  p
+print <var>
+print (<type>)<var>
+print &<var>
+print *<addr>
+print {<type>}<addr>
+print <obj>.<member>
+whatis <var>
+info locals
+
+disable pretty-printer
+
+set var <var>=<val>
+set *<addr>=<val>
+set {<type>}<addr>=<val>
+
+watch
+info watch
+delete <watch #>
+
+display <var>
+undisplay <display #>
+
+----
+x - examine
+x <addr>
+x &<var>
+count: <number>
+format: o, x, d, u, t, f, a, i, c, s, z
+size: b, h, w, g
+
+----
+disas  =  disassemble
+disas /s
+disas /r
+disas /sr
+
+show disassembly-flavor
+set disassembly-flavor intel
+
+stepi  =  si
+nexti  =  ni
+
+info reg  =  info reg general  =  info registers
+info reg all  =  info all-registers
+info reg <group>
+info reg $<reg>
+print $<reg>
+
+set $<reg>=<val>
+
+maintenance print reggroups
+
+----
+info threads
+thread <id>
+thread apply all <command>
+
+----
+info sharedlibrary
+
+----
+layout src
+layout regs
+layout asm
+layout split
+tui disable
+
+info win
+focus <name>
+
+====================================
+gdbgui
+https://www.gdbgui.com/
+
+
+==========================================================================================
+vscode debugging:
+continue   - continue
+step over  - next
+step into  - step
+step out   - finish
+
+----
+-exec <gdb command>
+-exec !<cmd command>
+
+`<gdb command>
+`!<cmd command>

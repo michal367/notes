@@ -1,0 +1,295 @@
+
+CRT - Cathode-Ray Tube
+PDP - Plasma Display Panel
+LCD - Liquid Crystal Display
+OLED - Organic Light-Emitting Diode
+
+LCD:
+TN - Twisted Nematic
+VA - Vertical Alignment
+IPS - In-Plane Switching
+
+LCD QLED - Quantum-dot LED
+
+WOLED - White OLED
+QD-OLED - Quantum-dot OLED
+
+AMOLED - Active-Matrix OLED
+
+TODO: TFT LCD
+
+----
+LCD backlights:
+CCFL - Cold Cathode Fluorescent Lamp
+LED - Light-Emitting Diode
+
+LCD QLED backlights:
+LED
+MiniLED
+
+OLED doesn't have backlight
+
+LCD TV - LCD TV with CCFL backlight
+LED TV - LCD TV with LED backlight
+
+----
+backlight bleeding
+IPS glow
+VA clouding
+image persistence/retention
+
+----
+response time
+input lag != response time
+
+ghosting - smużenie
+inverse ghosting
+
+overshoot
+undershoot
+
+TODO: GtG, MPRT
+TODO: backlight strobing (podświetlenie stroboskopowe), BFI - black frame insertion
+
+----
+TODO: kontrast statyczny
+
+====================================
+aspect ratios:
+4:3  - standard, fullscreen
+16:9 - widescreen
+21:9 - ultrawide
+32:9 - superwide
+
+----
+widescreen resolutions:
+HD     - 1280 x  720
+FHD    - 1920 x 1080
+QHD    - 2560 x 1440
+4K UHD - 3840 x 2160
+8K UHD - 7680 x 4320
+
+TODO: progressive vs interlaced (e.g. 1080p, 1080i)
+
+----
+recommended monitor sizes:
+FHD - 24" ( 92 ppi)
+QHD - 27" (109 ppi)
+4K  - 32" (138 ppi)
+
+====================================
+refresh rate (examples: 60Hz, 144Hz, 165Hz, 240Hz)
+
+fixed refresh rate
+variable refresh rate (VRR)
+
+----
+VSync - vertical synchronization (synchronizacja pionowa)
+G-Sync (by NVIDIA)
+FreeSync (by AMD)
+Adaptive-Sync (by VESA)
+other: Adaptive VSync (by NVIDIA), Fast Sync (by NVIDIA), Enhanced Sync (by AMD)
+
+double buffering or triple buffering
+
+screen tearing
+stuttering
+judder (type of stutter in fixed-framerate videos, e.g. 24fps movie on 60Hz display)
+
+vertical synchronization prevents screen tearing but increases input lag
+
+====================================
+SDR - Standard Dynamic Range
+HDR - High Dynamic Range
+https://displayhdr.org/
+
+formats:
+HDR10
+HDR10+
+Dolby Vision
+
+----
+FRC - Frame Rate Control / temporal dithering
+
+====================================
+analog interfaces:
+composite video (1 cable (yellow) for video transmission)
+component video (3 cables (green, blue, red) for video transmission - YPbPr)
+S-Video - separate video
+SCART - Syndicat des Constructeurs d'Appareils Radiorécepteurs et Téléviseurs (Radio and Television Receiver Manufacturers' Association)
+VGA - Video Graphics Array
+
+composite video and component video cables usually also include two additional audio cables - white (left channel) and red (right channel)
+
+----
+digital interfaces:
+DVI - Digital Visual Interface
+SDI - Serial Digital Interface
+HDMI - High Definition Multimedia Interface
+DP - DisplayPort
+
+----
+DSC - Display Stream Compression
+
+----
+https://www.tripplite.com/products/hdmi-cable-types
+https://www.tripplite.com/products/displayport-cable-types
+https://linustechtips.com/topic/729232-guide-to-display-cables-adapters-v2/
+
+----
+DisplayLink
+
+====================================
+capture device > file format > application > operating system > graphics card driver > graphics card > interface/interconnect > display electronics > display panel
+
+https://tftcentral.co.uk/articles/pointers_gamut
+
+----
+video capture card - karta przechwytująca video
+
+standalone encoding
+pass through
+
+
+==========================================================================================
+color models:
+RGB
+RYB
+CMYK
+HSL and HSV
+
+----
+RGB - red, green, blue
+RYB - red, yellow, blue
+CMYK - cyan, magenta, yellow, black
+
+C=W-R;  M=W-G;  Y=W-B
+
+modele addytywne: RGB
+modele subtraktywne: RYB, CMYK
+
+----
+HSL - hue, saturation, lightness
+
+HSV - hue, saturation, value
+HSB - hue, saturation, brightness
+HSV = HSB
+
+hue - odcień
+saturation - nasycenie
+lightness - jasność
+value/brightness - wartość/jasność
+
+====================================
+color spaces:
+CIE 1931, CIEXYZ
+CIE 1976, CIELUV
+CIELab
+
+white point
+purple line / purple boundary
+spectral locus
+Planckian locus / black body locus
+
+----
+color gamuts:
+sRGB
+DCI-P3
+Adobe RGB
+Rec. 709 / BT.709
+Rec. 2020 / BT.2020
+Pointer's gamut
+
+Rec. - Recommendation
+BT - Broadcasting service (television)
+
+WCG - Wide Color Gamut (any color gamut larger than sRGB)
+
+3 primaries (RGB)
+
+----
+ICC profile
+ICC - International Color Consortium
+
+----
+Delta-E - color difference
+
+====================================
+Y'BR, YBR - luma (Y' or Y) and two chrominance planes: B (blue) and R (red)
+
+YCbCr (C - chroma) is used in digital systems
+YPbPr (P - phase) is used in analog systems
+YUV is original model used in PAL
+
+Y', Y - luma (brightness)
+C - chroma (color)
+
+----
+chroma sampling (no subsampling):
+4:4:4   bpp = 8 * 12/4 = 24    12/12 = 100%
+
+chroma subsampling:
+4:2:2   bpp = 8 *  8/4 = 16     8/12 = 66.67%
+4:2:0   bpp = 8 *  6/4 = 12     6/12 = 50%
+4:1:1   bpp = 8 *  6/4 = 12     6/12 = 50%
+4:1:0   bpp = 8 *  5/4 = 10     5/12 = 41.67%
+
+bpp - bits per pixel (average value in this context)
+
+frame_size = width * height * bpp
+
+----
+TODO: NTSC, PAL, SECAM
+
+====================================
+barwy chromatyczne/kolorowe
+barwy achromatyczne/neutralne (biały, czarny, szary)
+
+tint (dodanie białego)
+tone (dodanie szarego)
+shade (dodanie czarnego)
+
+====================================
+color depth / bit depth
+
+bpp - bits per pixel (e.g. 24 bpp)
+bpc - bits per color/channel/component (e.g. 8 bpc)
+
+----
+TODO: Full RGB (0-255), Limited RGB (16-235)
+
+====================================
+TODO: gamma / gamma correction
+
+
+==========================================================================================
+TODO: formaty plików video i zdjęć
+TODO: ffmpeg
+
+
+==========================================================================================
+TODO: światło
+
+----
+wielkości w fotometrii:
+Iv - [cd] (kandela) - światłość (luminous intensity)
+Φv - [lm] (lumen) - strumień świetlny / moc świetlna (luminous flux / luminous power)
+Ev - [lx] (luks) - natężenie światła (illuminance)
+Lv - [nt] (nit) - luminancja (luminance)
+
+[cd] = [lm / sr]
+[lm] = [cd * sr]
+[lx] = [lm / m^2]
+[nt] = [cd / m^2]
+
+luminous flux [lm] is not distance-dependent and not direction-dependent (source-based)
+luminous intensity [cd] and luminance [nt] are not distance-dependent but are direction-dependent
+illuminance [lx] is distance-dependent and direction-dependent (observer-based)
+
+illuminance [lx] follows the inverse-square law
+
+
+==========================================================================================
+ctrl + alt + g  - nakładka GeForce Experience
+alt + r         - nakładka wydajności
+win + g         - nakładka Game Bar

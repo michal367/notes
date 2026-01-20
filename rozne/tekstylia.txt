@@ -1,0 +1,248 @@
+
+włókna naturalne roślinne (celulozowe): bawełna, len, konopia, juta, sizal, abaka
+włókna naturalne zwierzęce (białkowe): wełna, jedwab
+włókna naturalne mineralne: azbest
+włókna sztuczne celulozowe (rayon): wiskoza, modal, lyocell/tencel, acetat, włókno bambusowe, cupro/cupra
+włókna syntetyczne: poliester, poliamid/nylon, poliuretan, spandex/elastan/lycra, akryl/poliakryl, polipropylen, mikrofibra/mikrowłókno, outlast
+
+włókna roślinne pozyskuje się z różnych części roślin – nasion (bawełna), łodyg (len, konopie, juta, ramia), liści (sizal) lub owoców (włókna kokosowe)
+
+rodzaje wełny: owcza, wielbłądzia, lam, kozia (moher, kaszmir), królicza (angora)
+
+----
+tkanina (np. płótno, diagonal, perkal, satyna, frotte, flanela, kora, batyst, tiul, zefir, adamaszek, sztruks)
+dzianina (np. jersey/dżersej, polar, welur)
+włóknina (np. filc, flizelina)
+
+tkanie
+dzianie (np. dzierganie, szydełkowanie)
+
+----
+nie trzeba prasować: jersey, frotte, satyna bawełniana, flanela, kora, poliester
+
+----
+obszycie (np. przędzą/overlock, lamówką, z podwinięciem)
+
+haft
+nadruk
+naszywka
+
+====================================
+TODO: skóry
+
+====================================
+zamek błyskawiczny
+
+suwak bez blokady (non-locking slider)
+suwak z blokadą (locking slider): automatic lock, semi-automatic lock
+
+====================================
+ściągacz
+
+szlufka
+
+----
+kołnierz/kołnierzyk
+karczek
+gors/przód
+plecy/tył
+plisa/listwa guzikowa
+rękaw
+mankiet
+
+====================================
+metka (label, care label)
+etykieta (tag, hangtag)
+
+----
+symbole na metce:
+pranie - miska z wodą
+wybielanie - trójkąt
+suszenie - kwadrat
+prasowanie - żelazko
+czyszczenie profesjonalne - kółko
+
+====================================
+odzież funkcjonalna/funkcyjna (np. sportowa, termoaktywna, przeciwdeszczowa, trudnopalna, antystatyczna)
+
+----
+warstwa podstawowa (np. bielizna termoaktywna)
+warstwa ocieplająca (np. polar)
+warstwa zewnętrzna (np. kurtka hardshell)
+
+
+==========================================================================================
+przybory krawieckie:
+miarka krawiecka
+nożyczki krawieckie
+obcinaczki do nitek
+prujka
+igły
+szpilki
+agrafki
+naparstek
+pisak krawiecki, kreda krawiecka, mydełko krawieckie
+
+----
+TODO: maszyny krawieckie
+
+
+==========================================================================================
+meble tapicerowane
+
+sofa - nierozkładane
+kanapa - rozkładane siedzisko i ew. oparcie
+wersalka - rozkładane oparcie z siedziskiem (oparcie i siedzisko są złączone)
+tapczan - nierozkładane z pojemnikiem na pościel
+amerykanka - rozkładany fotel
+szezlong - długi fotel
+rekamiera - szezlong z dwoma oparciami wzdłuż krótszych boków
+
+https://www.domiporta.pl/informacje/a/wersalka-tapczan-kanapa-to-nie-to-samo-zobacz-dlaczego-popelniales-blad-2768
+
+----
+siedzisko
+oparcie
+podłokietniki, poręcze
+
+obicie
+
+====================================
+łóżko ramowe (drewniane, metalowe, tapicerowane)
+łóżko kontynentalne
+
+łóżko piętrowe
+łóżko chowane w szafie / półkotapczan
+
+----
+wezgłowie/zagłówek
+pojemnik na pościel
+
+----
+standardowe wymiary materaca łóżka jednoosobowego: 80-120cm x 200cm
+standardowe wymiary materaca łóżka dwuosobowego:  140-200cm x 200cm
+queen size: 160cm x 200cm
+king size:  180cm x 200cm
+super king size: 200cm x 200cm
+
+queen size, king size i super king size mają różne wymiary w zależności od kraju
+
+====================================
+TODO: materac
+
+materac nawierzchniowy/nakładkowy/wyrównujący / topper
+
+materac składany / z-bed
+TODO: futon + mata tatami
+
+pokrowiec
+ochraniacz na materac
+ochraniacz pod materac
+
+----
+posłanie:
+kołdra
+poduszka
+pościel/poszwa/poszewka
+prześcieradło
+koc
+narzuta/kapa
+materac
+
+wypełnienie/wsad
+poszycie
+
+naturalne wypełnienia kołdry i poduszki: puch, pierze, wełna, jedwab, włókno bambusowe
+syntetyczne wypełnienia kołdry i poduszki: włókno poliestrowe, włókno silikonowe
+inne wypełnienia poduszki: pianka, lateks, łuski gryki, łuski orkiszu, łuski prosa
+
+kołdra całoroczna, letnia lub zimowa
+kołdra spinana / podwójna / duo / 4 pory roku
+pierzyna - kołdra z pierza
+kołdra antyalergiczna
+kołdra obciążeniowa
+
+jasiek - mała poduszka
+poduszka antyalergiczna
+poduszka ortopedyczna
+poduszka chłodząca
+poduszka podróżna/turystyczna
+
+pościel na zamek, guziki, zakładkę lub troki
+
+prześcieradło płaskie/tradycyjne lub z gumką
+gumka na rogach, dwóch bokach lub całym obwodzie
+klipsy do prześcieradła
+prześcieradło nieprzemakalne
+prześcieradło i ochraniacz 2w1
+
+pled - gruby koc
+
+----
+https://astore.pl/Jak-wybrac-rozmiar-koldry-Wymiary-poscieli-rozmiary-poduszek-przescieradel-blog-pol-1493897945.html
+
+
+==========================================================================================
+budowa dywanu:
+runo - warstwa wierzchnia
+osnowa i wątek - warstwa nośna
+podkład (opcjonalnie)
+
+----
+czyszczenie dywanów, wykładzin i tapicerek:
+na sucho
+metoda szamponowania/pianowa
+metoda parowa
+metoda ekstrakcyjna
+metoda kapsułkowania/enkapsulacji
+na wskroś (tylko dywany)
+
+
+==========================================================================================
+karnisz
+szyna sufitowa
+
+kółka, ślizgi, rolki
+żabki, agrafki
+przelotki
+tunel, szelki, troki
+
+----
+przesłony okienne:
+firanki
+zasłony
+rolety
+żaluzje
+
+rolety:
+gładkie
+plisowane / plisy
+dzień-noc / duo
+rzymskie / romanetki
+austriackie
+weneckie
+festonowe / kaskadowe
+
+żaluzje:
+poziome / weneckie
+pionowe / verticale
+panelowe / panel track
+
+przesłony blackout/zaciemniające
+
+story - rolety układające się w poziome fałdy przy podnoszeniu (np. rzymskie, austriackie, weneckie, festonowe)
+
+lambrekin
+zazdrostka
+
+----
+podwiązka/szarfa, chwost, upinacz, haczyk
+
+----
+moskitiera
+folia okienna
+okiennica
+
+----
+kotara - cięższe zasłony, nie tylko do zasłaniania okien, ale także do oddzielania przestrzeni
+kurtyna - kotara sceniczna

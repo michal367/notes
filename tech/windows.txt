@@ -1,0 +1,259 @@
+
+forfiles
+forfiles /c "cmd /c <command>"
+
+remove directories found using glob
+cmd:  for /f %i in ('dir /a:d /b <glob>') do rd /s /q %i
+ps:   Remove-Item <glob> -Recurse
+
+----
+where <program>
+
+----
+count newlines in a file (may not count last line):
+type <file> | find /c /v ""
+find /c /v "" <file>
+
+----
+find     - search for text string
+findstr  - search for regex strings
+
+find "x1 x2" <file>  =  findstr /c:"x1 x2" <file>
+
+----
+mode /?
+
+netsh wlan show profile name="<network_name>" key=clear
+
+====================================
+&  - commands separator
+&& - run next command only if previous succeeded
+|| - run next command only if previous failed
+
+"..." - double quotes for passing strings with spaces
+
+----
+set var=xyz
+set var=xyz abc
+set "var=xyz&^"
+
+%var%
+
+setlocal EnableDelayedExpansion
+!var!
+
+%0, %1, %2, ...
+%*
+
+%ERRORLEVEL%
+
+%cd%
+
+----
+%~   - percent tilde operator (path operations)
+:~   - colon tilde operator (substring operations)
+
+%~1     - remove surrounding quotes
+%~n1    - filename without extension
+%~x1    - extension
+%~nx1   - filename with extension
+%~dp1   - path without filename
+%~z1    - size of a file
+
+%var:~2%
+%var:~2,4%
+
+%var:str1=str2%   - replace str1 with str2
+
+----
+'and' operator in if:
+if %A% == 1 if %B% == 2 ...
+
+'or' operator in if:
+if %A% == 1 set Y=y
+if %B% == 2 set Y=y
+if DEFINED Y ...
+
+----
+in for loop use %i at command line and %%i in a batch file
+
+using percent tilde operator on regular variables requires a for loop:
+for %%i in (%path%) do set filename=%%~nxi
+
+----
+call
+
+cmd
+cmd /c
+cmd /k
+
+start
+
+----
+comments:
+:: <comment>
+%= <comment> =%
+REM <comment>
+
+----
+cmd:
+F7 - display command history
+F8 - search command history
+
+
+==========================================================================================
+control admintools
+
+sysdm.cpl
+joy.cpl
+mmsys.cpl
+control mmsys.cpl
+control mmsys.cpl,,1
+control mmsys.cpl,,recording
+
+winver
+msinfo32
+msconfig
+regedit
+sndvol
+
+ms-settings:nightlight
+
+https://ss64.com/nt/run.html
+https://4sysops.com/archives/list-of-ms-settings-uri-commands-to-open-specific-settings-in-windows-10/
+
+====================================
+VxD - Virtual Device Driver (introduced in Windows 3.0)
+WDM - Windows Driver Model (introduced in Windows 98)
+
+WDF - Windows Driver Frameworks, formerly Windows Driver Foundation - frameworks on top of WDM
+
+MS-DOS uses .sys files
+VxD uses .386 and .vxd files
+WDM uses .dll and .sys files
+
+----
+driver package
+
+.inf - setup information file
+.cat - catalog file (contains cryptographic hashes)
+.sys - system file
+.dll - dynamic-link library
+
+WHQL - Windows Hardware Quality Labs
+
+====================================
+on 32-bit Windows:
+C:\Windows\System32  -  32-bit Windows files
+
+on 64-bit Windows:
+C:\Windows\System32  -  64-bit Windows files
+C:\Windows\SysWOW64  -  32-bit Windows files
+
+WOW   - Windows 16-bit on Windows 32-bit
+WOW64 - Windows 32-bit on Windows 64-bit
+
+----
+WinSxS - Windows Side-by-Side (introduced in Windows 98)
+
+C:\Windows\WinSxS
+WinSxS folder stores multiple versions of system files, allowing different applications to use the version they're compatible with
+
+side-by-side assembly - collection of resources (DLLs, Windows classes, COM servers, type libraries, or interfaces) described by manifest file
+
+dism /Online /Cleanup-Image /AnalyzeComponentStore
+dism /Online /Cleanup-Image /StartComponentCleanup
+
+sxstrace
+
+----
+API Set
+API Set name is a virtual alias for a physical .dll file
+they have been introduced gradually since Windows 7
+
+https://learn.microsoft.com/pl-pl/windows/win32/apiindex/windows-apisets
+https://www.geoffchappell.com/studies/windows/win32/apisetschema/api/index.htm
+
+apisetschema.dll
+
+----
+COM - Component Object Model
+WinRT - Windows Runtime
+
+COM server types:
+in-process (typically .dll files)
+out-of-process / local (typically .exe files)
+remote
+
+CLSID - Class ID
+IID - Interface ID
+ProgID - Programmatic ID
+
+====================================
+Windows SDK
+
+on Windows 10 and 11:
+C:\Program Files (x86)\Windows Kits\10
+
+Windows.h location:
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.<build>.<revision>\um\Windows.h
+
+https://learn.microsoft.com/en-us/windows/win32/api/
+
+====================================
+https://learn.microsoft.com/en-us/sysinternals/
+
+====================================
+WMI - Windows Management Instrumentation
+WMIC - WMI Command-line
+
+wmic
+
+====================================
+shortcut (.lnk and .url files)
+symlink (symbolic link)
+softlink (junction)
+hardlink
+
+mklink
+
+
+==========================================================================================
+Cygwin
+
+MSYS, MSYS2 (forks of Cygwin)
+MSYS - Minimal System
+
+WSL - Windows Subsystem for Linux
+
+----
+MinGW, MinGW-w64
+MinGW - Minimalist GNU for Windows
+
+----
+mintty
+
+
+==========================================================================================
+SecureBootEncodeUEFI
+Gathers Encoded SecureBoot UEFI Telemetry
+C:\Windows\System32\SecureBootEncodeUEFI.exe
+C:\Windows\System32\Tasks\Microsoft\Windows\PI\SecureBootEncodeUEFI
+schtasks.exe /CHANGE /DISABLE /TN "\Microsoft\Windows\PI\SecureBootEncodeUEFI"
+
+====================================
+screenshots:
+%USERPROFILE%\Pictures\Screenshots
+
+lock screen wallpapers:
+%LOCALAPPDATA%\Packages\Microsoft.Windows.ContentDeliveryManager_cw5n1h2txyewy\LocalState\Assets
+
+temporary cache for IE and Windows components that use IE API:
+%LOCALAPPDATA%\Microsoft\Windows\INetCache\IE
+
+network path (UNC - Universal Naming Convention) examples:
+\\192.168.1.1
+\\MyServer\data
+
+====================================
+7zip can open .exe files

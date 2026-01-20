@@ -1,0 +1,176 @@
+
+accuracy - dokładność
+precision - precyzja
+recall, sensitivity - czułość
+specificity - swoistość
+
+====================================
+consistency - spójność (zachowywanie się w ten sam sposób, konsekwentnie)
+cohesion - spójność (bycie powiązanym)
+coherence - spójność (bycie logicznie powiązanym)
+
+----
+efficacy - zdolność do osiągnięcia zamierzonego rezultatu
+effectiveness - skuteczność ("doing right things") - stosunek wyników do celu; stopień osiągnięcia celu
+efficiency - efektywność ("doing the things right") - stosunek wyników do kosztów; minimalizacja kosztów
+performance - wydajność - stosunek wyników do czasu
+productivity - produktywność - stosunek wyników do zasobów; maksymalizacja wyników
+
+----
+satisfy - satysfakcjonować, zaspokajać, spełniać
+satisfying - satysfakcjonujący (dający satysfakcję)
+satisfactory - zadowalający (spełniający wymogi)
+
+suffice - wystarczać
+sufficient - wystarczający
+
+====================================
+elementary school - podstawówka
+high school - liceum
+technical school - technikum
+
+university, college - studia
+faculty - wydział
+field of study, major - kierunek studiów
+
+Bachelor of Engineering (B.Eng.) - inż.
+Master of Engineering (M.Eng.) - mgr inż.
+
+====================================
+strength, advantage - zaleta
+weakness, disadvantage - wada
+
+reason, cause - powód
+result, effect, outcome - skutek
+
+----
+remember - pamiętać
+recall - przypominać sobie
+
+----
+umbrella term - określenie zbiorcze, nazwa zbiorcza, wspólny termin, termin ogólny
+
+----
+taste - smak (np. słodki, słony, kwaśny), smakować
+flavor - smak (ogólny smak potrawy, np. kurczaka)
+
+----
+azure - lazur, lazurowy
+
+
+==========================================================================================
+associativity - łączność, asocjatywność
+commutativity - przemienność, komutatywność
+distributivity - rozdzielność, dystrybutywność
+
+----
+reflexivity - zwrotność
+transitivity - przechodniość, tranzytywność
+symmetry - symetria
+
+partial order - częściowy porządek
+total/linear order - całkowity/liniowy porządek
+weak order - słaby porządek
+
+non-strict order (based on reflexivity, e.g. 'a <= b' on integers)
+strict order (based on irreflexivity, e.g. 'a < b' on integers)
+
+----
+dot product - iloczyn skalarny
+cross product - iloczyn wektorowy
+tensor product - iloczyn tensorowy
+element-wise product, Hadamard product - mnożenie element po elemencie, iloczyn Hadamarda
+
+----
+mean - średnia, wartość średnia
+median - mediana, wartość środkowa
+mode - moda, dominanta, wartość modalna
+
+majority - wartość większościowa
+
+====================================
+set - zbiór
+multiset - multizbiór, wielozbiór
+
+subset - podzbiór
+submultiset - podmultizbiór
+
+multisubset (multiset from a subset) - multizbiór z podzbioru
+multisubset != submultiset
+
+power set, powerset - zbiór potęgowy
+
+partition of a set - podział/rozbicie/partycja zbioru
+
+----
+input is set, output is set:
+permutation - permutacja (bez powtórzeń)
+variation, k-permutation - wariacja (bez powtórzeń)
+combination, k-combination - kombinacja (bez powtórzeń)
+
+input is set, output is multiset:
+variation with repetition, k-tuple - wariacja z powtórzeniami
+combination with repetition, multicombination - kombinacja z powtórzeniami
+
+input is multiset, output is multiset:
+permutation of a multiset, multiset permutation, permutation with repetition - permutacja z powtórzeniami
+k-permutation of a multiset
+k-combination of a multiset
+
+permutation  =  k-permutation with k=n  =  n-permutation
+
+====================================
+equilateral triangle - trójkąt równoboczny
+isosceles triangle - trójkąt równoramienny
+right triangle, orthogonal triangle - trójkąt prostokątny
+
+hypotenuse - przeciwprostokątna
+cathetus - przyprostokątna
+
+----
+tangent - styczna
+secant - sieczna
+
+----
+polytope - wielokomórka
+2-polytope, polygon - wielokąt, wielobok
+3-polytope, polyhedron - wielościan
+
+regular polygon - wielokąt foremny
+
+----
+plane angle - kąt płaski
+solid angle - kąt bryłowy
+
+
+==========================================================================================
+transverse wave - fala poprzeczna
+longitudinal wave - fala podłużna
+
+----
+plane wave - fala płaska (2d & 3d)
+circular wave - fala kolista (2d)
+spherical wave - fala kulista (3d)
+
+====================================
+resistivity - rezystywność, opór właściwy, oporność właściwa
+resistance - rezystancja, opór, oporność
+
+conductivity - konduktywność, przewodnictwo właściwe, przewodność właściwa
+conductance - konduktancja, przewodnictwo, przewodność
+
+----
+impedance - impedancja, opór pozorny/całkowity (Z = R + jX)
+resistance - rezystancja, opór czynny
+reactance - reaktancja, opór bierny, sprzeciwność
+
+admittance - admitancja, przewodność pozorna/całkowita, drożność (Y = G + jB)
+conductance - konduktancja, przewodność czynna
+susceptance - susceptancja, przewodność bierna, podatność
+
+https://pl.wikipedia.org/wiki/Szablon:Pr%C4%85d_przemienny
+http://podstawy.eie.prv.pl/jednostki.htm
+
+----
+permeability - przepuszczalność, przenikalność
+permittivity - przenikalność

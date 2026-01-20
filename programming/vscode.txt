@@ -1,0 +1,67 @@
+
+keyboard shortcuts:
+
+ctrl + p           - find file
+ctrl + shift + p   - command pallete
+
+ctrl + f           - find in editor
+ctrl + shift + f   - find in files
+
+alt + shift + f    - format document
+
+ctrl + space       - show completions
+F2                 - rename symbol
+F12                - go to definition
+shift + F12        - go to references
+ctrl + shift + o   - symbols
+
+ctrl + `           - terminal
+ctrl + shift + `   - new terminal
+
+ctrl + i           - open inline copilot chat
+ctrl + alt + i     - toggle copilot chat
+
+ctrl + ,           - settings
+
+ctrl + \                  - split editor
+ctrl + 1, ctrl + 2, ...   - move between editor groups
+
+----
+ctrl + k  ->  ctrl + s   - keyboard shortcuts
+ctrl + k  ->  c          - compare clipboard with active file
+ctrl + k  ->  z          - zen mode
+
+====================================
+ctrl + shift + p  ->  "Preferences: Open ... Settings (JSON)"
+
+----
+<workspace path>/.vscode/settings.json  - vscode workspace settings
+
+%APPDATA%/Code/User/settings.json  - vscode user settings on Windows
+~/.config/Code/User/settings.json  - vscode user settings on Linux
+
+~/.vscode-server/data/Machine/settings.json  - vscode remote settings on remote Linux
+
+----
+in vscode user settings:
+
+"editor.rulers": [
+    120
+]
+
+"terminal.integrated.profiles.windows": {
+    "Command Prompt VS 2019": {
+        "path": "${env:windir}\\System32\\cmd.exe",
+        "args": ["/k", "C:\\Program Files (x86)\\Microsoft Visual Studio\\2019\\Community\\Common7\\Tools\\VsDevCmd.bat"],
+        "icon": "terminal-cmd"
+    }
+}
+
+====================================
+code --diff <file1> <file2>
+
+====================================
+search in editor (ctrl+f) uses JS regex engine
+search in files (ctrl+shift+f) uses ripgrep
+
+ripgrep doesn't support some features, e.g. lookbehind with not fixed length

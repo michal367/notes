@@ -1,0 +1,65 @@
+
+value categories:
+lvalue  - left value
+rvalue  - right value
+glvalue - generalized lvalue
+prvalue - pure rvalue
+xvalue  - expiring value
+
+lvalue reference - reference that binds to an lvalue
+rvalue reference - reference that binds to an rvalue
+
+====================================
+std::move(var)
+T  -> T&&
+T& -> T&&
+
+----
+reference collapsing rules:
+T& &   -> T&
+T&& &  -> T&
+T& &&  -> T&
+T&& && -> T&&
+
+----
+universal reference / forwarding reference
+it can be rvalue reference or lvalue reference
+syntactically T&&, but semantically T& or T&&
+
+template <typename T>
+void f(T&& arg) {}
+
+template type deduction (all rules)
+special type deduction (in case of universal reference)
+f<int>(...)   -> error: cannot bind rvalue reference of type ‘int&&’ to lvalue of type ‘int’
+f<int&>(...)  -> T = int&
+f<int&&>(...) -> T = int
+
+type deduction is also used with auto and decltype
+
+----
+perfect forwarding
+
+std::forward<T>(var)
+
+----
+https://itp.uni-frankfurt.de/~sciarra/C++_User_Group/Talks/2018_04.pdf
+https://web.archive.org/web/20230208144953/http://thbecker.net/articles/rvalue_references/section_01.html
+https://stackoverflow.com/questions/23286139/what-kind-of-problems-for-not-forwarding-universal-reference
+
+====================================
+std::ref
+std::cref
+std::reference_wrapper<T>
+
+std::ref  function returns std::reference_wrapper<T>
+std::cref function returns std::reference_wrapper<const T>
+
+----
+std::remove_reference_t<T>   -> T
+std::remove_reference_t<T&>  -> T
+std::remove_reference_t<T&&> -> T
+
+std::remove_cvref_t<T> = std::remove_cv_t<std::remove_reference_t<T>>
+
+std::decay_t<T> = std::remove_cvref_t<T> + (T[] -> T*) + (func -> func*) + (func& -> func*)

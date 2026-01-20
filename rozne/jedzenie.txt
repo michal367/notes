@@ -1,0 +1,486 @@
+
+TODO: składniki odżywcze (woda, białko, węglowodany, tłuszcze, składniki mineralne, witaminy)
+TODO: https://pl.wikipedia.org/wiki/Sk%C5%82adniki_od%C5%BCywcze
+
+----
+białko      - 4 kcal/g
+węglowodany - 4 kcal/g
+tłuszcz     - 9 kcal/g
+
+woda            - 0 kcal/g
+alkohol etylowy - 7 kcal/g
+cukier          - 4 kcal/g
+
+----
+1 kcal = 4.184 kJ
+1000 kcal = 4184 kJ
+
+----
+cukier: max 10% całej dostarczonej energii dziennie (np. 62g dla 2500kcal)
+nasycone kwasy tłuszczowe: max 10% całej dostarczanej energii dziennie (np. 27g dla 2500kcal)
+tłuszcze trans: jak najmniej
+sól: max 5g dziennie
+
+----
+TODO: podział białek
+
+----
+TODO: podział węglowodanów
+
+TODO: indeks glikemiczny (IG)
+
+----
+tłuszcze - estry glicerolu i kwasów tłuszczowych
+kwasy tłuszczowe - kwasy monokarboksylowe
+
+kwasy tłuszczowe:
+nasycone
+jednonienasycone (np. omega-7, omega-9)
+wielonienasycone (np. omega-3, omega-5, omega-6)
+
+niezbędne nienasycone kwasy tłuszczowe (NNKT) - kwasy tłuszczowe egzogenne
+
+substancja egzogenna - nie może być syntetyzowana w organizmie i musi być dostarczana z pożywienia (np. omega-3, omega-6)
+substancja endogenna - może być syntetyzowana w organizmie (np. omega-5, omega-7, omega-9)
+
+kwasy omega: omega-3, omega-5, omega-6, omega-7, omega-9
+
+TODO: https://natu.care/pl/omega
+
+TODO: tłuszcze trans
+
+====================================
+witaminy:
+A - retinol, akseroftol
+D2 - ergokalcyferol
+D3 - cholekalcyferol
+E - tokoferol
+K - filochinon
+B1 - tiamina, aneuryna
+B2 - ryboflawina
+B3 - niacyna, nikotynamid, witamina PP
+B5 - kwas pantotenowy
+B6 - pirydoksyna, adermina
+B7 - biotyna, witamina H
+B9 - kwas foliowy, folacyna
+B12 - kobalamina, cyjanokobalamina
+C - kwas askorbinowy
+
+witaminy rozpuszczalne w tłuszczach: A, D, E, K
+witaminy rozpuszczalne w wodzie: B, C
+
+====================================
+składniki mineralne:
+makroelementy (np. pierwiastki biogenne, wapń (Ca), magnez (Mg), potas (K), sód (Na), chlor (Cl))
+mikroelementy (np. żelazo (Fe), jod (I), fluor (F), cynk (Zn), miedź (Cu))
+
+pierwiastki biogenne/biofilne: węgiel (C), wodór (H), tlen (O), azot (N), siarka (S), fosfor (P)
+
+ilość makroelementów w organizmie: > 0.01% suchej masy organizmu
+ilość mikroelementów w organizmie: < 0.01% suchej masy organizmu
+
+dwuwartościowe żelazo hemowe (głównie w produktach zwierzęcych)
+trójwartościowe żelazo niehemowe (głównie w produktach roślinnych)
+
+====================================
+TODO: błonnik
+TODO: elektrolity
+TODO: aminokwasy / kwasy aminowe
+TODO: przeciwutleniacze/antyoksydanty
+TODO: cholina?, luteina?
+
+====================================
+TODO: RWS - referencyjne wartości spożycia
+TODO: Nutri-Score
+TODO: NOVA
+
+
+==========================================================================================
+"najlepiej spożyć przed", data minimalnej trwałości, best before
+"należy spożyć do", termin przydatności do spożycia, use-by
+
+BBD - best before date
+BBE - best before end
+use-by date
+
+BBD = BBE
+
+----
+symbol "do kontaktu z żywnością" (np. na pojemnikach, naczyniach)
+
+
+==========================================================================================
+TODO: https://pl.wikipedia.org/wiki/Zbo%C5%BCa
+
+----
+odmiana jara  (wysiew wiosną)
+odmiana ozima (wysiew jesienią)
+
+====================================
+mąka pszenna
+mąka żytnia
+mąka orkiszowa
+mąka jęczmienna
+mąka/mączka/skrobia ziemniaczana / krochmal
+mąka kukurydziana
+mąka gryczana/tatarczana
+mąka jaglana
+mąka ryżowa
+
+TODO: mączka kukurydziana i skrobia kukurydziana
+
+typ mąki - zawartość substancji mineralnych, "zawartość popiołu", "popiół"
+TODO: typy mąki pszennej: 00, 450, 550, ..., 1850, 2000
+
+TODO: mąka rafinowana, mąka pełnoziarnista
+
+====================================
+pieczywo
+
+TODO: chleb, kajzerka, grahamka, bagietka, chleb tostowy
+bułka paryska/francuska (potocznie: weka)
+
+TODO: spód do pizzy, pinsa, piadina/piada, focaccia, tortilla, pita
+
+TODO: zakwas chlebowy, drożdże
+
+====================================
+makarony:
+nitki/filini
+wstążki/tagliatelle
+świderki/fusilli/eliche
+rurki/pióra/penne
+muszelki
+łazanki/quadretti
+kokardki/farfalle
+spaghetti
+wermiszel/vermicelli
+lasagne
+risoni/orzo
+
+
+==========================================================================================
+rodzaje jaj (od najmniejszych): przepiórcze, bażancie, perlicze, kurze, kacze, indycze, gęsie, strusie
+
+----
+oznaczenie jajek kurzych: X-YY-AABBCCDD
+X - sposób chowu
+YY - kod kraju (np. PL - Polska)
+AABBCCDD - weterynaryjny numer identyfikacyjny fermy
+AA - kod województwa (np. 12 - małopolska)
+BB - kod powiatu
+CC - kod zakresu działalności
+DD - kod fermy w danym powiecie
+
+sposoby chowu:
+0 - ekologiczny
+1 - na wolnym wybiegu
+2 - ściółkowy
+3 - klatkowy
+
+klasy jakości jajek kurzych: A-ekstra, A, B, C
+klasy wagowe jajek kurzych: S (<53g), M (53-63g), L (63-73g), XL (>=73g)
+
+w sklepach można spotkać jajka kurze klasy A i A-ekstra
+termin przydatności jajek kurzych wynosi około 28 dni od zniesienia przez kurę
+
+====================================
+nabiał
+
+----
+TODO: mleko pasteryzowane, mleko UHT
+pochodzenie mleka: krowie, owcze, kozie, bawole, wielbłądzie
+
+TODO: śmietana, śmietanka, bita śmietana
+
+----
+TODO: fachowy podział serów, https://pl.wikipedia.org/wiki/Ser
+
+ser żółty, ser biały, ser pleśniowy (potoczny podział serów)
+sery żółte: gouda, edam/edamer, mozzarella żółta, parmezan, grana padano, pecorino, cheddar, tylżycki, ementaler, mazdamer, radamer
+sery białe: twaróg, serek wiejski / cottage cheese, mozzarella biała, burrata, ricotta, feta, halloumi, mascarpone
+sery pleśniowe: camembert, brie, gorgonzola, roquefort, blue stilton, fourme d'ambert
+
+serek śmietankowy - twaróg ze śmietanką
+serek śmietankowy może być m.in.: kremowy (kremowa konsystencja), puszysty (spulchniona/napowietrzona konsystencja) i/lub naturalny/klasyczny (bez dodatków smakowych)
+
+oscypek, gołka, redykołka, korbacz, bundz, bryndza, żętyca
+
+serek homogenizowany
+
+ser topiony
+
+ser sałatkowy - do sałatek
+ser kanapkowy - do kanapek
+
+serwatka (słodka lub kwaśna)
+
+https://www.forummleczarskie.pl/podrecznik-serowy
+https://staramleczarnia.pl/ciekawostki/ser-na-cieplo-jaki-wybrac-ktory-najlepiej-sie-topi-poradnik/
+
+----
+TODO: jogurt, kefir, skyr
+TODO: bakterie w jogurtach
+
+----
+TODO: masło, masło klarowane, maślanka
+
+====================================
+TODO: mięso
+
+mięso oddzielane mechanicznie (MOM)
+
+----
+smalec (wieprzowy, gęsi, kaczy)
+łój/tłuszcz (wołowy, owczy)
+
+skwarki
+
+
+==========================================================================================
+TODO: warzywa; https://pl.wikipedia.org/wiki/Warzywa
+
+korzeń
+nać/natka
+
+kiełki
+
+nowalijki - młode wczesnowiosenne warzywa będące pierwsze w sezonie
+
+====================================
+TODO: ziemniak, papryka, bakłażan
+
+czosnek (pospolity/zwyczajny, niedźwiedzi)
+cebula (żółta, czerwona, biała/czosnkowa, szalotka, słodka/cukrowa, dymka, perłowa)
+por
+szczypiorek
+
+TODO: seler, koper, marchew, pietruszka, pasternak
+TODO: burak, imbir, szparag, słonecznik, rabarbar
+TODO: bób, fasola, groch, groszek, soja, ciecierzyca
+
+TODO: ogórek
+dynia (olbrzymia (hokkaido, bambino), zwyczajna (cukinia/kabaczek, patison, makaronowa), piżmowa (butternut))
+tykwa
+
+rośliny liściaste:
+kapusta (głowiasta (biała, czerwona), włoska, pekińska)
+sałata (masłowa, lodowa/krucha, rzymska, dębolistna)
+rukola / rokietta siewna
+jarmuż
+szpinak
+roszponka / roszpunka
+szczaw
+
+brukselka / kapusta brukselska
+brokuł
+kalafior
+cykoria (biała/żółta, czerwona, endywia)
+
+kalarepa
+brukiew
+rzepa
+rzodkiew
+chrzan
+
+----
+szczypiorek (roślina) != szczypior (liście cebuli)
+
+koperek - gałązki kopru
+
+botwina - młode liście i korzenie buraka ćwikłowego
+boćwina - burak liściowy
+
+====================================
+pomidory:
+zwyczajny
+malinowy
+śliwkowy (np. rzymski/roma)
+papryczkowy
+koktajlowy / cherry
+daktylowy / datterino / baby roma
+bawole serce
+ananasowy
+żółty
+czekoladowy / kumato
+
+TODO: https://blog.lokalnyrolnik.pl/odmiany-pomidorow-i-ich-wlasciwosci/
+
+----
+tondo / rotondo (okrągły)
+pizzutello (spiczasty, z czubkiem)
+
+----
+TODO: sos pomidorowy, przecier pomidorowy, koncentrat pomidorowy
+TODO: passata, pulpa, pelati
+TODO: https://mutti-parma.com/pl/produkty/
+TODO: https://mutti-parma.com/pl/z-pola-na-stol/
+
+====================================
+TODO: zioła; https://www.biedronka.pl/pl/vital-fresh?page=salaty-i-warzywa
+TODO: bazylia, kolendra, tymianek, rozmaryn, oregano, mięta
+TODO: rzeżucha
+
+TODO: gorczyca?
+
+TODO: przyprawy
+masala - indyjska mieszanka ziół lub przypraw (np. curry, tandoori)
+
+====================================
+TODO: owoce; https://motywatordietetyczny.pl/2019/04/zostan-ekspertem-od-owocow-przewodnik-po-32-najzdrowszych-pozycjach/
+
+====================================
+rodzina psiankowate: ziemniak, pomidor, papryka, bakłażan
+rodzina amarylkowate: czosnek, cebula, por, szczypiorek
+rodzina dyniowate: dynia, ogórek, tykwa
+rodzina selerowate: seler, koper, marchew, pietruszka, pasternak
+rodzina imbirowate: imbir
+rodzina szparagowate: szparag
+rodzina bobowate: bób, fasola, groch, groszek, soja, ciecierzyca
+rodzina kapustowate: kapusta, jarmuż, rukola, brukselka, brokuł, kalafior, kalarepa, brukiew, rzepa, rzodkiew, chrzan
+rodzina astrowate: sałata, cykoria, słonecznik
+rodzina przewiertniowate: roszponka
+rodzina szarłatowate: burak, szpinak
+rodzina rdestowate: szczaw, rabarbar
+
+====================================
+sezonowość warzyw i owoców w Polsce:
+https://okiemdietetyka.pl/wp-content/uploads/2021/08/kalendarz-sezonowosci.jpg
+https://gazetka-lewiatan.pl/kalendarz-owocow-i-warzyw-na-caly-rok/
+https://drive.google.com/drive/folders/1aTIWUdzHN9xR7L5fIqWwOZ6NM4WWlXq2
+https://i0.wp.com/kobbieciarnia.pl/wp-content/uploads/2015/06/owoce-sezonowe.png
+https://apetytnapolskie.com/wp-content/uploads/2020/10/Kalendarz_C_Warzywa-1.pdf
+https://apetytnapolskie.com/wp-content/uploads/2020/10/Kalendarz_C_Owoce-1.pdf
+
+poza sezonem niektóre warzywa i owoce są dostępne w postaci mrożonek, są importowane lub uprawiane szklarniowo
+
+----
+przechowywanie warzyw i owoców:
+https://motywatordietetyczny.pl/wp-content/uploads/2016/06/co-przechowywa%C4%87.png
+
+----
+owoce i warzywa, które warto jeść ze skórką (przed jedzeniem należy je porządnie umyć):
+https://czytamyetykiety.pl/wp-content/uploads/2023/06/skorka1.png
+https://czytamyetykiety.pl/wp-content/uploads/2023/06/skorka2.png
+
+
+==========================================================================================
+oleje roślinne:
+rzepakowy
+słonecznikowy
+z oliwek / oliwkowy (oliwa)
+z awokado
+kokosowy
+palmowy
+lniany
+sezamowy
+z pestek winogron
+z pestek dyni
+
+olej tłoczony na zimno i nierafinowany  (większość nie nadaje się do smażenia)
+olej tłoczony na ciepło i rafinowany    (większość nadaje się do smażenia)
+
+stabilność oksydacyjna - odporność na utlenianie
+punkt dymienia
+
+----
+klasyfikacja oliw:
+extra virgin - najwyższej jakości z pierwszego tłoczenia
+virgin - z pierwszego tłoczenia
+pure - zwykła / rafinowana (mieszanka oliwy rafinowanej i oliwy virgin lub extra virgin)
+pomace - z wytłoczyn (mieszanka oliwy rafinowanej z wytłoczyn i oliwy virgin lub extra virgin)
+
+----
+TODO: margaryna (półtłusta, pełnotłusta)
+
+----
+sposoby na mniej tłuste smażone jedzenie:
+- nieużywanie panierki, ponieważ wchłania ona dużo tłuszczu
+- wkładanie jedzenia dopiero na rozgrzany olej, aby wchłonęło mniej tłuszczu
+- odsączanie oleju z usmażonego jedzenia kładąc je na ręczniku papierowym oraz przykrywając je ręcznikiem papierowym
+
+olej powinien być przechowywany szczelnie zamknięty, w ciemnym miejscu bez dostępu światła. W przeciwnym razie olej może zjełczeć, przez co będzie szkodliwy dla zdrowia.
+
+olej do smażenia powinien mieć wysoką stabilność oksydacyjną (np. dzięki małej ilości kwasów tłuszczowych wielonienasyconych i dużej ilości przeciwutleniaczy) oraz mieć wystarczająco wysoki punkt dymienia (powyżej 180°C)
+
+
+==========================================================================================
+włoszczyzna - zestaw warzyw do wywaru do zup (np. marchew, pietruszka, seler, por, kapusta włoska)
+
+wywar (warzywny, mięsny, mięsno-warzywny, rybny)
+bulion - koncentrat wywaru
+
+TODO: zakwas na zupę
+
+====================================
+sok (klarowny, naturalnie mętny lub przecierowy) - powstaje przez wyciśnięcie owoców lub warzyw
+nektar - sok rozcieńczony wodą i zazwyczaj z cukrem
+kompot - powstaje przez gotowanie owoców
+smoothie - zblendowane owoce lub warzywa
+koktajl mleczny (milkshake / shake) - zblendowane owoce lub warzywa z nabiałem
+
+====================================
+przetwory owocowe:
+dżem      - gotowane całe lub rozdrobnione owoce z cukrem
+konfitura - gotowane całe owoce w syropie cukrowym
+marmolada - gotowane przetarte owoce z cukrem; ma jednolitą, gładką konsystencję
+powidło   - prażone owoce bez cukru lub z małą ilością cukru
+
+====================================
+cukier buraczany (z buraka cukrowego)
+cukier trzcinowy (z trzciny cukrowej)
+cukier palmowy (np. z palmy kokosowej, z palmy daktylowej)
+
+cukier biały (rafinowany)
+cukier brązowy (nierafinowany lub barwiony)
+
+melasa
+
+----
+alternatywy do cukru:
+miód
+syrop klonowy
+syrop z agawy
+erytrytol/erytrol
+ksylitol (cukier brzozowy)
+stewia
+
+====================================
+TODO: miód
+
+====================================
+wanilia != wanilina
+cukier waniliowy != cukier wanilinowy
+
+cukier waniliowy - to nie jest cukier z wanilii, ale cukier z wanilią
+cukier wanilinowy - tańszy zamiennik cukru waniliowego
+
+====================================
+TODO: numer E (kod dodatku do żywności)
+
+
+==========================================================================================
+sposoby obróbki cieplnej żywności:
+gotowanie we wrzątku
+gotowanie na parze
+gotowanie w kuchence mikrofalowej - za pomocą mikrofal
+smażenie - na rozgrzanym tłuszczu
+pieczenie - za pomocą gorącego powietrza
+grillowanie - bezpośrednio za pomocą ciepła z ognia
+prażenie - na sucho (np. nasiona, ziarna, orzechy)
+duszenie - w małej ilości płynu pod przykryciem na wolnym ogniu
+sous vide - w torbie próżniowej zanurzonej w wodzie przez długi czas w niższej temperaturze niż normalnie
+bain-marie / kąpiel wodna - w naczyniu umieszczonym w/na innym naczyniu z wodą, za pomocą pary lub gorącej wody, bez bezpośredniego kontaktu pary lub wody z żywnością
+
+----
+TODO: kiszenie, marynowanie, pasteryzacja, wędzenie, suszenie, mrożenie
+
+pikle - zamarynowane warzywa
+
+====================================
+smaki:
+słodki
+słony
+kwaśny
+gorzki
+umami

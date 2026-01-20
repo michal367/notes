@@ -1,0 +1,407 @@
+
+https://git-scm.com/
+https://git-scm.com/docs
+https://git-scm.com/book/en/v2
+
+====================================
+git status
+git status -s      (-s = --short)
+
+git add <file>
+git add -A
+
+git reset <file>
+
+====================================
+git commit -m "<title>"
+git commit --amend --no-edit
+
+----
+git push
+
+three ways of setting upstream:
+git push -u <remote> <branch>                (-u = --set-upstream)
+git branch <branch> -u <remote>/<branch>     (-u = --set-upstream-to)
+git config branch.<branch>.remote <remote>; git config branch.<branch>.merge refs/heads/<branch>
+
+----
+git fetch
+
+git pull
+
+----
+git merge
+git rebase
+git cherry-pick
+
+----
+git remote
+git remote -v
+
+====================================
+git diff
+git diff --staged     (--staged = --cached)
+
+git diff --stat
+git diff --numstat
+git diff --shortstat
+git diff --name-only
+git diff --name-status
+git diff --name-status --diff-filter=M
+
+git diff --check    - list conflict markers and whitespace errors in changes
+
+----
+git diff                - show only unstaged changes
+git diff --staged       - show only staged changes
+git diff HEAD           - show uncommited (unstaged and staged) changes
+
+git diff HEAD~          - show last commit changes and uncommited changes
+git diff HEAD~..        - show only last commit changes
+git diff HEAD~..HEAD    - show only last commit changes
+git show HEAD           - show only last commit changes
+
+git show <commit>
+git diff <commit>^!    - hack for showing commit changes using diff (but 'git show' is better anyway)
+
+git show HEAD:<file>                - show file content at current state
+git show <commit|branch>:<file>     - show file content at commit or branch state
+
+git show -s master@{8.months.ago}
+
+====================================
+git log
+
+git log --oneline
+git log --oneline --graph
+git log --oneline --abbrev=<hash length>
+git log --oneline -<number>     (-<number>  =  -n <number>  =  --max-count <number>)
+
+git log --stat
+git log --numstat
+git log --shortstat
+git log --name-only
+git log --name-status
+
+git log -p
+
+git log --grep="<string>"
+git log --grep="<string>" -i
+
+git log -S"<string>"
+git log -G"<regex>"
+
+git whatchanged   =   git log --raw
+
+----
+git log --max-parents=0     - get root commit
+git log --oneline --numstat --follow -- <file>     - show changes in a file
+
+git log --oneline <branch1>..<branch2>
+git log --oneline master..
+
+----
+show pretty log with last 5 commits:
+git log --pretty=format:'%C(yellow)%h%Creset %Cgreen%ad%Creset %C(cyan)%<(16,trunc)%an%Creset %s %C(auto)%d%Creset' --date=format:'%d-%m-%Y %H:%M:%S' -5
+git log --pretty=format:"%C(yellow)%h%Creset %Cgreen%ad%Creset %C(cyan)%<(16,trunc)%an%Creset %s %C(auto)%d%Creset" --date=format:"%d-%m-%Y %H:%M:%S" -5
+
+single quotes and double quotes versions don't work everywhere!
+git alias           - only single quotes version
+linux terminal      - both versions
+windows cmd         - only double quotes version
+windows powershell  - both versions
+
+====================================
+git branch
+git branch -v
+git branch --show-current
+
+git branch <new branch>
+git checkout -b <new branch>
+
+git checkout --orphan <new orphan branch>
+
+----
+git tag
+git describe --tags
+
+----
+git checkout <branch>
+git switch <branch>
+
+----
+git checkout --ours .
+git checkout --theirs .
+ours    - current change
+theirs  - incoming change
+
+====================================
+git reset --soft <file>       - do nothing
+git reset --mixed <file>      - undo 'git add <file>'
+git reset --hard <file>       - it doesn't work
+git checkout <file>           - delete changes in <file>
+
+git reset --soft              - do nothing
+git reset --mixed             - undo 'git add'
+git reset --hard              - delete all tracked changes
+
+git reset --soft HEAD^        - undo 'git commit'
+git reset --mixed HEAD^       - undo 'git commit' and 'git add'
+git reset --hard HEAD^        - undo 'git commit' and delete all tracked changes
+
+====================================
+git stash
+
+git stash list
+git stash list --date=local
+git stash list --date=relative
+git reflog stash
+
+git stash apply stash@{<n>}   =   git stash apply <n>
+
+git stash show <n>       - stat
+git stash show -p <n>    - diff
+
+git stash clear
+
+----
+git diff > file.diff
+git apply file.diff
+
+====================================
+git init
+
+----
+git clone <repo url>
+git clone --depth 1 <repo url>
+git clone --depth 1 <repo url> -b <branch|tag>
+
+git clone --recursive <repo url>            - old option
+git clone --recurse-submodules <repo url>   - new option
+git submodule update --init --recursive
+
+git clone --depth 1 <repo url> -b <tag> -c advice.detachedHead=false
+
+----
+git submodule add --depth 1 <repo url/path>
+
+----
+git bundle create <name>.bundle --all
+git clone <name>.bundle
+
+
+==========================================================================================
+local repository
+remote repository
+
+====================================
+git references:
+refs/heads/    - local branches
+refs/remotes/  - remotes branches
+refs/tags/
+refs/stash
+
+.git/refs
+
+----
+git show-ref
+git reflog
+
+====================================
+change states:
+staged
+unstaged
+untracked
+
+----
+file statuses:
+M - modified
+A - added
+D - deleted
+R - renamed
+C - copied
+T - file type changed
+U - unmerged
+? - untracked
+X - unknown
+
+====================================
+revision / rev - commit, HEAD, branch, tag, stash, etc.
+
+----
+specyfying ancestors:
+<rev>~<n> - tilde operator - nth ancestor of a commit
+<rev>^<n> - caret operator - nth parent of a commit
+
+<rev>~1 = <rev>~ = <rev>^ = <rev>^1
+<rev>~2 != <rev>^2
+
+first parent is the branch into which we merged
+second parent is the branch we merged
+
+----
+<rev>@{<n>} - nth position in reflog history of <rev>
+
+stash@{<n>} - special case with stash history
+<rev>@{0} - newest position
+
+----
+specyfying ranges:
+<rev>   -  include commit and its ancestors
+^<rev>  -  exclude commit and its ancestors
+<rev1>..<rev2>  =  <rev2> ^<rev1>
+<rev1>...<rev2>  -  include commits and its ancestors, exclude common ancestors
+<rev>^!  =  <rev> ^<parent1> ^<parent2> ^<parentN>  -  include commit, exclude its all parents and ancestors
+<rev>^@  =  <parent1> <parent2> <parentN>  -  exclude commit, include its all parents and ancestors
+
+<rev>..  =  <rev>..HEAD
+..<rev>  =  HEAD..<rev>
+
+<rev>...  =  <rev>...HEAD
+...<rev>  =  HEAD...<rev>
+
+----
+@ = HEAD
+
+----
+git rev-parse HEAD~2
+git rev-parse <rev>..
+
+git rev-list <rev1> ^<rev2>
+
+
+==========================================================================================
+git config -l     (-l = --list)
+git config -l --show-origin
+git config -l --show-scope
+
+git config user.name "John Doe"
+git config user.email email@example.com
+
+----
+git config --global alias.<name> "<git command>"
+git config --global alias.<name> "!<command>"
+
+git config --global alias.last "log -1"
+git last
+
+git config --global alias.lp "log --pretty=format:'%C(yellow)%h%Creset %Cgreen%ad%Creset %C(cyan)%<(16,trunc)%an%Creset %s %C(auto)%d%Creset' --date=format:'%d-%m-%Y %H:%M:%S'"
+git lp
+git lp -12
+git lp --graph
+git lp --follow -- <file>
+git lp master..
+
+----
+git config core.excludesfile <user's gitignore file>
+
+----
+system scope (all users config)
+windows: %PROGRAMFILES%/Git/etc/gitconfig
+linux: /etc/gitconfig
+
+global scope (user config)
+windows: %USERPROFILE%/.gitconfig
+linux: ~/.gitconfig
+
+local scope (project config)
+.git/config
+
+====================================
+ssh-keygen -t ed25519 -C "email@example.com"
+key types: rsa, dsa, ecdsa, ed25519
+
+user ssh config:
+windows: %USERPROFILE%/.ssh
+linux: ~/.ssh
+
+https://docs.github.com/en/enterprise-cloud@latest/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent
+
+----
+multiple keys for git can be configured in ~/.ssh/config
+
+git remote set-url <remote> git@<ssh config host>:<repo path>
+git remote set-url origin git@github-user1:user1/myrepo.git
+
+----
+ssh url:
+<user>@<host>
+ssh://<user>@<host>:<port>
+
+scp ssh url and rcp url:
+<user>@<host>:<path>
+
+git ssh url:
+<user>@<host>:<repo path>                  (example: git@github.com:repos/repo.git)
+ssh://<user>@<host>:<repo path>            (example: ssh://git@github.com:repos/repo.git)
+ssh://<user>@<host>:<port>/<repo path>     (example: ssh://git@github.com:22/repos/repo.git)
+
+----
+protocols in git:
+local
+http (http://, https://)
+ssh (ssh:// = ssh+git:// = git+ssh://)
+git (git://)
+
+----
+testing ssh connection to github:
+ssh -T git@github.com
+
+
+==========================================================================================
+git sparse-checkout set --cone <dirs>
+git sparse-checkout set --no-cone <patterns>
+git sparse-checkout add <dirs or patterns>
+
+git sparse-checkout set --no-cone /<file>   - sparse-checkout only one file
+
+.git/info/sparse-checkout
+
+git sparse-checkout disable
+
+----
+partial clone:
+git clone --filter=blob:none --no-checkout <repo url>
+cd <repo dir>
+git sparse-checkout set ...
+git checkout
+
+
+==========================================================================================
+gitk
+
+// on linux
+git instaweb --httpd=webrick
+git instaweb --httpd=webrick --stop
+
+
+==========================================================================================
+show history of a specific file in a form of 'commit:filename':
+git log --pretty=format:'%H' --name-only --follow -- <FILE> | paste -d':\0' - - -
+
+----
+lines of code (LOC)
+LOC values in the methods below can be with off-by-one error - it can show one line less than in reality
+
+show LOC history of a file (2 methods):
+git log --pretty=format:'%H' --name-only --follow -- <FILE> | paste -d':\0' - - - | xargs -I{} sh -c 'git show {} | wc -l'
+git log --oneline --numstat --follow -- setup.bat | tac | awk 'NR%2 == 1 {acc += $1-$2; print acc}' | tac
+
+show commit hash, date, filename and LOC history of a file:
+git log --pretty=format:'%H %ad' --date=format:'%d-%m-%Y' --name-only --follow -- <FILE> | xargs -n 3 sh -c 'echo $(echo $0 | head -c 7) $1 $2 - $(git show $0:$2 | wc -l) lines'
+
+show commit hash, date, filename, LOC and commit message history of a file:
+git log --pretty=format:'%H %ad "%s"' --date=format:'%d-%m-%Y' --name-only --follow -- <FILE> | xargs -n 4 sh -c 'echo $(echo $0 | head -c 7) $1 $3 - $(git show $0:$3 | wc -l) lines --- $2'
+
+
+==========================================================================================
+git providers / git hosting services:
+GitHub
+GitLab
+Bitbucket
+Azure Repos
+Gerrit
+SourceForge
+
+----
+Octokit - GitHub SDK

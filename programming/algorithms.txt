@@ -1,0 +1,353 @@
+
+https://leetcode.com/problemset/
+https://app.codility.com/programmers/
+
+lists of important problems:
+https://neetcode.io/practice
+https://algomaster.io/practice/dsa-patterns
+https://www.techinterviewhandbook.org/grind75/
+https://seanprashad.com/leetcode-patterns/
+
+https://www.lintcode.com/problem
+
+https://clist.by/problems/
+https://grindlc.vercel.app/
+https://zerotrac.github.io/leetcode_problem_rating/
+
+https://leetcode.com/discuss/post/1939806/rule-of-thumb-for-avoiding-tle-by-oeyh-vjev/comments/1348862/
+https://github.com/bitflipdev/guides/blob/main/Leetcode%20Pattern%20Recognition%20Guide.pdf
+
+----
+https://visualgo.net/
+https://www.cs.usfca.edu/~galles/visualization/Algorithms.html
+
+
+==========================================================================================
+two pointers
+binary search
+sliding window (fixed-size, dynamic-size)
+
+hash map
+hash set
+stack / LIFO
+queue / FIFO
+heap / priority queue
+
+backtracking
+dynamic programming
+
+greedy
+
+tree DFS (preorder, inorder, postorder)
+tree BFS (level-order)
+graph DFS (preorder, postorder)
+graph BFS
+
+prefix sums
+sweep line / line sweep
+monotonic stack (increasing, decreasing)
+trie
+
+----
+linear search
+binary search
+interpolation search
+
+----
+linked list (singly-linked, doubly-linked)
+
+map / dictionary / associative array / key-value store
+
+binary search tree (BST) allows fast searching of any value
+
+max heap provides fast access to largest values
+min heap provides fast access to smallest values
+
+push to heap:  O(logn) time
+pop from heap: O(logn) time
+
+push to heap n values: O(n*logn) time
+make heap on array:    O(n) time
+
+heapify = make-heap
+
+----
+iterative BFS uses a queue, and children are usually added in left-to-right order
+iterative DFS uses a stack, and children are usually added in right-to-left order
+
+----
+recursion without backtracking (e.g. quicksort, tree traversal, graph traversal, factorial)
+recursion with backtracking (e.g. permutations, combinations, subsets, sudoku solver)
+
+backtracking can be recursive and iterative (e.g. iterative generation of all combinations)
+
+----
+dynamic programming (DP) approaches:
+top-down (memoization)
+bottom-up (tabulation)
+
+DP problems can be solved using recursive backtracking, but this approach is typically slower than using DP
+some DP problems can be solved using a greedy approach, which can be faster than DP
+
+====================================
+Boyer-Moore majority vote algorithm - majority of a sequence
+Kadane's algorithm - maximum sum subarray
+Heap's algorithm - generate all permutations
+
+Kernighan's algorithm - number of set bits in a number
+
+Floyd's algorithm / tortoise and hare algorithm - finding cycle using slow and fast pointers
+
+TODO: KMP, BM, RK/KR
+TODO: Manacher's algorithm
+
+Kahn's algorithm - topological sorting using indegree
+TODO: Dijkstra, Bellman-Ford, Floyd-Warshall
+TODO: Kruskal, Prim
+TODO: Tarjan algorithms (for SCCs, bridges, articulation points)
+
+====================================
+root node
+internal/inner node - node with at least 1 child
+leaf node - node with no children
+
+size - number of nodes
+height - distance downward to furthest leaf
+depth - distance upward to root
+diameter/width - longest path in tree
+level - all nodes with the same depth
+
+common ancestor
+lowest common ancestor (LCA)
+
+----
+binary tree - each node has at most 2 children
+full/proper/strict binary tree - each node has 0 or 2 children
+degenerate binary tree - each node has 0 or 1 child
+
+perfect binary tree - each level is filled
+complete binary tree - each level is filled except possibly the last one where all nodes are on the left side 
+
+balanced binary tree - difference between left and right height in each node is max 1
+unbalanced binary tree
+
+----
+BST - binary search tree
+
+self-balancing BSTs:
+red-black tree (RB tree)
+AVL tree (Adelson-Velsky and Landis)
+
+other trees:
+heap (e.g. binary, binomial, Fibonacci)
+trie / prefix tree ("trie" comes from the word "retrieval")
+B-tree
+splay tree
+segment tree
+Fenwick tree / binary indexed tree (BIT)
+interval tree
+discrete interval encoding tree (diet)
+k-d tree (k-dimensional tree)
+Merkle tree / hash tree
+
+----
+full binary tree  - each node has 0 or 2 children; for partitioning 1D space
+quadtree          - each node has 0 or 4 children; for partitioning 2D space
+octree            - each node has 0 or 8 children; for partitioning 3D space
+
+====================================
+graph / undirected graph
+digraph / directed graph
+
+simple graph
+multigraph
+
+unweighted graph
+weighted graph
+
+----
+tree - connected undirected acyclic graph
+forest - undirected acyclic graph
+DAG - directed acyclic graph
+
+----
+node / vertex
+edge
+
+----
+graph representations:
+adjacency lists
+edge list
+adjacency matrix
+incidence matrix
+
+some graphs can also be represented as a grid using 2D matrix
+
+----
+connected graph
+disconnected graph
+weakly connected graph - in directed graphs
+strongly connected graph - in directed graphs
+
+connected component
+strongly connected component (SCC) - in directed graphs
+
+articulation point / cut-vertex
+bridge / cut-edge
+
+vertex connectivity / connectivity - the size of a smallest vertex cut
+edge connectivity - the size of a smallest edge cut
+
+----
+spanning tree
+minimum spanning tree (MST) - in weighted graphs
+
+----
+cycle / simple circuit
+
+Hamiltonian cycle - cycle that visists each vertex exactly once (except the first one which is also at the end)
+Eulerian cycle - cycle that visits every edge exactly once
+
+----
+topological sort - in DAGs
+
+
+==========================================================================================
+binary search
+https://en.wikipedia.org/wiki/Binary_search
+
+L=0 and R=n-1 or R=n depending on the problem
+
+L = mid + 1; R = mid - 1;  -->  while(L <= R)
+L = mid + 1; R = mid;      -->  while(L < R)
+
+leftmost (first true) - condition in 'if' with R = mid   and return L   at the end
+rightmost (last true) - condition in 'if' with L = mid+1 and return R-1 at the end
+
+----
+condition: nums[mid] >= target
+1 2 2 2 3 3 4 4 5 5 7
+F F F F T T T T T T T
+        ^
+condition: mid == 0 || nums[mid] > nums[mid-1]
+1 2 3 4 5 6 5 4 3 2 1
+T T T T T T F F F F F
+          ^
+
+in case of one correct answer there should be one chain of trues (e.g. T T T T F F F)
+in case of multiple correct answers there can be multiple chains of trues (e.g. T T F T T F)
+at least one chain of trues must start on the left (for rightmost search) or end on the right (for leftmost search)
+
+----
+binary search can be performed either on a fully-given sorted array (e.g. search insert position problem), or on sorted values calculated on the fly (e.g. sqrt(x) problem)
+
+====================================
+subsequence
+subarray, substring - contiguous subsequence
+
+----
+LIS - longest increasing subsequence  (input: 1 array)
+LDS - longest decreasing subsequence  (input: 1 array)
+LCS - longest common subsequence      (input: n arrays)
+
+LPS - longest palindromic substring   (input: 1 string)
+LCP - longest common prefix           (input: n strings)
+LCS - longest common suffix           (input: n strings)
+LCS - longest common substring        (input: n strings)
+SCS - shortest common superstring     (input: n strings)
+
+----
+// maximum sum subarray
+int max_sum = nums[0];
+int sum = nums[0];
+for(int i = 1; i < nums.size(); i++){
+    sum = std::max(sum, 0) + nums[i];
+    max_sum = std::max(max_sum, sum);
+}
+return max_sum;
+
+----
+// minimum sum subarray
+int min_sum = nums[0];
+int sum = nums[0];
+for(int i = 1; i < nums.size(); i++){
+    sum = std::min(sum, 0) + nums[i];
+    min_sum = std::min(min_sum, sum);
+}
+return min_sum;
+
+====================================
+combinatorics problems on leetcode:
+46 - permutations
+47 - permutations of multiset
+77 - combinations
+78 - subsets, power set
+90 - submultisets, power multiset
+
+----
+number of unique right-down paths on MxN grid from (0,0) to (y,x)
+(y+x)! / (y!*x!)   - permutation of a multiset with y downs and x rights
+
+====================================
+nums - array of ints
+nums[i_1] + nums[i_2] + ... + nums[i_n] == target
+
+nums[i_1] <= nums[i_2] <= ... <= nums[i_n]
+nums[i_1] <= floor(target / n)
+nums[i_n] >=  ceil(target / n) = floor((target + n-1) / n)
+
+----
+n=3:
+nums[i] <= nums[j] <= nums[k]
+nums[i] <= floor(target / 3)
+nums[k] >=  ceil(target / 3)
+
+====================================
+cnt3 ^= nums[i] & cnt2 & cnt1;
+cnt2 ^= nums[i] & cnt1;
+cnt1 ^= nums[i];
+int mask = ~(cnt3 & cnt2 & cnt1); // mask for 111
+cnt3 &= mask;
+cnt2 &= mask;
+cnt1 &= mask;
+
+====================================
+0 xor A = A
+A xor A = 0
+A xor A xor B = B
+
+T = A xor B   ->   T xor B = (A xor B) xor B = A
+
+----
+A | B >= max(A,B)
+A & B <= min(A,B)
+
+----
+(n & (n-1)) == 0   - checks if n is power of 2                 (2^k)
+(n & (n+1)) == 0   - checks if n is one less than power of 2   (2^k - 1)
+
+====================================
+(A + B) mod N = ((A mod N) + (B mod N)) mod N
+(A * B) mod N = ((A mod N) * (B mod N)) mod N
+
+  N mod (N-1) = 1
+k*N mod (N-1) = k mod (N-1)
+N^k mod (N-1) = 1
+
+(A - B) mod N = 0   ->   A mod N = B mod N
+
+(A + B) mod N = X   ->   B mod N = (X - A) mod N
+(A - B) mod N = X   ->   B mod N = (A - X) mod N
+
+(A + B) mod N = (B + C) mod N   ->   A mod N = C mod N
+
+
+==========================================================================================
+P     - polynomial time                    - problems solvable in polynomial time
+NP    - nondeterministic polynomial time   - "yes" answer verifiable in polynomial time
+co-NP - complement of NP                   - "no" answer verifiable in polynomial time
+
+NP-complete - the hardest NP problems; problems that are both NP and NP-hard
+NP-hard - problems that are at least as hard as the hardest NP problems
+
+https://en.wikipedia.org/wiki/List_of_NP-complete_problems

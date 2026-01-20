@@ -1,0 +1,239 @@
+
+https://cmake.org/
+https://cmake.org/cmake/help/latest/
+
+====================================
+CMakeLists.txt
+
+cmake_minimum_required
+project
+
+add_executable
+add_library
+add_custom_target
+
+target_compile_features
+target_compile_options
+target_include_directories
+target_link_libraries
+
+set
+option
+
+message
+
+include
+add_subdirectory
+
+find_package  (high-level command)
+find_program  (high-level command)
+find_library  (low-level command)
+find_path     (low-level command)
+
+add_custom_command
+
+enable_testing()
+add_test
+
+cmake_dependent_option
+
+----
+FetchContent
+ExternalProject
+ExternalData
+
+FetchContent is a wrapper around ExternalProject
+FetchContent downloads at configure-time
+ExternalProject downloads at build-time
+
+----
+set(VAR value)
+set(ENV{VAR} value)
+
+message(${VAR})
+message($ENV{VAR})
+
+include(CMakePrintHelpers)
+cmake_print_variables(MY_VARIABLE)
+
+----
+set(CMAKE_CXX_STANDARD 20)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+set(CMAKE_CXX_EXTENSIONS OFF)
+
+set_property(TARGET target PROPERTY CXX_STANDARD 20)
+target_compile_features(target cxx_std_20)
+
+PRIVATE, INTERFACE, PUBLIC
+
+CMAKE_CXX_COMPILER_ID
+CMAKE_CXX_COMPILER
+
+CMAKE_CXX_FLAGS
+CMAKE_CXX_FLAGS_RELEASE
+
+====================================
+mkdir build
+cd build
+cmake .. -DCMAKE_BUILD_TYPE=Release
+cmake --build . --config Release
+
+"-DCMAKE_BUILD_TYPE=Release" is for single-configuration generators
+"--config Release" is for multi-configuration generators
+
+----
+cmake --build . --target <targets>
+
+list targets on linux:
+cmake --build . --target help
+
+on Windows it doesn't work, but you can list all .vcxproj files in build dir:
+dir /s /b build\*.vcxproj
+for /R %f in ("*.vcxproj") do @echo %~nf
+
+----
+cmake --install .
+cmake --install . --prefix <path>
+cmake --install . --config Release
+
+cmake --build . --target install --config Release
+CMAKE_INSTALL_PREFIX
+CMAKE_SKIP_INSTALL_ALL_DEPENDENCY
+
+make DESTDIR=<path> install
+
+DESTDIR != prefix
+install path: <DESTDIR>/<prefix>     (DESTDIR is before prefix)
+
+default prefix:
+linux: /usr/local
+windows: C:/Program Files (x86)  or  C:/Program Files
+
+build/install_manifest.txt
+
+----
+cmake-gui
+ccmake
+
+----
+cmake -P script.cmake
+
+CC=gcc CXX=g++ cmake -S . -B build
+
+-D         - define option
+-L         - list options
+-LA        - list options and advanced options
+-LH, -LAH  - list options in human-readable form
+
+build/CMakeCache.txt
+
+cmake .. -GNinja
+cmake .. -GNinja -DCMAKE_CXX_COMPILER=cl
+cmake .. -GNinja -DCMAKE_CXX_COMPILER=g++
+cmake .. -GNinja -DCMAKE_CXX_COMPILER=clang++
+
+generators: https://cmake.org/cmake/help/latest/manual/cmake-generators.7.html
+
+----
+cmake .. --trace
+
+cmake .. --debug-find
+cmake .. --debug-find > debug_find.txt 2>&1
+
+cmake --system-information > system_info.txt
+
+----
+cmake -E help
+
+cmake -E environment
+cmake -E capabilities
+
+====================================
+config-file packages - packages built with cmake
+find-module packages - packages not built with cmake
+
+config file:       <Package>Config.cmake, <package>-config.cmake
+find-module file:  Find<Package>.cmake
+
+CMAKE_PREFIX_PATH - paths for locating config files
+CMAKE_MODULE_PATH - paths for locating find-module files
+
+https://cmake.org/cmake/help/latest/variable/CMAKE_SYSTEM_PREFIX_PATH.html
+
+----
+CMAKE_PROGRAM_PATH - paths to bin folder of dependencies
+CMAKE_LIBRARY_PATH - paths to lib folder of dependencies
+CMAKE_INCLUDE_PATH - paths to include folder of dependencies
+
+----
+PROJECT_SOURCE_DIR         - source directory of the last call to the project() command
+CMAKE_SOURCE_DIR           - path to the top level of the source tree
+CMAKE_CURRENT_SOURCE_DIR   - path to the source directory currently being processed (currently processed CMakeLists.txt)
+
+CMAKE_ARCHIVE_OUTPUT_DIRECTORY
+CMAKE_LIBRARY_OUTPUT_DIRECTORY
+CMAKE_RUNTIME_OUTPUT_DIRECTORY
+
+----
+BUILD_SHARED_LIBS
+
+CMAKE_WINDOWS_EXPORT_ALL_SYMBOLS
+
+====================================
+include(GNUInstallDirs)
+
+CMAKE_INSTALL_BINDIR="bin"
+CMAKE_INSTALL_LIBDIR="lib"
+CMAKE_INSTALL_INCLUDEDIR="include"
+CMAKE_INSTALL_DATADIR="share"
+CMAKE_INSTALL_INFODIR="share/info"
+CMAKE_INSTALL_LOCALEDIR="share/locale"
+CMAKE_INSTALL_MANDIR="share/man"
+CMAKE_INSTALL_DOCDIR="share/doc/PROJECT_NAME"
+
+
+==========================================================================================
+CTest
+
+enable_testing()
+add_test(<test_name> <executable>)
+add_test(NAME ${test} COMMAND ${test} WORKING_DIRECTORY $<TARGET_FILE_DIR:${test}>)
+
+add_test can take a command, a script, etc. as a parameter
+
+include(GoogleTest)
+gtest_add_tests - old
+gtest_discover_tests - new
+
+----
+ctest
+ctest -C Release
+ctest -C Debug
+ctest -V
+ctest -j2
+ctest -N
+ctest -R <regex>
+ctest --test-dir build
+ctest --output-on-failure
+GTEST_COLOR=1 ctest --output-on-failure
+
+build\Testing\Temporary\LastTest.log
+
+====================================
+CDash
+
+Dashboard
+
+https://open.cdash.org
+https://my.cdash.org
+
+include(CTest)
+CTestConfig.cmake
+
+ctest -D Experimental
+
+ctest -D <mode>[<step>]
+ctest -M <mode> [-T <step>]...
+
+modes: Nightly, Continuous, Experimental
+steps: Start, Update, Configure, Build, Test, MemoryCheck, Coverage, Submit

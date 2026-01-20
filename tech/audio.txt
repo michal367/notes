@@ -1,0 +1,1069 @@
+TODO:
+
+ASIO
+OpenAL
+pre-amp in EAPO on windows???
+
+popular EQ curves (flat, V-shaped, bass boost)
+Harman target curve (for headphones)
+sound signature
+
+intermodulation distortion (IMD)
+phase, phase distortion
+aliasing vs imaging
+colors of noise
+DPC latency
+
+frequency and pitch
+amplitude and volume
+
+https://www.youtube.com/playlist?list=PLtLm8Gt5th7QwY8KT3qdtmyqMzEbUQ9Kb - All You Need to Know About 3D Audio
+
+SRS, TruSurround
+CMSS-3D - Creative Multi Speaker Surround
+SDDS - Sony Dynamic Digital Sound
+
+RightMark 3D Sound
+
+Ambisonics
+
+A3D Alchemy
+https://www.vogons.org/download/file.php?id=41056
+
+A3D-Live
+https://www.neogaf.com/threads/your-old-pc-games-might-sound-the-same-again-theres-an-a3d-aureal-wrapper.881030/
+http://web.archive.org/web/20030212190019/http://www.vortexofsound.com/gamelist/gamelist-a3d.htm
+
+kodeki Bluetooth
+
+https://www.britannica.com/science/sound-physics
+https://lavryengineering.com/pdfs/lavry-sampling-theory.pdf
+https://www.thewelltemperedcomputer.com/index.html
+
+
+
+==========================================================================================
+acoustic wave
+sound wave
+
+sound wave properties:
+frequency - częstotliwość
+amplitude - amplituda
+speed - prędkość
+direction - kierunek
+
+sound wave is longitudinal, mechanical wave
+
+speed of sound in air in 0 degrees Celsius:  c = 331.30 m/s
+speed of sound in air in 20 degrees Celsius: c = 343.21 m/s
+
+----
+infrasound  |20Hz|  audible  |20kHz|  ultrasound
+
+frequencies:
+low/bass     -  20 Hz - 250 Hz
+mid          -  250 Hz - 6 kHz
+high/treble  -  6 kHz - 20 kHz
+te zakresy nie są ogólnie przyjęte i mogą się różnić w zależności od źródła informacji
+
+----
+acoustic phenomena:
+reflection (specular or diffuse) - odbicie (lustrzane lub rozproszone)
+absorption - absorpcja, pochłanianie
+transmission - transmisja, przechodzenie
+diffraction - dyfrakcja, ugięcie
+refraction - refrakcja, załamanie
+interference - interferencja
+Doppler effect - zjawisko Dopplera
+acoustic dispersion - dyspersja akustyczna
+acoustic resonance - rezonans akustyczny
+
+----
+obstruction - przesłonięcie (listener is partially blocked from sound source, e.g. behind a pillar)
+occlusion - zatkanie, niedrożność (listener is completely blocked from sound source, e.g. in the next room)
+
+in some texts, occlusion is umbrella-term for occlusion and obstruction
+
+----
+audio representations:
+physical
+analog
+digital
+
+====================================
+przewodnictwo powietrzne (air conduction)
+przewodnictwo kostne (bone conduction)
+
+====================================
+p - [Pa = N/m^2]      - ciśnienie akustyczne (sound pressure)
+I - [W/m^2 = N/(m*s)] - natężenie dźwięku (sound intensity)
+P - [W = J/s = N*m/s] - moc akustyczna źródła (sound power)
+
+sound pressure and sound intensity are distance-dependent (listener-based)
+sound power is not distance-dependent (source-based)
+
+sound pressure follows the inverse-proportional law
+sound intensity follows the inverse-square law
+
+----
+level - logarithmic quantity (units: bel [B], neper [Np])
+power level: LI, LW
+field level (root-power level): Lp
+
+Lp = 20*log(p / p0)  - [dB SPL] - poziom ciśnienia akustycznego (SPL - sound pressure level)
+LI = 10*log(I / I0)  - [dB SIL] - poziom natężenia dźwięku (SIL - sound intensity level)
+LW = 10*log(P / P0)  - [dB SWL] - poziom mocy akustycznej (SWL - sound power level)
+
+reference values in air for human ear:
+p0 = 20 uPa = 2*10^(-5) Pa
+I0 = 1 pW/m^2 = 10^(-12) W/m^2
+P0 = 1 pW = 10^(-12) W
+
+----
+I0 = p0^2/z0 = p0^2/(rho*c)
+
+I0 - reference sound intensity
+p0 - reference sound pressure
+z0 - characteristic specific acoustic impedance (typical assumption for air: 400 Pa*s/m)
+rho - density of the medium
+c - speed of the sound in the medium
+
+----
+poziom dźwięku [dB SPL/SIL]:
+< 35 dB   - nieszkodliwe dla zdrowia
+35-70 dB  - męczą układ nerwowy, utrudniają wypoczynek
+70-85 dB  - mogą być szkodliwe dla zdrowia
+85-130 dB - powodują schorzenia organizmu ludzkiego
+> 130 dB  - trwałe uszkodzenie słuchu
+
+zwiększęnie o  3 dB odpowiada około 2 razy większemu natężeniu
+zwiększęnie o 10 dB odpowiada 10 razy większemu natężeniu (około 2 razy głośniej dla ucha)
+zwiększęnie o 20 dB odpowiada 100 razy większemu natężeniu
+zwiększenie o  x dB odpowiada 10^(x/10) razy większemu natężeniu
+
+zwiększęnie o  6 dB odpowiada około 2 razy większemu ciśnieniu
+zwiększęnie o  x dB odpowiada 10^(x/20) razy większemu ciśnieniu
+
+http://www.sengpielaudio.com/calculator-soundlevel.htm
+
+----
+equal-loudness contour - krzywa izofoniczna
+
+poziom głośności (loudness level) [fon (phon)]
+głośność (loudness) [son (sone)]
+
+loudness != volume
+
+weighting filter
+A-weighting (approximation of 40 phons; most popular)
+B-weighting (approximation of 70 phons)
+C-weighting (approximation of 100 phons; second popular)
+D-weighting
+G-weighting (for infrasound)
+Z-weighting (zero weighting, flat)
+
+----
+VU - volume unit
+
+Peak
+True Peak (dBTP)
+
+RMS - root mean square
+
+LKFS - loudness, K-weighted, relative to full scale
+LUFS - loudness units relative to full scale
+LKFS = LUFS
+
+M - momentary
+S - short-term
+I - integrated (long-term)
+
+Peak, RMS and LUFS are in dBFS scale
+True Peak is in dBTP scale, which is dBFS
+
+----
+B - bel
+dB = 1/10 B
+
+dB SPL
+dB SIL
+dB SWL
+dB re 20uPa   - dB SPL relative to 20uPa
+dB re 1pW/m^2 - dB SIL relative to 1pW/m^2
+dB re 1pW     - dB SWL relative to 1pW
+
+dBr - decibel relative
+dBFS - decibel relative to full scale (0 dBFS is full scale)
+dBc - decibel relative to carrier
+
+dBTP - decibel true peak
+
+dBA, dBB, dBC, dBD, dBG, dBZ - weighted decibels
+dB(A), dB(B), dB(C), dB(D), dB(G), dB(Z) - weighted decibels
+
+dBV - decibel relative to 1 V RMS
+dBu - decibel relative to around 0.775 V RMS (600 ohm, 1 mW)
+dBm - decibel relative to 1 mW
+
+
+==========================================================================================
+Nyquist–Shannon sampling theorem
+f_samples > 2 * f_signal
+
+Nyquist frequency (f_samples / 2)
+Nyquist rate (f_signal * 2)
+
+Nyquist frequency is a property of a discrete-time signal
+Nyquist rate is a property of a continuous-time signal
+
+bandwidth
+
+----
+aliasing
+temporal aliasing (e.g. in audio, video)
+spatial aliasing (e.g. in images)
+
+folding around Nyquist frequency
+
+anti-aliasing filter
+low-pass filter is used for anti-aliasing
+it should cut-off all frequencies above Nyquist frequency
+this filter is used in ADC
+
+====================================
+sample rate (n*44.1 kHz, n*48 kHz) - częstotliwość próbkowania
+bit depth (8-bit, 16-bit, 24-bit, 32-bit) - głębia bitowa
+number of channels - liczba kanałów
+
+----
+resolution = 2^(bit depth)
+resolution impacts amount of noise
+
+bit rate [bps]
+
+dynamic range (DR, DNR) [dB] - zakres dynamiki
+DNR = 20 * log_10(2^(bit depth))
+
+signal-to-noise ratio (SNR, S/N) [dB]
+signal-to-quantization-noise ratio (SQNR) [dB]
+
+signal-to-noise and distortion ratio (SINAD) [dB]
+
+in modern audio devices values of DNR and SNR are equal
+
+in theory 24-bit depth gives 144 dB DNR
+but in practice most 24-bit converters give around 120 dB DNR due to "noise" (they are about 21-bit depth)
+ENOB - effective number of bits
+
+headroom
+
+quantization
+
+----
+CD  - 16 bit; 44.1 kHz
+DVD - 16, 20, 24 bit; 48, 96 kHz
+BD  - 16, 20, 24 bit; 48, 96, 192 kHz
+
+----
+noise != distortion
+
+noise - unwanted external signal
+distortion - unwanted change of desired signal
+
+noise floor
+
+linear distortion
+non-linear distortion
+
+soft clipping (in analog recording)
+hard clipping (in digital recording)
+
+----
+harmonic - harmoniczna, składowa harmoniczna
+1st harmonic = fundamental frequency
+other harmonics = higher harmonics
+
+harmonic distortion - zniekształcenie harmoniczne
+harmonic distortion in audio are fake harmonics that were generated by the electronics
+
+THD - Total Harmonic Distortion - współczynnik zawartości harmonicznych, poziom zniekształceń harmonicznych
+THD+N - THD + noise
+THD[dB] = 20*log(THD[%] / 100)
+
+in audio context: THD+N[dB] = -SINAD[dB]
+
+----
+spurious signal / spur - unwanted signal that is not random noise
+harmonics are a subset of spurious signals
+
+carrier signal - maximum signal component
+
+spurious-free dynamic range (SFDR) [dBc]
+
+----
+jitter
+
+sampling jitter
+
+----
+przenik - crosstalk
+przesłuch (w telefonii, radiofonii, audio)
+prześwit (w telewizji)
+
+----
+frequency response
+impulse response
+
+amplitude response  (function: freq -> amplitude diff)
+phase response      (function: freq -> phase diff)
+
+widmo dźwięku/akustyczne (sound/acoustic spectrum)
+spektrogram (spectrogram)
+
+====================================
+PCM - pulse-code modulation
+
+----
+PDM - pulse-density modulation
+DSD - Direct Stream Digital (based on PDM)
+
+SACD - Super Audio Compact Disc
+
+DSD transport:
+native
+DoP - DSD over PCM
+
+24 bits DoP frame:
+8 bits DSD marker
+16 bits DSD audio
+
+DSD64   - 64   x 44.1 kHz = 2.8224 MHz
+DSD128  - 128  x 44.1 kHz = 5.6448 MHz
+DSD256  - 256  x 44.1 kHz = 11.2896 MHz
+DSD512  - 512  x 44.1 kHz = 22.5792 MHz
+DSD1024 - 1024 x 44.1 kHz = 45.1584 MHz
+
+DSD64 DoP  - 24 bit, 176.4 kHz PCM
+DSD128 DoP - 24 bit, 352.8 kHz PCM
+DSD256 DoP - 24 bit, 705.6 kHz PCM
+
+DXD - Digital eXtreme Definition (24 bit, 352.8 kHz)
+
+DSD mixing:
+DSD -> analog -> DSD
+DSD -> PCM/DXD -> DSD
+
+====================================
+dither
+intentionally adding noise to audio
+used to randomize quantization error
+it preserves low level information and prevents correlated distortion
+useful when reducing audio resolution to 16-bit depth or lower
+
+dither amplitude is in LSB units of target resolution
+LSB - least significant bit
+
+----
+noise shaping
+
+----
+POW-R - Psychoacoustically Optimized Wordlength Reduction
+
+====================================
+audio normalization types:
+peak normalization
+loudness normalization
+
+normalization != dynamic range compression
+but there is possibility to apply dynamic range compression in case of clipping due to normalization
+
+----
+ReplayGain (RG)
+Sound Check
+
+ReplayGain modes:
+track
+album
+
+ReplayGain loudness analysis methods:
+classic (RMS)
+EBU R 128
+
+====================================
+mono sound / monophonic sound
+stereo sound / stereophonic sound
+surround sound / multichannel audio
+spatial sound / 3D audio
+
+----
+channel-based audio
+object-based audio
+
+----
+8.1.4.4:
+8 channels around / primary channels
+1 low frequency effects (LFE) channels
+4 channels above / overhead channels
+4 channels below
+
+----
+L/LF - Left / Left Front
+R/RF - Right / Right Front
+C - Center
+LFE - Low Frequency Effects
+Lb - Left Back
+Rb - Right Back
+Ls - Left Surround
+Rs - Right Surround
+
+----
+Dolby Laboratories
+DTS (Digital Theater System)
+
+Dolby Digital / AC-3 (5.1)
+Dolby Digital EX (do 7.1)
+Dolby Digital Live
+Dolby Digital Plus (do 13.1)
+Dolby TrueHD (do 13.1)
+Dolby Atmos (dowolnie, np. 5.1.2)
+
+DTS Digital Surround (5.1)
+DTS-HD High Resolution (do 7.1)
+DTS-HD Master Audio (do 7.1)
+DTS:X (dowolnie)
+
+AC3 - Audio Compression 3
+
+----
+virtual spatial sound on headphones:
+Dolby Atmos for Headphones
+DTS Headphone:X
+Windows Sonic for Headphones
+THX Spatial Audio
+wbudowane w słuchawki
+
+true 7.1
+virtual 7.1
+
+HRTF - head-related transfer function
+HRIR - head-related impulse response
+
+https://airtable.com/appayGNkn3nSuXkaz/shruimhjdSakUPg2m/tbloLjoZKWJDnLtTc
+
+----
+Dolby Access
+DTS Sound Unbound
+
+====================================
+DirectSound3D (DS3D) - component of DirectSound, which is component of DirectX
+X3DAudio - used with XAudio2
+OpenAL - Open Audio Library
+
+----
+EAX - Environmental Audio Extensions
+EAX != spatial sound
+EAX = environmental sound effects (reverb etc.)
+
+----
+A3D - Aureal 3-Dimensional
+A3D = spatial sound + environmental sound effects (using wavetracing algorithms)
+
+S-3DPA - Sensaura 3D Positional Audio
+
+----
+OpenAL (by Creative Labs)
+OpenAL Soft (open-source)
+Rapture3D OpenAL (paid)
+
+DSOAL - A DirectSound wrapper for OpenAL (it uses OpenAL Soft)
+Creative ALchemy
+
+dsound.dll - DirectSound
+OpenAL32.dll - OpenAL
+soft_oal.dll - OpenAL Soft
+rapture3d_oal.dll - Rapture3D OpenAL
+
+https://openal.org/ - by Creative Labs
+https://openal-soft.org/
+https://github.com/kcat/openal-soft
+https://www.blueripplesound.com/rapture3d_user
+
+https://github.com/kcat/dsoal
+http://vaporeon.io/hosted/dsoal-builds/
+
+----
+EFX - Effects Extension (in OpenAL)
+
+----
+video game audio middlewares:
+FMOD - Firelight MOD
+Wwise - Wave Works Interactive Sound Engine
+Elias
+Fabric
+MMS - Miles Sound System (earlier: AIL - Audio Interface Library)
+
+Steam Audio
+
+
+==========================================================================================
+recording
+mixing
+mastering
+
+playback
+
+====================================
+audio effects
+
+time-based audio effects: echo/delay, reverb
+modulation audio effects: phasing, flanging, chorus, tremolo, vibrato
+dynamic audio effects: distortion, compression, expansion, gating
+spectral audio effects: filtering, equalizer
+
+dry - without effects
+wet - with effects
+
+----
+reverb / reverberation - pogłos / rewerberacja
+
+analog: chamber reverb, plate reverb, spring reverb
+digital: algorithmic reverb, convolution reverb
+
+====================================
+amplification
+attenuation
+
+----
+fading
+fade-in
+fade-out
+
+----
+panning (name comes from PAN knob which is short for "panorama"/"panoramic")
+
+hard pan
+
+stereo image
+stereo width
+
+balance != pan
+
+====================================
+sound design
+
+sound synthesis (e.g. additive, subtractive, FM, wavetable, sample-based)
+
+wave shapes: sine, square, triangle, sawtooth
+
+envelope (amplitude envelope or filter envelope)
+ADSR - attack, decay, sustain, release
+oscillator -> filter -> amplifier
+
+----
+synthesizer/synth
+sampler
+sequencer
+
+tracker / music tracker (type of sequencer)
+
+----
+GM - General MIDI
+GS - General Standard / General Sound (extension of GM standard by Roland)
+XG - Extended General MIDI (extension of GM standard by Yamaha)
+
+sound module (moduł brzmieniowy)
+
+Roland Sound Canvas
+Yamaha MU
+Microsoft GS Wavetable Synth
+
+DLS - downloadable sound (.dls)
+SoundFont (.sf2)
+
+SMF - standard MIDI file (.mid)
+
+====================================
+VST - Virtual Studio Technology
+AU - Audio Unit
+AAX - Avid Audio eXtension
+
+VST instrument (VSTi)
+VST effects (VSTfx)
+VST MIDI effects
+
+VST host - app that can run VST plugins
+
+====================================
+Audacity (audio editor)
+
+----
+DAW - Digital Audio Workstation
+
+DAWs:
+FL Studio
+REAPER
+Ableton Live
+Cubase
+Pro Tools
+Cakewalk
+
+
+==========================================================================================
+DAC (Digital to Analog Converter) - przetwornik cyfrowo-analogowy (do głośników/słuchawek)
+ADC (Analog to Digital Converter) - przetwornik analogowo-cyfrowy (do mikrofonu)
+
+AMP (amplifier) - wzmacniacz
+PRE-AMP (preamplifier) - przedwzmacniacz - wzmacnia napięcie
+Power AMP - końcówka mocy - wzmacnia natężenie i napięcie
+wzmacniacz zintegrowany = PRE-AMP + Power AMP
+
+najpopularniejsze klasy wzmacniaczy:
+A, AB, D
+
+DSP (Digital Signal Processor)
+
+karta dźwiękowa = DAC + AMP + ADC
+amplituner (AVR - audio/video receiver) = wzmacniacz + tuner
+
+interfejs audio
+
+słuchawki
+głośniki
+soundbar
+
+odtwarzacz MP3
+odtwarzacz płyt
+odtwarzacz sieciowy (streamer)
+
+odtwarzacz (player) - zawiera DAC; wyjście analogowe
+transport - nie zawiera DAC; wyjście cyfrowe
+
+deck - odtwarzacz bez wbudowanego wzmacniacza i głośników
+
+EQ (equalizer) - korektor
+graphic EQ / fixed band EQ
+parametric EQ
+
+mixer
+
+kontroler (tylko kontroluje zewnętrznego DAW, audio nie przechodzi przez kontroler)
+konsola (audio przechodzi przez konsolę)
+
+----
+głośnik
+zestaw głośnikowy (potocznie: kolumna głośnikowa) - kilka głośników w jednej obudowie
+zestaw głośnikowy != zestaw głośników
+monitory studyjne (głośniki odsłuchowe)
+
+głośniki aktywne (active/powered) - mają wbudowany wzmacniacz
+głośniki pasywne (passive/nonpowered) - nie mają wbudowanego wzmacniacza
+
+desktop/computer speakers
+bookshelf speakers
+tower/floorstanding speakers
+
+speakers:
+subwoofer - low freqs
+woofer - low and mid freqs
+mid-range - mid freqs
+tweeter - high freqs
+full-range - all freqs
+
+----
+słuchawki
+zestaw słuchawkowy (słuchawki z mikrofonem)
+
+słuchawki:
+nauszne (on-ear)
+wokółuszne (over-ear)
+douszne (earphones)
+dokanałowe (in-ear)
+
+zamknięte (closed-back)
+półotwarte (semi-open)
+otwarte (open-back)
+
+TWS - true wireless stereo
+IEM - in-ear monitor
+
+słuchawki kostne (bone conduction headphones)
+
+----
+mikrofon:
+dynamic - dynamiczny (magnetoelektryczny)
+condenser - pojemnościowy (elektrostatyczny)
+
+pop filtr
+gąbka
+
+zasilanie fantomowe (phantom power)
+
+PAD - passive attenuation device
+
+DI Box - Direct Box
+
+microphone levels in Windows settings:
+level, "Microphone"
+boost, "Microphone Boost" (digital gain)
+
+====================================
+signal levels:
+phono level
+microphone level
+instrument level
+line level
+modular level
+speaker level
+
+----
+mic-in
+line-in, line-out
+aux-in, aux-out
+
+AUX - auxiliary
+
+====================================
+6.35 mm (1/4 inch) jack
+3.5 mm (1/8 inch) jack (minijack)
+2.5 mm (1/10 inch) jack (microjack)
+
+TS, TRS, TRRS
+T - Tip (końcówka)
+R - Ring (pierścień)
+S - Sleeve (tuleja)
+
+XLR (X - Cannon X, L - latching mechanism, R - rubber insulation)
+DIN (Deutsches Institut für Normung)
+RCA (Radio Corporation of America) - coaxial
+BNC (Bayonet Neill–Concelman) - coaxial
+TOSLINK (Toshiba Link), Mini-TOSLINK - optical
+
+cinch = RCA
+
+interconnect (interkonekt / kabel połączeniowy) - kabel łączący ze sobą wyjście i wejście liniowe
+
+zbalansowany (np. XLR, mono TRS)
+niezbalansowany (np. RCA, mono TS)
+
+----
+S/PDIF (Sony/Philips Digital Interface)
+ADAT Lightpipe
+AES3 / AES/EBU
+MADI / AES10 (Multichannel Audio Digital Interface)
+
+ADAT - Alesis Digital Audio Tape
+AES - Audio Engineering Society
+EBU - European Broadcasting Union
+
+TOSLINK używa S/PDIF
+RCA i BNC może używać m.in. S/PDIF
+
+----
+HDMI - High Definition Multimedia Interface (video + audio)
+DP - DisplayPort (video + audio)
+
+HDMI ARC - HDMI Audio Return Channel
+HDMI eARC - HDMI Enhanced ARC
+
+----
+MIDI - Musical Instrument Digital Interface
+dane MIDI są przesyłane za pomocą DIN, USB lub TRS
+
+====================================
+bi-wire
+bi-amp
+
+crossover frequency (COF)
+
+====================================
+CC - Compact Cassette (audio cassette, cassette tape)
+DCC - Digital Compact Cassette
+DAT - Digital Audio Tape
+
+CD - Compact Disc
+DVD - Digital Video Disc
+BD - Blu-ray Disc
+
+====================================
+knob
+slider
+
+----
+pot - potentiometer
+
+potentiometer taper - relationship between position and resistance
+
+linear taper
+logarithmic/audio taper
+reverse logarithmic taper
+
+====================================
+UAC - USB Audio Class
+UAC1, UAC2, UAC3
+
+USB isochronous (fixed-bandwidth) synchronization types:
+synchronous
+adaptive
+asynchronous
+
+====================================
+oversampling
+
+non-oversampling (NOS) DAC - it doesn't use oversampling and digital filters
+oversampling DAC - it uses oversampling and digital filters
+
+oversampling and interpolation filter  -->  digital to analog conversion  -->  reconstruction filter
+
+----
+reconstruction filter = anti-imaging filter
+it is low-pass filter
+
+DAC reconstruction filter characteristics:
+roll off: fast/sharp, slow
+phase: linear, minimum / short delay
+
+ringing
+pre-ringing
+post-ringing
+
+fast roll-off starts at higher frequency and produces more ringing
+slow roll-off starts at lower frequency and produces less ringing
+linear phase gives the same amount of pre-ringing and post-ringing
+minimum phase gives less pre-ringing and more post-ringing
+
+fast roll-off - less aliasing, more ringing
+slow roll-off - more aliasing, less ringing
+
+
+==========================================================================================
+uncompressed:
+WAV
+AIFF - Audio Interchange File Format
+
+lossless:
+FLAC - Free Lossless Audio Codec
+ALAC - Apple Lossless Audio Codec
+WMA Lossless - Windows Media Audio Lossless
+Monkey's Audio
+WavPack
+
+lossy:
+MP3 - MPEG-1/MPEG-2 Audio Layer III
+AAC - Advanced Audio Coding
+Vorbis
+Opus
+WMA - Windows Media Audio
+Musepack/MPC
+
+----
+CBR - constant bitrate
+VBR - variable bitrate
+
+----
+official max MP3 bitrate: 320kbps
+official max Vorbis bitrate: 500kbps
+official max Opus bitrate: 510kbps
+
+AAC > MP3
+Opus > Vorbis > MP3
+e.g. 256kbps AAC has better audio quality than 256kbps MP3
+
+https://homedjstudio.com/audio-bitrates-formats/
+
+very good "transparency":
+MP3     - 320kbps
+AAC     - 256kbps
+Vorbis  - 256kbps (-q8)
+Opus    - 192kbps
+
+killer sample
+
+----
+joint encoding
+joint stereo
+
+
+==========================================================================================
+Windows audio APIs:
+WaveOut
+DirectSound
+WASAPI - Windows Audio Session API
+
+ASIO - Audio Stream Input/Output
+
+----
+Linux audio APIs:
+OSS - Open Sound System
+ALSA - Advanced Linux Sound Architecture
+
+----
+Mac audio APIs:
+Core Audio
+
+----
+web browsers use Web Audio API
+html5 <audio> element  !=  Web Audio API
+https://stackoverflow.com/questions/13121250/whats-the-difference-between-web-audio-and-html5-audio-anyway
+
+====================================
+WASAPI modes:
+shared
+exclusive
+
+WASAPI output modes:
+push
+event (pull)
+
+
+==========================================================================================
+capturing audio output:
+Stereo Mix / What U Hear / Wave Out Mix - combines audio input and output (microphone and computer audio)
+WASAPI loopback
+physical loopback cable
+
+----
+sidetone - microphone monitoring
+
+====================================
+audio softwares:
+Realtek Audio Console
+Dolby Audio X2 (DAX2)
+SteelSeries Nahimic
+SteelSeries Sonar
+Sound Blaster Connect
+Sound Blaster Command
+Creative App
+
+----
+TODO: EAPO - Equalizer APO (APO - Audio Processing Object)
+TODO: HeSuVi - Headphone Surround Virtualization for Equalizer APO
+
+TODO: ASIO4ALL
+
+----
+VAC - Virtual Audio Cable
+
+Voicemeeter
+Voicemeeter Banana
+Voicemeeter Potato
+
+----
+Praat
+
+TODO: SoX - Sound eXchange
+TODO: REW - Room EQ Wizard
+TODO: RMAA - RightMark Audio Analyzer
+
+----
+music visualizers:
+MilkDrop
+MilkDrop3 - https://github.com/milkdrop2077/MilkDrop3
+projectM - https://github.com/projectM-visualizer/projectm
+5HT - https://www.kaleidosync.com/
+Butterchurn Visualizer - https://butterchurnviz.com/
+Monkey Hi Hat - https://github.com/MV10/monkey-hi-hat
+
+====================================
+resampling:
+by software (application, OS)
+by hardware (sound card)
+
+SRC - sample rate converter
+
+https://src.infinitewave.ca/
+
+====================================
+monaural
+binaural
+
+sound localization cues:
+interaural level difference (ILD)
+interaural time difference (ITD)
+head-related transfer function (HRTF)
+
+====================================
+holographic audio imaging
+
+soundstage - size of sound space (width, depth, height)
+imaging - accuracy of placement, size and focus of individual sounds
+
+====================================
+8-bit music != 8-bit depth music
+8-bit music is created on 8-bit processor
+
+====================================
+Hi-Fi - high fidelity
+
+SFX - sound effects
+
+MME - Multimedia Extensions (also WinMM - Windows Multimedia)
+TODO: czy MME to to samo co WaveOut API?
+KS - Kernel Streaming
+
+MQA - Master Quality Authenticated
+
+bit-perfect - zgodność bitowa (w domenie cyfrowej)
+
+comb filtering
+
+vocoder - voice encoder
+talkbox
+autotune/Auto-Tune - type of pitch correction tool
+
+====================================
+https://open.spotify.com/
+https://music.youtube.com/
+https://music.amazon.com/
+https://music.apple.com/ - paid only
+https://tidal.com/ - paid only
+https://qobuz.com/ - paid only (not available in Poland)
+
+https://soundcloud.com/
+https://bandcamp.com/
+https://mixcloud.com/
+https://audio.com/
+
+====================================
+https://www.quora.com/Can-you-hear-the-difference-in-quality-between-24bit-and-32bit-192khz-music-files
+https://www.quora.com/What-sample-rate-and-bit-depth-are-most-professional-studios-using-to-record-music-audio
+
+http://www.tonmeister.ca/wordpress/2023/10/03/snr-vs-dnr/
+
+https://www.soundguys.com/general-audio/
+
+https://www.hifi.pl/porady/
+https://www.hifi.pl/slownik/
+
+https://www.youtube.com/@akashmurthy/playlists
+
+https://www.youtube.com/playlist?list=PLrnjie9klQEkZGar3zZ4hRurU_kUDk7Md
+
+https://autoeq.app/
+https://github.com/jaakkopasanen/AutoEq/tree/master/results
+
+https://www.audiosciencereview.com/forum/index.php?threads/ending-the-windows-audio-quality-debate.19438/
+
+https://people.xiph.org/~xiphmont/demo/neil-young.html
+https://xiph.org/video/
+
+https://www.purepc.pl/creative-sound-blaster-historia-kart-dzwiekowych-kiedys-to-bylo
+
+====================================
+free hires audio
+
+https://www.24bit96.com/24bit96khz-download-sites/hd-music-download.html
+
+http://web.archive.org/web/20220929045549/http://www.2l.no/hires/
+https://www.nativedsd.com/product/ndsd017-nativedsd-music-free-starter-pack/
+https://bluecoastmusic.com/free-downloads
+https://oppodigital.azurewebsites.net/hra/dsd-by-davidelias.aspx
+https://www.lessloss.com/high-resolution-audiophile-recordings-c-68.html
+https://www.soundkeeperrecordings.com/format.htm
+https://pierredelaruescores787ad8.webflow.io/audio
+
+comparison of DSD and DXD from NativeDSD:
+https://www.dropbox.com/sh/buuj82jxj5dbpkr/AADvk4okPdF0Clz4LOaMcsOua
+
+----
+samples for lossy compression tests:
+https://lame.sourceforge.io/download/samples/

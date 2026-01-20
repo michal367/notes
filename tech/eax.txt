@@ -1,0 +1,79 @@
+
+There are 4 methods to enable EAX on Windows Vista and above.
+They are divided into 2 approaches:
+- through emulated DirectSound, that uses OpenAL underneath (2, 4)
+- through OpenAL directly (1, 3)
+
+Some games support only the first approach
+
+Games with EAX support:
+https://en.wikipedia.org/wiki/Environmental_Audio_Extensions#Games_with_EAX_Support
+
+
+==================================================
+1. OpenAL Soft
+
+https://openal-soft.org/
+https://github.com/kcat/openal-soft
+https://github.com/kcat/openal-soft/blob/master/alsoftrc.sample
+
+copy soft_oal.dll to the game directory and rename it to OpenAL32.dll
+if you want to change the default settings of OpenAL Soft, then download alsoftrc.sample to the game directory, rename it to alsoft.ini, and change the options you want. Another alternative is to use alsoft-config.exe program.
+
+OpenAL32.dll can also be located in C:\Windows\System32 or C:\Windows\SysWOW64
+alsoft.ini can also be located in %APPDATA%
+
+files in the game directory:
+- OpenAL32.dll
+- alsoft.ini
+
+--------------------------------------------------
+2. DSOAL (A DirectSound wrapper for OpenAL)
+
+https://github.com/kcat/dsoal/
+http://vaporeon.io/hosted/dsoal-builds/
+
+copy files to the game directory
+you can change the settings of OpenAL Soft in alsoft.ini
+
+files in the game directory:
+- dsound.dll
+- dsoal-aldrv.dll
+- alsoft.ini
+
+--------------------------------------------------
+3. OpenAL (by Creative Labs)
+
+http://www.openal.org/
+
+install OpenAL (using oalinst.exe) and it will create OpenAL32.dll in C:\Windows\System32 and C:\Windows\SysWOW64
+
+--------------------------------------------------
+4. Creative ALchemy
+
+it requires Creative sound card to work
+to work on other sound cards you need to use ALchemy Universal (obsolete) or ALchemy Restriction Remover - more info: https://www.pcgamingwiki.com/wiki/Glossary:Sound_card#Creative
+
+Creative ALchemy 1.45.19 (19 Nov 2018):
+https://support.creative.com/Downloads/searchdownloads.aspx?nOS=10&nlanguagelocale=1033&strstring=alchemy&showdetails=1
+Creative ALchemy 1.45.20 (2019):
+https://community.pcgamingwiki.com/files/file/68-creative-alchemy/
+
+install Creative ALchemy and add a game in this program
+this will create files in a specified location
+
+files in the game directory:
+- dsound.dll
+- dsound.ini
+
+
+==================================================
+Thief Gold with TFix supports both approaches
+
+Thief Gold audio settings for OpenAL Soft (1) and OpenAL (3):
+- Hardware Acceleration: OpenAL
+- EAX Setting: ON
+
+Thief Gold audio settings for DSOAL (2) and Creative ALchemy (4):
+- Hardware Acceleration: ON
+- EAX Setting: ON

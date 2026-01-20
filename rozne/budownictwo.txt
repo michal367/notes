@@ -1,0 +1,1491 @@
+
+przegroda (pionowa, pozioma, skośna)
+
+----
+ściana nośna
+ściana działowa
+
+narożnik wewnętrzny
+narożnik zewnętrzny
+
+----
+materiały do budowy ścian:
+beton (zwykły, zbrojony)
+cegły (ceramiczne, silikatowe)
+bloczki (z betonu komórkowego, silikatowe, betonowe, gipsowe)
+pustaki (ceramiczne, betonowe, keramzytowe/keramzytobetonowe, żużlowe/żużlobetonowe)
+płyty gk
+płyty OSB
+drewno
+kamień
+glina
+metal
+szkło
+
+płyta gk, płyta gipsowo-kartonowa, płyta karton-gips, płyta gipsowa, płyta regipsowa, regips
+
+ściana murowana - z cegieł, bloczków, pustaków lub kamienia
+
+----
+wytrzymałość na ściskanie (compressive strength) - [Pa]
+
+----
+beton
+beton zbrojony
+beton komórkowy
+
+beton zbrojony:
+żelbet/żelazobeton = stal + beton
+strunobeton = naprężona stal (naciąg przed zabetonowaniem) + beton
+kablobeton = naprężona stal (naciąg po zabetonowaniu) + beton
+
+beton komórkowy:
+gazobeton = substancja gazotwórcza + beton
+pianobeton = środek pianotwórczy + beton
+
+----
+ława fundamentowa
+płyta fundamentowa
+
+wieniec stropowy
+
+szalunek
+szalowanie/deskowanie
+rozszalowanie
+
+----
+cokół (cofnięty lub wystający)
+
+opaska
+
+----
+TODO: grunt, farba podkładowa
+TODO: cement, zaprawa, tynk, klej, gładź, masa, gips
+TODO: https://muratordom.pl/wnetrza/prace-wykonczeniowe/gladz-czy-masa-szpachlowa-czym-sie-rozni-masa-szpachlowa-od-gladzi-kiedy-stosowac-gladz-a-kiedy-szpachlowke-aa-znJa-YzHg-RdjV.html
+
+TODO: zaprawy: betonowa, wyrównująca, klejowa, tynkarska, murarska, cienkowarstwowa (do bloczków)
+tynk - zaprawa tynkarska
+
+tynk mozaikowy/żywiczny/kamyczkowy / marmolit
+tynk japoński/bawełniany
+
+----
+wykończenia ścian:
+farba
+tapeta
+płytki (ceramiczne, kamienne)
+tynk dekoracyjny/strukturalny, farba strukturalna
+betonowe płyty architektoniczne/dekoracyjne
+mikrocement/mikrobeton
+okładzina kamienna
+okładzina drewniana (np. boazeria, lamele, panele, płyty)
+TODO: ...
+
+lamperia
+
+====================================
+podkład podłogowy / gładź podłogowa / wylewka / jastrych / szlichta
+
+wylewki: cementowa, betonowa, anhydrytowa
+wylewka zwykła lub samopoziomująca
+
+----
+legary
+
+----
+posadzki / wykończenia podłóg:
+parkiet (klepki, mozaika)
+deski/dyle (lite, warstwowe)
+panele (drewniane, laminowane, winylowe)
+wykładzina (dywanowa, elastyczna (PVC, linoleum, kauczukowa))
+płytki (ceramiczne, kamienne)
+posadzka betonowa (np. surowy beton, beton polerowany, lastriko/lastryko/terazzo, mikrocement/mikrobeton)
+posadzka żywiczna
+korek
+
+----
+sposoby montażu:
+podłoga pływająca
+podłoga klejona
+podłoga przybijana lub przykręcana
+
+----
+zabezpieczenia posadzek drewnianych:
+lakier
+olej
+wosk
+olejowosk
+
+----
+v-fuga / fazowanie
+
+====================================
+więźba dachowa - drewniany szkielet dachu
+
+więźba tradycyjna
+więźba prefabrykowana
+
+murłata
+krokiew, krokwie
+jętka
+płatew, płatwie
+zastrzał/miecz
+
+wiązar/więzar
+
+----
+kalenica główna / grzbiet
+kalenica narożna / naroże
+kosz
+
+----
+folia dachowa - folia niskoparoprzepuszczalna
+membrana dachowa - folia wysokoparoprzepuszczalna
+
+folia paroizolacyjna / paroizolacja
+
+papa (podkładowa lub wierzchniego krycia)
+
+----
+kontrłata
+łata
+
+deskowanie dachu
+
+----
+TODO: pokrycia dachowe
+
+====================================
+materiały termoizolacyjne (potocznie: ocieplenie) ścian, stropów i dachu:
+styropian/EPS (biały lub grafitowy)
+styrodur/XPS
+wełna mineralna (skalna/kamienna lub szklana)
+piana PUR/PU/poliuretanowa (otwartokomórkowa lub zamkniętokomórkowa)
+płyta PIR/poliizocyjanuranowa
+celuloza
+
+kruszywa termoizolacyjne: perlit, keramzyt, wermikulit
+
+====================================
+powierzchnia zabudowy
+
+powierzchnia całkowita
+powierzchnia netto
+powierzchnia użytkowa
+
+całkowita >= netto >= użytkowa
+
+----
+metraż:
+długość [m]
+powierzchnia [m^2]
+kubatura [m^3]
+
+----
+kondygnacja
+
+piętro
+parter
+piwnica
+
+poddasze
+strych - poddasze nieużytkowe
+antresola
+suterena
+
+----
+balkon klasyczny (wspornikowy, podwieszany, podparty/dostawny)
+balkon francuski / portfenetr
+loggia
+taras
+
+
+==========================================================================================
+stolarka otworowa (drzwiowa i okienna)
+
+----
+otwór (drzwiowy, okienny)
+ościeże - wewnętrzny bok otworu
+
+skrzydło (drzwiowe, okienne)
+ościeżnica/futryna - rama
+
+słupek (stały lub ruchomy)
+ślemię
+
+próg
+nadproże
+
+framuga - wnęka
+
+przylga/felc
+
+dostawka (boczna, górna)
+świetlik (doświetle, naświetle) - dostawka przeszklona
+
+okucia - metalowe elementy
+
+----
+klamka
+pochwyt
+gałka
+
+szyld (długi lub krótki/dzielony (rozety))
+
+----
+zamek mechaniczny (na klucz, na kłódkę, szyfrowy mechaniczny, wrzeciądz i skobel, zapornica, zasuwa, hak)
+zamek elektromagnetyczny (na przycisk, na kartę, szyfrowy elektroniczny, biometryczny)
+
+zamek wpuszczany lub wierzchni
+zamek centralny/główny lub dodatkowy
+
+zamek zatrzaskowy
+
+zasuwnica
+
+zapadka
+rygiel
+
+kantrygiel / zasuwa czołowa
+
+fail-safe
+fail-secure
+
+----
+wkładka bębenkowa
+
+wkładka z zabierakiem
+wkładka z zębatką
+
+----
+zawias/zawiasa
+
+zawias czopowy:
+wkręcany lub przykręcany
+dwuczęściowy/dwuskrzydełkowy lub trzyczęściowy/trzyskrzydełkowy
+nakładany lub splatany
+czop stały lub wyjmowany
+
+zawias ukryty/niewidoczny/wpuszczany
+zawias wahadłowy/sprężynowy
+
+zawias pasowy
+
+----
+prowadnica
+wózek
+
+----
+wizjer/judasz
+kołatka
+samozamykacz/domykacz
+czujnik otwarcia drzwi
+
+zatrzask balkonowy
+
+odbojnik
+klin
+podpórka/stopka/nóżka
+
+uszczelka szczotkowa
+
+drzwiczki dla zwierząt
+
+----
+kratka wentylacyjna
+tuleje wentylacyjne
+podcięcie wentylacyjne, skrót rekuperacyjny
+szczelina wentylacyjna
+
+https://www.maszroom.com/blog/dlaczego-tulejom-wentylacyjnym-mowie-nie/
+
+----
+drzwi/okno lewe - otwierając do siebie, zawiasy są po lewej stronie
+drzwi/okno prawe - otwierając do siebie, zawiasy są po prawej stronie
+
+----
+rodzaje drzwi według sposobu otwierania:
+rozwierane
+wahadłowe
+obrotowe
+przesuwne
+składane/łamane
+harmonijkowe
+
+----
+drzwi specjalistyczne:
+techniczne
+antywłamaniowe (klasy RC - Resistance Class)
+dźwiękoszczelne/akustyczne (wskaźniki Rw, RA1, RA2)
+energooszczędne i pasywne (współczynnik U)
+przeciwpożarowe (klasy EI - Integrity and Insulation)
+antypaniczne/ewakuacyjne
+wodoodporne
+
+----
+klasa przepuszczalności powietrza - 1-4
+klasa wodoszczelności - 1A-9A, 1B-7B (A - nieosłonięte, B - osłonięte)
+
+====================================
+okno:
+nieotwierane / stałe
+uchylne
+rozwierne
+rozwierno-uchylne
+odchylne
+odstawne
+obrotowe
+przesuwne
+przesuwne góra-dół (sash)
+
+rodzaje okien rozwiernych wg konstrukcji (w Polsce):
+krosnowe (pojedyncze skrzydła)
+skrzynkowe (osobne podwójne skrzydła, obydwa otwierane do wewnątrz)
+ościeżnicowe/polskie (osobne podwójne skrzydła, jedne otwierane do wewnątrz, drugie na zewnątrz)
+zespolone/szwedzkie (zespolone podwójne skrzydła)
+jednoramowe (pojedyncze skrzydła)
+
+lufcik
+
+----
+skrzydło
+rama skrzydła
+rama okna / ościeżnica
+ramiak - pozioma lub pionowa część ramy
+
+profil
+
+szczeblina/szpros
+
+klamka (zwykła lub z kluczykiem)
+oliwka okienna (stary rodzaj klamki)
+zakrętka okienna (stary rodzaj blokady okna)
+
+----
+okucia okienne:
+zasuwnica
+narożnik
+ramię rozwórki
+rozwórka
+rolka ryglująca
+zaczep obwodowy
+docisk
+blokada błędnego położenia klamki
+ślizg/klips najazdowy
+zawias
+
+za pomocą rolki ryglującej albo zaczepu obwodowego (zależy od okna) można także regulować siłę docisku skrzydła do ramy
+
+wręb/rowek okuciowy
+
+----
+szyba pojedyncza
+szyba zespolona / pakiet szybowy
+
+pakiety szybowe:
+dwuszybowy/jednokomorowy
+trzyszybowy/dwukomorowy
+czteroszybowy/trzykomorowy
+
+ramka dystansowa
+
+----
+otwory odwadniające
+otwory odpowietrzające/dekompresyjne/odprężające
+
+----
+położenia okna:
+zamknięte
+rozszczelnione (mikrowentylacja)
+otwarte
+uchylone
+
+----
+nawiewnik/nawietrzak/wywietrznik okienny (ręczny, ciśnieniowy lub higrosterowany)
+
+
+==========================================================================================
+izolacja termiczna (termoizolacja)
+izolacja wodochronna (hydroizolacja)
+izolacja ogniochronna, przeciwpożarowa
+izolacja akustyczna (dźwiękoizolacja)
+izolacja drgań mechanicznych (wibroizolacja)
+
+----
+adaptacja akustyczna != izolacja akustyczna
+adaptacja akustyczna - mniejszy pogłos i mniej dźwięku wydostaje się na zewnątrz pomieszczenia
+izolacja akustyczna - mniej dźwięku przedostaje się z zewnątrz i mniej wydostaje się na zewnątrz
+
+panele/pianki akustyczne służą do adaptacji akustycznej
+izolatory akustyczne służą do izolacji akustycznej
+
+====================================
+współczynnik przewodzenia ciepła, przewodność cieplna właściwa (thermal conductivity) - lambda [W/(m*K)]
+współczynnik przenikania ciepła (overall heat transfer coefficient, U-value) - U [W/(m^2*K)]
+współczynnik oporu cieplnego (R-value) - R [m^2*K/W]
+U = lambda/grubość
+R = 1/U
+
+----
+porowatość (porosity) - [%]
+przepuszczalność (permeability, intrinsic permeability) - k [m^2, D]
+współczynnik filtracji (hydraulic conductivity) - k [m/s]
+
+odporność na ciśnienie hydrostatyczne (hydrostatic pressure resistance) - [Pa]
+nasiąkliwość (water absorption) - [%]
+nasiąkliwość powierzchniowa/kapilarna (capillary water absorption) - [kg/m^2]
+współczynnik nasiąkliwości kapilarnej (capillary water absorption coefficient) - [kg/m^2/h^(0.5)]
+
+paroprzepuszczalność (moisture vapor transmission rate, MVTR) - [g/m^2/24h] - niedokładna, przestarzała
+przepuszczalność pary wodnej (vapor permeance, water vapor transmission) - [kg/(m^2*s*Pa), perm]
+współczynnik oporu dyfuzyjnego (vapor diffusion resistance) - mu [-]
+równoważna dyfuzyjnie grubość powietrza (diffusion equivalent air layer thickness) - Sd [m]
+Sd = mu*grubość
+
+----
+klasa reakcji na ogień, Euroklasa (reaction to fire classification, Euroclass) - A1, A2, B, C, D, E, F
+klasa odporności ogniowej, ognioodporność (fire resistance class) - R, E, RE, EI, REI
+
+stopnie rozprzestrzeniania ognia:
+NRO - nierozprzestrzeniające ognia
+SRO - słabo rozprzestrzeniające ogień
+SIRO - silnie rozprzestrzeniające ogień
+
+----
+wskaźnik izolacyjności akustycznej (sound reduction index) - R [dB]
+ważony wskaźnik izolacyjności akustycznej (weighted sound reduction index) - Rw [dB]
+TODO: RA1, RA2
+
+TODO: współczynnik pochłaniania dźwięku - AW
+TODO: ważony współczynnik pochłaniania dźwięku
+
+TODO: opór przepływu powietrza (air flow resistivity) - AFr
+
+====================================
+https://zpe.gov.pl/a/rodzaje-izolacji-budowlanych/D1DlnssQQ
+https://www.bdb.com.pl/cechy-fizyczne
+https://pl.wikipedia.org/wiki/W%C5%82a%C5%9Bciwo%C5%9Bci_fizyczne_materia%C5%82%C3%B3w_budowlanych
+http://trucinska.zut.edu.pl/fileadmin/wyklady-budownictwo_I_rok/1_Wybrane_cechy_techniczne_wyrobow_6x.pdf
+
+https://www.izolacje.com.pl/artykul/dachy/163692,paroprzepuszczalnosc-czy-dyfuzja-czyli-jak-okreslac-wysokoparoprzepuszczalnosc-mwk
+
+
+==========================================================================================
+instalacja wodociągowa/wodna
+instalacja kanalizacyjna
+instalacja elektryczna
+instalacja odgromowa
+instalacja gazowa
+instalacja ciepłej wody użytkowej (CWU)
+instalacja centralnego ogrzewania (CO)
+instalacja kominowa
+instalacja wentylacyjna
+instalacja klimatyzacyjna
+instalacja do odprowadzania wody deszczowej
+instalacja do odprowadzania wody gruntowej
+instalacja telekomunikacyjna/teletechniczna (np. internet, telewizja, telefon stacjonarny, domofon)
+
+----
+licznik energii elektrycznej [kWh]
+wodomierz [m^3]
+gazomierz [m^3]
+ciepłomierz [GJ, kWh]
+
+przed licznikiem (po stronie dostawcy) jest sieć, za licznikiem (po stronie odbiorcy) jest instalacja
+
+----
+pion instalacyjny
+
+przepust/przejście instalacyjne
+szyb/szacht instalacyjny
+
+gałązka - odcinek rury odchodzący od głównego przewodu (np. pionu) i prowadzący do konkretnego punktu odbioru
+
+bruzda
+wnęka
+
+
+==========================================================================================
+zlew
+zlewozmywak
+
+umywalka
+
+----
+armatura kuchenna i łazienkowa (np. krany, baterie)
+
+kran
+bateria (bateria wodociągowa)
+
+bateria to kran, który może być używany do mieszania ciepłej i zimnej wody
+
+bateria mieszaczowa/mieszakowa (z mieszaczem)
+bateria termostatyczna (z termostatem)
+
+głowica mieszaczowa/mieszakowa
+głowice do baterii dwuuchwytowych
+głowica termostatyczna
+
+wylewka (stała, wyciągana lub ruchoma)
+
+perlator/aerator - sitko do kranu
+perlatory:
+napowietrzający
+tworzący strumień igiełkowy
+
+----
+komora
+
+odpływ
+przelew
+
+sitko (do filtrowania odpływu)
+korek (do blokowania odpływu)
+młynek (do mielenia resztek w odpływie)
+
+cięgno
+
+ociekacz, ociekarka, suszarka do naczyń
+
+----
+kabina prysznicowa
+
+zestaw natryskowy/prysznicowy
+kolumna natryskowa/prysznicowa
+
+słuchawka prysznicowa
+deszczownica/deszczownia
+wylewka
+
+przełącznik natrysku
+
+brodzik prysznicowy
+panel maskujący/boczny
+
+odpływ punktowy
+odpływ liniowy
+
+----
+muszla klozetowa / miska WC / miska ustępowa
+deska klozetowa
+spłuczka (w środku: zawór napełniający i spustowy)
+
+pisuar
+
+bidet
+bidetta / bidetka / rączka bidetowa
+
+----
+umywalka może być ceramiczna, konglomeratowa, akrylowa, kompozytowa, szklana, metalowa, kamienna, drewniana
+brodzik może być akrylowy, kompozytowy, konglomeratowy, ceramiczny, stalowy, kamienny
+wanna może być akrylowa, kompozytowa, konglomeratowa, stalowa, żeliwna, kamienna, drewniana
+muszla klozetowa może być ceramiczna, stalowa, z tworzywa sztucznego
+
+----
+biały montaż
+
+====================================
+TODO: wężyk przyłączeniowy
+
+====================================
+syfon umywalkowy:
+butelkowy
+rurowy
+
+syfon stosuje się przy umywalce, zlewozmywaku, wannie, prysznicu, bidecie, pralce, suszarce, zmywarce i w muszli klozetowej
+
+----
+wentylacja kanalizacji - do napowietrzania i odpowietrzania kanalizacji
+
+rura wywiewna / wywiewka
+zawór napowietrzający / napowietrzacz
+
+efekt syfonowania - niepożądany efekt powstawania podciśnienia w rurach kanalizacyjnych, przez co woda z syfonu jest zasysana do kanalizacji
+
+https://www.castorama.pl/co-wybrac-wywiewke-czy-zawor-napowietrzajacy-ins-1001618.html
+
+----
+W domowej instalacji kanalizacyjnej wykorzystuje się rury kanalizacyjne z PP i PVC. Kiedyś stosowano rury z żeliwa i kamionki.
+
+Kanalizację można udrożnić mechanicznie, ciśnieniowo lub chemicznie.
+
+----
+odprowadzanie ścieków:
+podłączenie do sieci kanalizacyjnej
+zbiornik bezodpływowy / szambo
+przydomowa oczyszczalnia ścieków
+
+przykanalik
+
+studzienka kanalizacyjna
+
+====================================
+TODO: pompa hydroforowa
+TODO: zbiornik hydroforowy
+
+====================================
+TODO: zmiękczacz wody
+TODO: uzdatniacz wody
+TODO: https://pl.wikipedia.org/wiki/Uzdatnianie_wody
+TODO: https://www.youtube.com/watch?v=pyXjwYPaiMo
+
+====================================
+podejścia wodne (wody zimnej i ciepłej)
+podejście kanalizacyjne
+
+zazwyczaj podejście ciepłej wody jest z lewej strony, a podejście zimnej wody z prawej
+
+====================================
+zawór = kurek
+
+uchwyty:
+rączka/dźwignia
+motylek
+pokrętło
+
+często kurki przeznaczone do wody mają uchwyt koloru czerwonego lub niebieskiego, a do gazu - uchwyt koloru żółtego
+
+----
+zawór odcinający
+zawór stopowy
+zawór zwrotny
+zawór różnicowy
+
+====================================
+uszczelnianie gwintu:
+pakuły + pasta uszczelniająca
+taśma teflonowa
+nić teflonowa
+klej anaerobowy/beztlenowy
+
+====================================
+Ø, fi - średnica zewnętrzna (np. fi50)
+D - średnica zewnętrzna
+DN - średnica nominalna, w przybliżeniu średnica wewnętrzna
+
+https://inpart24.com/pl/resources/article/78/przelicznik-srednic-tabela-srednic-rur-i-wezy
+
+====================================
+pojemnik IBC / pojemnik DPPL
+
+
+==========================================================================================
+piec
+kocioł
+kominek (powietrzny lub z płaszczem wodnym)
+koza
+
+kocioł CO - kocioł centralnego ogrzewania
+
+TODO: źródła ciepła CO, rodzaje kotłów (kocioł na paliwo stałe / stałopalny, na paliwo płynne), pompa ciepła, kolektor słoneczny
+
+typy kotłów:
+A - otwarta komora spalania bez odprowadzania spalin (spaliny do pomieszczenia, powietrze z pomieszczenia)
+B - otwarta komora spalania (spaliny na zewnątrz, powietrze z pomieszczenia)
+C - zamknięta komora spalania (spaliny na zewnątrz, powietrze z zewnątrz)
+
+kocioł gazowy tradycyjny lub kondensacyjny
+tradycyjny jest typu B lub C, a kondensacyjny tylko typu C
+
+kocioł jednofunkcyjny (CO) lub dwufunkcyjny (CO + CWU)
+
+----
+kocioł na paliwo stałe -> czujnik czadu i dymu
+kocioł gazowy -> czujnik czadu i gazu (ziemnego lub propan-butan)
+
+CO - czad, tlenek węgla, tlenek węgla(II)
+CO2 - dwutlenek węgla, tlenek węgla(IV)
+
+https://www.wabrzezno.pl/plik,9216,objawy-zatrucia-tlenkiem-wegla.pdf
+
+----
+komin (tradycyjny/murowany lub systemowy)
+
+trójnik kominowy
+wyczystka kominowa
+odskraplacz kominowy
+
+----
+instalacja grawitacyjna
+instalacja pompowa
+
+pompa obiegowa (do CO)
+filtr skośny
+obejście pompy obiegowej / bypass
+zawór różnicowy
+
+----
+instalacja otwarta
+instalacja zamknięta
+
+naczynia wyrównawcze/wzbiorcze:
+otwarte/przelewowe
+przeponowe/zamknięte
+
+zawór bezpieczeństwa
+
+Ciśnienie instalacji CO powinno się regulować gdy instalacja jest zimna.
+
+Ciśnienie powietrza w naczyniu przeponowym w instalacji CO powinno się regulować na naczyniu odmontowanym od instalacji i z wylaną wodą z naczynia. To ciśnienie powinno być trochę niższe (o około 0.1-0.3 bar) niż ciśnienie spoczynkowe instalacji CO.
+
+zład wody - ilość wody w instalacji CO
+
+====================================
+grzejnik = kaloryfer
+
+ogrzewanie grzejnikowe
+ogrzewanie płaszczyznowe (podłogowe, ścienne, sufitowe)
+grzejniki zazwyczaj używają wody o temperaturze ok. 60°C, a podłogówka ok. 40°C
+
+rodzaje grzejników wodnych:
+płytowe/panelowe
+członowe/żeberkowe (żeliwne, stalowe lub aluminiowe)
+drabinkowe
+konwektorowe
+
+dopływ/zasilanie
+odpływ/powrót
+
+podłączenia grzejników:
+boczne
+krzyżowe
+dolne
+
+zawór zasilający
+zawór powrotny
+wkładka zaworowa
+
+kryzowanie - regulacja nastawy wstępnej na samym zaworze (nie na głowicy)
+
+trzpień
+
+odpowietrznik (ręczny/manualny lub automatyczny)
+
+ekran zagrzejnikowy
+
+grzałka elektryczna do grzejnika
+
+----
+głowica termostatyczna (pokrętło)
+
+przykładowe nastawy głowicy termostatycznej:
+*:  8°C
+1: 12°C
+2: 16°C
+3: 20°C
+4: 24°C
+5: 28°C
+
+W przypadku grzejników bocznozasilanych zawór z głowicą jest na zasilaniu, a w przypadku grzejników dolnozasilanych wkładka z głowicą powinna być po tej samej stronie grzejnika co jest podłączenie.
+Głowica powinna być zamontowana na zaworze poziomo.
+
+----
+podzielnik ciepła / podzielnik kosztów ogrzewania:
+cieczowy/wyparkowy
+elektroniczny
+
+podzielnik ciepła != licznik ciepła
+
+współczynniki wyrównawcze
+
+----
+ogrzewanie elektryczne:
+oporowe
+indukcyjne
+
+====================================
+sprzęgło hydrauliczne
+
+----
+bufor ciepła / zbiornik buforowy / zbiornik akumulacyjny / bufor CO
+
+bufor ciepła != bojler
+bufor ciepła != zasobnik CWU
+
+Bufor ciepła można dodatkowo wykorzystać do podgrzania wody użytkowej. Można to zrobić przepływowo za pomocą wężownicy lub pojemnościowo za pomocą zbiornika w zbiorniku (zbiornik kombinowany).
+
+zbiornik kombinowany = zbiornik w zbiorniku = bufor CO + zasobnik CWU
+
+----
+wymiennik płytowy
+
+====================================
+podgrzewacz wody (potocznie: piecyk łazienkowy)
+gazowy lub elektryczny
+przepływowy lub pojemnościowy
+
+bojler - pojemnościowy podgrzewacz wody
+
+terma
+
+ZWU - zimna woda użytkowa
+CWU - ciepła woda użytkowa
+
+pompa cyrkulacyjna (do CWU)
+
+----
+zasobnik/zbiornik/wymiennik CWU
+
+zasobnik CWU != bojler
+bojler ogrzewa wodę użytkową za pomocą wbudowanej grzałki lub palnika, a zasobnik za pomocą gorącej wody z kotła CO
+
+zbiornik z wężownicą (wężownica pojedyncza, podwójna lub spiralna)
+zbiornik dwupłaszczowy
+zbiornik warstwowy
+zbiornik w zbiorniku
+
+anoda magnezowa - chroni przed korozją
+
+
+==========================================================================================
+rodzaje gazów wykorzystywanych w gospodarstwie domowym:
+gaz ziemny
+propan, propan-butan
+
+głównym składnikiem gazu ziemnego jest metan
+
+gaz ziemny:
+wysokometanowy - E (GZ-50)
+zaazotowany - Ls (GZ-35), Lw (GZ-41.5), Ln, Lm
+
+w większości domów w Polsce jest wykorzystywany gaz ziemny typu E
+
+LPG - skroplony gaz petrochemiczny, gaz płynny, gazol
+LPG zawiera głównie propan lub propan-butan
+
+
+==========================================================================================
+rozdzielnica elektryczna
+skrzynka/tablica rozdzielcza
+
+rozdzielnia != rozdzielnica
+
+RB - rozdzielnica budowlana (potocznie: erbetka)
+
+----
+przyłącze (kablowe lub napowietrzne)
+WLZ - wewnętrzna linia zasilająca
+
+moc przyłączeniowa [kW]
+
+szafka pomiarowa/licznikowa
+
+układ pomiarowo-rozliczeniowy, licznik
+zabezpieczenie przedlicznikowe (rozłącznik bezpiecznikowy, wyłącznik nadprądowy lub ogranicznik mocy)
+
+----
+wyłącznik instalacyjny/nadprądowy/nadmiarowo-prądowy (potocznie: eska)
+wyłącznik różnicowoprądowy / RCD
+rozłącznik izolacyjny
+ogranicznik przepięć / ochronnik przepięciowy / SPD
+ogranicznik poboru mocy
+lampka kontrolna (LED lub neonowa)
+
+szyna grzebieniowa/łączeniowa
+szyna/listwa zaciskowa
+blok rozdzielczy
+złączka szynowa
+
+szyna montażowa
+
+----
+wyłącznik jednopolowy, dwupolowy, trzypolowy, czteropolowy
+
+wyzwalacz zwarciowy
+wyzwalacz przeciążeniowy
+
+charakterystyka działania - A, B, C, D
+prąd znamionowy - [A] (amper)
+np. B10, B16, C20
+
+najczęściej do gniazdek stosuje się wyłączniki B16, a do oświetlenia B10
+
+----
+TODO: bezpiecznik (fuse)
+TODO: bezpiecznik vs wyłącznik
+TODO: slow blow fuse
+
+bezpieczniki = korki
+
+----
+zwarcie/spięcie
+przeciążenie
+
+zwarcie != przeciążenie
+
+przetężenie - wzrost natężenia ponad wartość dopuszczalną (przez zwarcie lub przeciążenie)
+przepięcie - wzrost napięcia ponad wartość dopuszczalną
+
+----
+https://iautomatyka.pl/baza-symboli-elektrycznych-i-automatyki-zabezpieczenia/
+https://receptynadom.pl/byc-elektrycznej-skrzynce-rozdzielczej/
+
+====================================
+przewody elektryczne w Europie:
+L - przewód fazowy (live, phase) - brązowy
+N - przewód neutralny (neutral) - niebieski
+PE - przewód ochronny (protective earth) - żółto-zielony
+PEN ("zero") - przewód ochronno-neutralny - żółto-zielony lub niebieski
+
+trzy fazy w Europie:
+L1 - pierwsza faza - brązowy
+L2 - druga faza - czarny
+L3 - trzecia faza - szary
+
+przy podłączaniu przewodów najbezpieczniej łączyć w kolejności: PE, N, L
+
+----
+żyła drut
+żyła linka
+
+----
+końcówka tulejkowa (tulejka)
+końcówka oczkowa
+końcówka widełkowa/aparatowa
+końcówka konektorowa (konektor)
+
+----
+złączki i inne metody łączenia przewodów:
+łącznik
+złączka skrętna
+złączka śrubowa
+listwa zaciskowa
+odgałęźnik (płytka odgałęźna)
+złączka porcelanowa
+szybkozłączka
+skręcanie
+lutowanie
+
+https://www.napiecie.salama.pl/jak-laczyc-kable-i-przewody-szybkozlaczka/
+
+----
+prowadzenie kabli:
+rura karbowana (peszel i arot)
+rura PCV
+kanał/korytko/listwa PCV
+
+arot/DVR - rura karbowana dwuwarstwowa
+
+pilot
+
+dławnica/dławik kablowy
+
+----
+TODO: https://dlaelektrykow.pl/content/19-co-oznaczaja-opisy-przewodow-elektrycznych
+
+====================================
+nN - niskie napięcie  (<= 1kV AC)
+SN - średnie napięcie (> 1kV AC  i  < 110kV AC)
+WN - wysokie napięcie (>= 110kV AC  i  < 220kV AC)
+NN - najwyższe napięcie (>= 220kV AC)
+
+te zakresy są umowne i mogą być trochę inne w zależności od źródła informacji
+
+----
+układy sieciowe nN:
+TN-C (L+PEN)
+TN-S (L+N+PE)
+TN-C-S (hybrydowo)
+TT
+IT
+
+T (terre) – ziemia
+N (neutre) – neutralny
+I (isolation) - izolowany
+C (combiné) – wspólny
+S (separé) – rozłączny
+
+----
+uziom instalacji elektrycznej
+uziom instalacji odgromowej
+
+uziom sztuczny (np. rury, pręty, blacha, bednarka)
+uziom naturalny (np. zbrojenia, rury wodociągowe)
+
+----
+ochrona podstawowa (izolacja)
+ochrona dodatkowa (przewód ochronny)
+ochrona uzupełniająca (RCD, połączenie wyrównawcze)
+
+część czynna
+część przewodząca (dostępna lub obca)
+
+----
+połączenie wyrównawcze (główne lub miejscowe/dodatkowe/lokalne)
+
+GSW - główna szyna wyrównawcza
+GSU - główna szyna uziemiająca (uziemiona GSW)
+
+----
+klasy ochronności (appliance/protection classes):
+0 - izolacja podstawowa
+I - izolacja podstawowa i przewód ochronny
+II - izolacja podwójna (izolacja podstawowa i dodatkowa)
+III - separated extra-low voltage (SELV)
+
+----
+W układach TN przewody N i PE lub przewód PEN są uziemione w punkcie neutralnym transformatora i mogą być dodatkowo uziemione u odbiorcy. Dlatego te przewody oraz ziemia mają taki sam potencjał elektryczny wynoszący umownie 0V.
+
+----
+http://www.edwardmusial.info/pliki/polaczenia_wyrownawcze_ochr.pdf
+https://ckz.nowysacz.pl/wp-content/uploads/2017/03/opracowania_pporaz_inst_el_nn.pdf
+
+====================================
+gniazdo elektryczne
+puszka elektryczna
+
+gniazdko domowe w Polsce: AC 230V, 50Hz, 10-16A
+
+typ C - gniazdo CEE 7/1; wtyk CEE 7/2
+typ E - gniazdo CEE 7/5; wtyk CEE 7/6
+typ F - gniazdo CEE 7/3; wtyk CEE 7/4, schuko
+
+wtyk dualny E/F, unischuko - CEE 7/7
+wtyk Europlug - CEE 7/16
+wtyk CEE 7/17
+
+typy gniazd w Polsce: C, E
+
+CEE 7  - specification for plugs and socket-outlets for domestic and similar purposes
+CEE 17 - specification for plugs and socket-outlets for industrial purposes
+
+----
+gniazdo podtynkowe
+gniazdo nadtynkowe
+
+gniazdo jednofazowe, wtyk jednofazowy
+gniazdo trójfazowe, wtyk trójfazowy
+
+----
+gniazdo domowe/zwykłe - jednofazowe
+gniazdo przemysłowe - jednofazowe lub trójfazowe
+
+gniazdo domowe ma 2 lub 3 styki
+
+gniazdo przemysłowe ma 3, 4 lub 5 styków
+P+N+E  (unbalanced single phase with neutral)
+2P+E   (balanced single phase)
+3P+E   (three phase without neutral)
+3P+N+E (three phase with neutral)
+
+gniazda przemysłowe jednofazowe mają zazwyczaj niebieską mufę (200-250 V)
+gniazda przemysłowe trójfazowe mają zazwyczaj czerwoną mufę (300-480 V)
+
+gniazdo trójfazowe jest też nazywane gniazdem siłowym
+
+----
+wartości skuteczne w gniazdku:
+napięcie fazowe - 230V
+napięcie międzyfazowe (między dwoma fazami w trójfazowym) - sqrt(3)*230V = 400V
+
+----
+łącznik krzywkowy 0-1
+łącznik krzywkowy lewo-prawo (L-0-P)
+łącznik krzywkowy gwiazda-trójkąt (0-Y-Δ)
+
+----
+https://www.eura-tech.eu/blog/swiat-wtyczek-i-gniazdek-rodzaje-gniazdek-elektrycznych/
+
+====================================
+łącznik elektryczny (np. do lampy)
+
+łącznik pojedynczy lub podwójny/świecznikowy
+łącznik zwykły, schodowy/klatkowy lub krzyżowy
+łącznik bistabilny lub monostabilny/dzwonkowy
+
+ściemniacz światła
+
+----
+wypust oświetleniowy
+
+oprawka/oprawa
+
+klosz/abażur
+
+----
+lampy żarowe/żarnikowe (żarówki):
+tradycyjne
+halogenowe
+
+lampy wyładowcze:
+świetlówki/jarzeniówki/neonówki/fluorescencyjne (liniowe lub kompaktowe)
+metalohalogenkowe/MH (np. ksenonowe)
+sodowe
+siarkowe
+rtęciowe/rtęciówki
+
+lampy półprzewodnikowe:
+LED
+
+----
+moc świetlna / strumień świetlny - [lm] (lumen)
+skuteczność świetlna / wydajność świetlna - [lm/W] (lumen/wat)
+
+temperatura barwowa:
+barwa biała ciepła:     2700K - 3300K
+barwa biała neutralna:  3300K - 4600K
+barwa biała zimna:      4600K - 6500K
+
+CRI (Color Rendering Index), Ra - współczynnik oddawania barw
+
+kąt świecenia / kąt rozsyłu światła
+
+gwinty: E27, E14, E10, GU10, MR16, MR11, G9, G4, B22
+E - gwint Edisona
+B - gwint bagnetowy
+
+kształty lampy: A60, A55, G60, G45, C37, CA35
+
+====================================
+https://elektrykadlakazdego.pl/
+https://elektrykadlakazdego.pl/akademia/
+https://www.napiecie.salama.pl/
+https://bezel.com.pl/
+https://teoriaelektryki.pl/
+
+
+==========================================================================================
+TODO: wentylacja
+
+
+==========================================================================================
+testy przepuszczalności (np. wentylacji) i szczelności (np. okien, rur):
+test zapalniczki
+test latarki
+test kartki
+test wody z mydłem
+test dymu
+
+
+==========================================================================================
+akcelerometr - mierzy przyspieszenie
+żyroskop - mierzy prędkość obrotu / prędkość kątową
+magnetometr - mierzy pole magnetyczne
+fotometr - mierzy natężenie światła
+sonometr - mierzy poziom dźwięku
+
+https://www.epsondevice.com/crystal/en/techinfo/column/sensor/gyro.html
+
+termometr - mierzy temperaturę
+barometr - mierzy ciśnienie atmosferyczne
+manometr - mierzy ciśnienie względne powyżej ciśnienia atmosferycznego
+wakuometr/próżniomierz - mierzy ciśnienie względne poniżej ciśnienia atmosferycznego
+tensometr - mierzy naprężenie
+higrometr - mierzy wilgotność
+
+----
+termostat - utrzymuje temperaturę
+hydrostat - utrzymuje poziom cieczy
+presostat - utrzymuje ciśnienie
+fluksostat - utrzymuje przepływ cieczy i gazu
+anemostat - utrzymuje przepływ powietrza
+higrostat - utrzymuje wilgotność
+
+
+==========================================================================================
+szczypce:
+tnące
+chwytające, zaciskające
+
+szczęki płaskie, półokrągłe lub okrągłe
+szczęki gładkie, ząbkowane lub ząbkowane krzyżowo
+szczęki proste lub wygięte
+
+kombinerki (szczypce uniwersalne)
+obcinaki/obcinaczki (szczypce tnące boczne)
+obcęgi/cęgi (szczypce do gwoździ)
+bociany (szczypce wydłużone proste)
+ściągacz izolacji (szczypce do ściągania izolacji)
+zaciskarka (szczypce do zaciskania końcówek)
+mors (szczypce zaciskowe Morse'a)
+żabka (szczypce nastawne)
+szczypce do pierścieni Seegera
+dziurkacz/otwornica (szczypce do robienia otworów)
+pęseta/pinceta/szczypczyki
+
+https://www.knipex.com/pl-pl/informacje-techniczne/informacje-na-temat-szczypiec
+https://www.knipex.com/pl-pl/informacje-techniczne/informacje-na-temat-szczypiec/budowa-szczypiec/szcz%C4%99ki
+
+----
+klucze:
+płaski, oczkowy, płasko-oczkowy
+imbusowy/inbusowy/ampulowy
+nasadowy
+nastawny
+pasowy/taśmowy i łańcuchowy
+
+klucz dynamometryczny
+klucz z grzechotką
+
+----
+wycior
+
+====================================
+wiercenie
+frezowanie
+
+szlifowanie
+cyklinowanie - szlifowanie parkietu
+
+====================================
+podział sprężarek ze względu na stosunek sprężania:
+wentylator
+dmuchawa
+kompresor
+
+----
+pistolet do pompowania
+pistolet do przedmuchiwania
+
+----
+wentyle:
+Schrader/samochodowy/amerykański (AV)
+Dunlop/angielski (DV)
+Presta/Sclaverand/francuski (SV)
+igłowy
+
+====================================
+taśmy klejące:
+samoprzylepne (pressure-sensitive)
+klejące na mokro (water-activated)
+klejące na ciepło / aktywowane ciepłem (heat-activated)
+
+taśmy klejące:
+biurowa
+pakowa
+malarska/maskująca
+tynkarska
+uszczelniająca
+naprawcza
+izolacyjna
+dwustronna/montażowa
+
+https://atakto.pl/blog/ekspert-radzi/rodzaje-tasmy-klejacej.html
+
+----
+nośnik
+masa klejąca
+
+klej:
+akrylowy
+kauczukowy syntetyczny
+kauczukowy naturalny
+silikonowy
+
+----
+dyspenser
+oklejarka
+
+====================================
+uszczelniacz
+klej
+klej-uszczelniacz
+
+akryl
+silikon (kwaśny/octowy lub neutralny)
+poliuretan
+
+kartusz/tuba
+dysza/końcówka/aplikator
+
+pistolet do wyciskania / wyciskacz
+kostki/szpachelki do rozprowadzania uszczelniaczy
+
+----
+dyszę można (ale nie trzeba) uciąć pod kątem - często jest to 45 stopni
+można także dopasować szerokość wyjścia dyszy do wielkości docelowego profilu kostki
+
+nie powinno się psikać nałożonego silikonu detergentami
+https://www.youtube.com/watch?v=kwhwrUyJDtk
+
+aby szczelnie zamknąć silikon należy go szczelnie zabezpieczyć z dwóch stron folią
+https://www.youtube.com/watch?v=EjIXCbO-oGc
+
+====================================
+pianka montażowa
+pianka izolacyjna natryskowa
+pianoklej / klej w pianie
+
+piana poliuretanowa/PUR/PU:
+niskoprężna lub wysokoprężna
+otwartokomórkowa lub zamkniętokomórkowa
+jednoskładnikowa lub dwuskładnikowa
+
+puszka
+pistolet lub wężyk
+
+----
+przed aplikacją pianki należy dobrze wstrząsnąć puszką
+
+przy aplikacji pianki jednoskładnikowej należy spryskać wodą powierzchnię przed aplikacją oraz piankę po aplikacji
+https://www.youtube.com/watch?v=dgiD-1L30v0
+https://www.youtube.com/watch?v=DbvXbTHXZ0w
+
+po użyciu pistoletu należy przeczyścić jego wnętrze specjalnym czyścikiem do pianki, aby pianka w środku nie zaschła
+
+====================================
+TODO: papier ścierny
+
+====================================
+rodzaje drabin:
+przystawna
+rozstawna/wolnostojąca/składana (jednostronna lub dwustronna)
+wielofunkcyjna (np. większość trzyelementowych, przegubowa)
+
+podłużnica/pobocznica
+
+szczebel
+stopień
+podest
+
+stabilizator
+
+
+==========================================================================================
+farby emulsyjne/dyspersyjne do ścian:
+akrylowe
+winylowe
+lateksowe
+ceramiczne
+
+farby mineralne do ścian:
+cementowe
+wapienne
+silikatowe/krzemianowe
+
+farby olejne do ścian
+farby klejowe do ścian
+
+https://bmbtechnologie.pl/blog/rodzaje-farb-do-scian-czyli-wybieramy-idealna-farbe-do-mieszkania.html
+
+----
+emalia - rodzaj farby, która posiada większą ilość żywicy niż zwykła farba. Stosowana jako ostateczna warstwa nawierzchniowa. Służy głównie do malowania drewna, metalu i betonu.
+
+emalie:
+akrylowa
+alkidowa/ftalowa
+olejno-ftalowa
+chlorokauczukowa
+poliuretanowa
+
+----
+substancje barwiące:
+pigment
+barwnik
+lak
+
+----
+spoiwo
+
+----
+LZO - lotne związki organiczne
+
+====================================
+środki do konserwacji, barwienia lub malowania drewna:
+impregnat
+lakier
+lakierobejca
+lazura
+olej
+wosk
+bejca
+farba
+emalia
+
+wnika w strukturę drewna i nie zostawia powłoki: impregnat, bejca, olej
+nie wnika w strukturę drewna i zostawia powłokę: lakier, lakierobejca, wosk, farba, emalia
+wnika w strukturę drewna i zostawia powłokę: lazura
+
+https://www.homebook.pl/artykuly/3796/impregnat-lakier-czy-olej-czym-zabezpieczyc-drewno-na-zewnatrz
+
+----
+barwienie (staining)
+malowanie (painting)
+
+
+==========================================================================================
+listwa przysufitowa
+listwa ścienna
+listwa przypodłogowa
+
+----
+sztukateria
+
+ramka ścienna
+
+====================================
+ceramika:
+porcelit
+porcelana
+fajans
+kamionka
+terakota
+
+----
+płytki = kafelki = flizy
+
+płytki ceramiczne:
+glazurowane
+gresowe
+terakota
+klinkierowe
+
+fuga/spoina (cementowa, cementowa elastyczna, epoksydowa, akrylowa, silikonowa)
+
+TODO: https://domolubni.pl/rodzaje-plytek-do-lazienki-kuchni-i-innych-pomieszczen-przewodnik/
+
+====================================
+materiał uszczelki: guma, silikon, pianka
+
+uszczelki: samoprzylepna, wsuwana/wciskana, krawędziowa/zaciskowa, płaska, O-ring, wargowa, klinowa, stożkowa
+profile uszczelek samoprzylepnych: D, P, B, E, V
+
+Simmerring (pierścień Simmera)
+
+====================================
+PVC - poly(vinyl chloride) - poli(chlorek winylu)
+
+PET, PETE - poly(ethylene terephthalate) - poli(tereftalan etylenu)
+
+PP - polypropylene - polipropylen
+PE - polyethylene, polythene - polietylen
+PEX, XPE, XLPE - cross-linked polyethylene - polietylen sieciowany
+HDPE, PE-HD - high density polyethylene - polietylen o wysokiej gęstości
+LDPE, PE-LD - low density polyethylene - polietylen o niskiej gęstości
+PB - polybutylene - polibutylen, polibuten
+
+PS - polystyrene - polistyren
+EPS - expanded polystyrene - polistyren ekspandowany
+XPS - extruded polystyrene - polistyren ekstrudowany
+
+PU, PUR - polyurethane - poliuretan
+PIR - polyisocyanurate - poliizocyjanuran
+
+PMMA - poly(methyl methacrylate), acrylic glass - poli(metakrylan metylu), szkło akrylowe (potocznie: plexiglas, pleksa)
+PC - polycarbonate - poliwęglan
+
+ABS - acrylonitrile-butadiene-styrene - akrylonitryl-butadien-styren
+
+POM - polyoxymethylene - polioksymetylen, poli(tlenek metylenu)
+
+PF - phenol formaldehyde resin, bakelite - żywica fenolowo-formaldehydowa, bakelit
+
+
+==========================================================================================
+kształtownik/profil (np. ceownik, teownik, kątownik, płaskownik, zamknięty)
+
+----
+okapnik / profil okapowy
+
+----
+obejma/opaska zaciskowa
+zacisk sprężynowy
+
+----
+szpula
+
+----
+odgiętka
+
+----
+króciec

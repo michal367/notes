@@ -1,0 +1,126 @@
+
+https://conan.io/
+https://conan.io/center
+https://docs.conan.io/2/
+
+====================================
+install or upgrade conan2:
+python -m pip install conan
+python -m pip install --upgrade conan
+
+install or upgrade conan1:
+python -m pip install "conan<2.0"
+python -m pip install --upgrade "conan<2.0"
+
+====================================
+recipes:
+conanfile.txt
+conanfile.py
+
+----
+conan install <conanfile path>
+conan install <conanfile path> --build <package>
+conan install <conanfile path> --build missing
+
+conan install <conanfile path> -pr=<profile>   - install packages using <profile>
+conan install <conanfile path> -s arch=x86     - install packages for 32-bits arch
+
+conan install <conanfile path> --output-folder <path>    - works only in conan2
+conan install <conanfile path> --install-folder <path>   - works only in conan1
+
+option --output-folder exists in conan1, but it doesn't work
+
+----
+conan install <conanfile path> --format=json > info.json   - works only in conan2
+conan install <conanfile path> --json info.json            - works only in conan1
+
+----
+example of installing deps with conan:
+mkdir build
+cd build
+conan install .. --build missing
+
+====================================
+https://docs.conan.io/1/reference/generators.html        - old generators
+https://docs.conan.io/1/reference/conanfile/tools.html   - new generators
+
+[generators]
+CMakeDeps
+CMakeToolchain
+
+----
+important conan files generated with CMakeDeps and CMakeToolchain generators:
+conan_toolchain.cmake                      - file with necessary info for cmake about installed deps
+<package>-<build_type>-<arch>-data.cmake   - file with package cmake variables
+
+GTest-release-x86_64-data.cmake
+gtest_PACKAGE_FOLDER_RELEASE
+
+----
+important conan files generated with txt generator (only in conan1):
+conaninfo.txt        - file with settings, list of deps and options
+conanbuildinfo.txt   - file with e.g. paths to deps
+
+====================================
+conan profile list
+conan profile show <profile>
+
+conan remote list
+
+----
+only in conan1:
+conan info <conanfile path>
+conan info <conanfile path> --graph=info_graph.html
+
+only in conan2:
+conan graph info <conanfile path>
+conan graph build-order <conanfile path>
+conan graph outdated <conanfile path>
+
+----
+conan search   - show local cached packages (in conan1)
+conan list     - show local cached packages (in conan2)
+
+conan search <package>/<version>@   - show info about local package
+
+conan search -r=<remote>                   - show all packages on <remote>
+conan search -r=all                        - show all packages on all remotes
+conan search "<string|glob>" -r=<remote>   - show all packages on <remote> matching a string or glob
+
+conan search <package>/<version>@ --table=package.html -r=conancenter
+
+====================================
+only in conan1:
+conan config get
+conan config get storage.path
+conan config set storage.path=D:\ProgramFiles\conan\data
+
+----
+default conan home directory:
+conan1: ~/.conan
+conan2: ~/.conan2
+
+default conan packages directory:
+conan1: ~/.conan/data
+conan2: ~/.conan2/p
+
+on linux in '~' location
+on windows in '%USERPROFILE%' location
+
+
+==========================================================================================
+SyntaxError: Non-UTF-8 code starting with '\xb3'
+%localappdata%\Programs\Python\Python39\Scripts\conan-script.py
+
+solution:
+add this line in the python script as the first line
+# -*- coding: utf-8 -*-
+
+====================================
+https://www.youtube.com/watch?v=0ekPQvSCoXE
+conan install .. --profile ../../profiles/windows_msvc_16_release
+call activate.bat
+cmake .. -DCMAKE_BUILD_TYPE=Release -DCMAKE_MODULE_PATH=%CD:\=/%
+cmake --build .
+regex.exe
+call deactivate.bat

@@ -1,0 +1,463 @@
+
+https://cppreference.com
+https://cppreference.com/w/cpp/resources.html
+
+https://www.onlinegdb.com/online_c++_compiler
+https://godbolt.org/
+https://cppinsights.io/
+https://quick-bench.com/
+
+====================================
+C/C++ compilers:
+GCC (gcc, g++)
+Clang (clang, clang++)
+MSVC (cl)
+
+----
+C/C++ interpreters:
+Cling
+CINT - old
+
+====================================
+C++ standards (and most important changes):
+C++98
+C++03
+C++11 (range-based for loop, rvalue reference, lambda functions, variadic templates, auto and decltype, smart pointers, nullptr, constexpr, multithreading, random library, chrono library, tuple, unordered containers, array container, default and delete, attributes)
+C++14 (generic lambda, constexpr improvements, binary literal, digit separator, make_unique)
+C++17 (structured binding, fold expressions, optional, variant, any, string_view, constexpr lambda, if constexpr, if and switch with initializer, CTAD, filesystem library)
+C++20 (the big four (concepts, ranges, coroutines, modules), three-way comparison (<=>), default comparisons, span, format)
+C++23 (explicit object parameter / deducing this, multidimensional subscript operator, monadic operations, generator, mdspan, flat containers, expected, fixed-width floats, print)
+C++26
+
+====================================
+free function / non-member function
+member function / method
+
+name mangling/decoration (only in C++, not in C)
+
+----
+function overloading (function with the same name but different parameters; uses static/compile-time binding)
+
+function overloading is based on function signature (not its declaration) to distinguish between overloaded functions
+call is ambiguous if there are multiple viable overloads and none is better than the others
+
+overload resolution ranks (in order):
+exact match
+promotion (integral or floating-point)
+conversion
+
+----
+special member functions:
+1. default constructor
+2. copy constructor
+3. copy assignment operator
+4. destructor
+5. move constructor           (since C++11)
+6. move assignment operator   (since C++11)
+
+rule of three  (2, 3, 4)
+rule of five   (2, 3, 4, 5, 6)
+rule of zero
+
+parameterized constructor
+
+====================================
+base class
+derived class
+
+single inheritance (SI)
+multiple inheritance (MI)
+
+virtual method (can be overridden)
+pure virtual method / abstract method (must be overridden)
+
+abstract class - class with at least one pure virtual method; it can't be instantiated
+
+method shadowing  (in case of non-virtual method; uses static/compile-time binding)
+method overriding (in case of virtual method; uses dynamic/run-time binding)
+
+keywords: class, public, private, protected, virtual, override, final
+
+vtable - virtual table (for each class with virtual methods and theirs derived classes)
+vptr   - virtual pointer (points to vtable)
+
+A* a = new B;
+A is static type, and B is dynamic type
+
+polymorphism requires pointer or reference to base class
+otherwise there will be object slicing
+
+====================================
+methods of creating templates for specific types:
+SFINAE - Substitution Failure Is Not An Error (e.g. using std::enable_if_t)
+if constexpr (since C++17)
+concepts (since C++20)
+
+----
+CTAD - class template argument deduction
+
+----
+TODO: NTTP - non-type template parameter
+
+----
+TODO: CRTP - Curiously Recurring Template Pattern
+
+----
+variadic function (in C and C++) - uses variadic arguments
+variadic template (since C++11)  - uses template parameter pack and function paramater pack
+
+pack expansion  (example: pack...)
+fold expression (example: (pack + ...))
+
+====================================
+TODO: for(auto&& e : vec)
+https://stackoverflow.com/questions/13130708/what-is-the-advantage-of-using-forwarding-references-in-range-based-for-loops
+
+----
+set all array elements to default value (0 for int):
+std::array<int, 10> arr = {};
+int arr[10] = {};
+
+----
+Object object(var1, var2);          - constructs object
+
+vec.push_back(object);              - copies object to vector
+vec.push_back(std::move(object));   - moves object to vector
+vec.push_back(Object(var1, var2));  - constructs object and moves it to vector
+
+vec.emplace_back(var1, var2);                        - copies vars to constructor and constructs object in-place in vector
+vec.emplace_back(std::move(var1), std::move(var2));  - moves vars to constructor and constructs object in-place in vector
+
+vec.emplace_back(object);               is the same as   vec.push_back(object);
+vec.emplace_back(std::move(object));    is the same as   vec.push_back(std::move(object));
+vec.emplace_back(Object(var1, var2));   is the same as   vec.push_back(Object(var1, var2));
+
+----
+sorting in ascending order:
+std::sort(vec.begin(), vec.end());
+std::ranges::sort(vec);
+
+sorting in descending order:
+std::sort(vec.begin(), vec.end(), std::greater<int>());
+std::sort(vec.begin(), vec.end(), [](auto a, auto b) { return a > b; });
+std::sort(vec.rbegin(), vec.rend());
+std::ranges::sort(vec, std::ranges::greater());
+
+comparator passed to std::sort must satisfy strict weak ordering (irreflexivity, asymmetry, transitivity, transitivity of equivalence)
+
+----
+std::greater<int>()
+std::greater<>()     (C++14)
+std::greater{}       (C++17)
+
+----
+std::accumulate  - it processes elements sequentially in left-to-right order (left fold)
+std::reduce      - it can process elements in any order (operation should be associative and commutative)
+
+----
+std::priority_queue<int> max_heap;
+std::priority_queue<int, std::vector<int>, std::greater<int>> min_heap;
+
+----
+set and map - based on red-black tree
+unordered_set and unordered_map - based on hash table
+flat_set and flat_map - based on sorted array
+
+----
+raw pointer
+smart pointer
+
+smart pointers:
+unique_ptr<T>,   make_unique<T>
+shared_ptr<T>,   make_shared<T>
+weak_ptr<T>
+
+shared pointer uses reference counting
+
+unique and shared pointers have ownership of an object
+weak pointer is non-owning (i.e. weak) - it can be useful to avoid cyclic references of shared pointers
+
+std::make_shared is more efficient than using new operator when creating shared_ptr because it performs a single allocation for both the object and the control block, instead of two separate allocations
+
+----
+T var;
+const T var;  ==  T const var;
+
+T* ptr;                                        - pointer
+const T* ptr;  ==  T const* ptr;               - pointer to const
+T* const ptr;                                  - const pointer
+const T* const ptr;  ==  T const* const ptr;   - const pointer to const
+
+T& ref;                                        - reference
+const T& ref;  ==  T const& ref;               - reference to const
+references are always const (you can't make it refer to a different object)
+
+----
+const     - constant/immutable value
+constexpr - evaluation at run-time or compile-time    (since C++11)
+consteval - evaluation only at compile-time           (since C++20)
+constinit - ensures static/constant initialization at compile-time   (since C++20)
+
+constinit can only be applied to a variable with static or thread storage duration
+
+----
+#define <new_name> <old_name>
+typedef <old_name> <new_name>;
+using <new_name> = <old_name>;
+
+----
+primitive types (e.g. int, float), enums, std::initializer_list, iterators, std::string_view, std::span usually should be passed by value
+
+----
+empty struct in C               - UB, but some compilers give sizeof = 0
+empty struct and class in C++   - sizeof = 1
+
+EBO / EBCO - Empty Base Optimization / Empty Base Class Optimization
+
+----
+unsigned integer overflow is defined behavior
+signed integer overflow is undefined behavior (UB)
+
+size of char types is always 1 byte, and a byte may consist of 8 bits or more (number of bits in a byte can be checked using CHAR_BIT macro, which is 8 on almost all modern platforms)
+whether 'char' is signed or unsigned is implementation-defined
+'char', 'signed char', and 'unsigned char' are three distinct types (not like 'int' and 'signed int', which are the same)
+
+https://en.cppreference.com/w/cpp/language/types.html
+
+----
+default-initialization     (int x;)
+value-initialization       (int x{};)
+direct-initialization      (int x(1);)
+copy-initialization        (int x = 1;)
+aggregate-initialization   (Point p = {1,2}; int a[3] = {1,2,3};)
+list-initialization        (int x{1};)
+
+list-initialization = uniform-initialization = brace-initialization
+
+====================================
+scope: global, local
+
+storage duration:
+static               - for static and global variables
+thread/thread-local  - for thread_local variables
+automatic            - for stack variables
+dynamic              - for heap variables
+
+linkage:
+no linkage - accessible in current scope
+internal   - accessible in current translation unit
+external   - accessible across translation units
+module     - accessible in module
+
+----
+translation unit = compilation unit
+
+====================================
+exception safety:
+no-throw guarantee
+strong exception safety
+basic exception safety
+no exception safety
+
+copy-and-swap idiom (useful for strong exception safety in copy assignment operator)
+
+====================================
+TODO: thread safety
+
+TODO: memory model / memory consistency model
+
+====================================
+RVO - Return Value Optimization
+NRVO - Named Return Value Optimization
+
+SSO - Small String Optimization (usually 16 bytes)
+
+----
+RAII - Resource Acquisition Is Initialization
+ADL - argument-dependent lookup
+RTTI - Run-Time Type Information
+UB - undefined behavior
+MVP - most vexing parse
+
+----
+TODO: pImpl - pointer to implementation
+
+----
+https://en.cppreference.com/w/cpp/language/acronyms.html
+https://quuxplusone.github.io/blog/2019/08/02/the-tough-guide-to-cpp-acronyms/
+
+====================================
+IPO - interprocedural optimization
+WPO - whole program optimization
+LTO - link-time optimization (WPO during linking)
+
+fat LTO
+thin LTO
+
+-flto
+/GL, /LTCG
+
+IPA - Interprocedural Analysis
+
+----
+PGO - profile-guided optimization
+
+
+==========================================================================================
+make
+
+make / GNU make / gmake
+nmake (by Microsoft for Visual Studio)
+mingw32-make (for MinGW)
+qmake (for Qt)
+
+https://www.gnu.org/software/make/manual/make.html
+
+GNUmakefile, makefile, Makefile
+
+====================================
+code coverage / test coverage
+
+--coverage -O0 -g
+
+gcov
+llvm-cov
+lcov
+gcovr
+
+.gcno - gcov notes
+.gcda - gcov data
+.gcov - report from gcov
+
+----
+code sanitizer - type of dynamic analyzer
+
+code sanitizers: 
+ASan - AddressSanitizer
+LSAN - LeakSanitizer
+TSan - ThreadSanitizer
+MSan - MemorySanitizer
+UBSan - UndefinedBehaviorSanitizer
+
+g++ program.cpp -g -fsanitize=address
+clang++ program.cpp -g -fsanitize=address
+
+----
+fuzz testing / fuzzing
+fuzzer
+
+LLVMFuzzerTestOneInput
+clang++ program.cpp -g -fsanitize=fuzzer
+clang++ program.cpp -g -fsanitize=fuzzer,address
+
+american fuzzy lop (AFL)
+
+----
+-ftime-trace   - in clang
+<file.cpp>.json
+
+chrome://tracing
+about:tracing
+
+https://gravitymoth.com/spall/
+
+====================================
+gcc -c -Q -O2 --help=optimizers > /tmp/O2-opts
+gcc -c -Q -O3 --help=optimizers > /tmp/O3-opts
+diff /tmp/O2-opts /tmp/O3-opts | grep enabled
+
+----
+in gcc:
+-f   - machine independent options
+-m   - machine dependent options
+
+----
+xxd -i data.bin > data.h
+
+
+==========================================================================================
+python binding for C/C++:
+SIP
+SWIG - Simplified Wrapper and Interface Generator
+nanobind
+PyBind11
+Boost.Python
+cppyy (runtime binding)
+Cython
+CFFI - C Foreign Function Interface (only for C)
+ctypes (only for C)
+
+Cython != CPython
+
+https://stackoverflow.com/questions/57862035/how-to-implement-python-interfaces-for-c-libraries
+https://iscinumpy.gitlab.io/post/tools-to-bind-to-python/
+
+
+==========================================================================================
+#if defined(__clang__)
+    #define COMPILER "clang"
+#elif defined(__GNUC__)
+    #define COMPILER "gcc"
+#elif defined(_MSC_VER)
+    #define COMPILER "msvc"
+#endif
+
+// __clang__ must be before __GNUC__
+
+----
+GCC & Clang:  __attribute__(...)
+MSVC:         __declspec(...) - declaration specifier
+
+====================================
+fmod(x, y) == (x - static_cast<int>(x / y) * y)
+
+----
+int floor_div(int a, int b){
+    if(b > 0) return a >= 0 ?           a / b : (a - (b-1)) / b;
+    else      return a >= 0 ? (a - (b+1)) / b : a / b;
+}
+
+if b > 0: ceil_div(a, b) == floor_div(a + (b-1), b)
+if b < 0: ceil_div(a, b) == floor_div(a + (b+1), b)
+
+====================================
+template <typename T>
+std::ostream& operator<<(std::ostream& out, const std::vector<T>& vec){
+    out << "[";
+    if(!vec.empty()){
+        for(size_t i = 0; i < vec.size() - 1; i++){
+            out << vec[i] << ", ";
+        }
+        out << vec.back();
+    }
+    out << "]";
+    return out;
+}
+
+====================================
+// helper struct that shows which special member functions are called
+#include <cstdio>
+struct S{
+    S()                         { puts("S()"); }
+    S(const S&)                 { puts("S(const S&)"); }
+    S(S&&) noexcept             { puts("S(S&&)"); }
+    ~S()                        { puts("~S()"); }
+    S& operator=(const S&)      { puts("operator=(const S&)"); return *this; }
+    S& operator=(S&&) noexcept  { puts("operator=(S&&)"); return *this; }
+};
+
+----
+// overloaded operators that show allocations and deallocations
+#include <iostream>
+void* operator new(std::size_t count){
+    std::cout << "allocating " << count << " bytes\n";
+    return malloc(count);
+}
+void operator delete(void* ptr, std::size_t count) noexcept{
+    std::cout << "deallocating " << count << " bytes\n";
+    free(ptr);
+}
+void operator delete(void* ptr) noexcept{
+    std::cout << "deallocating\n";
+    free(ptr);
+}

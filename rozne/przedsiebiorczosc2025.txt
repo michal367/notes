@@ -1,0 +1,995 @@
+
+profil zaufany (eGO)
+
+https://www.gov.pl/
+https://www.mobywatel.gov.pl/
+mObywatel
+
+mDowód
+
+e-dowód
+eDO App
+
+----
+https://www.podatki.gov.pl/e-urzad-skarbowy/
+e-Urząd Skarbowy
+e-PIT
+
+----
+https://www.zus.pl/ezus/logowanie
+PUE ZUS (stare)
+eZUS (nowe)
+
+PUE - Platforma Usług Elektronicznych
+
+mZUS
+
+----
+https://epuap.gov.pl
+ePUAP - Elektroniczna Platforma Usług Administracji Publicznej
+
+----
+e-Doręczenia - do oficjalnej korespondencji urzędowej; zastępuje tradycyjne listy polecone z potwierdzeniem odbioru
+e-Korespondencja - do bieżącej komunikacji i załatwiania spraw podatkowych w e-US i ePUAP
+
+BAE - baza adresów elektronicznych (do e-Doręczeń)
+
+----
+UPO - Urzędowe Poświadczenie Odbioru
+
+====================================
+US - Urząd Skarbowy
+
+ZUS - Zakład Ubezpieczeń Społecznych
+KRUS - Kasa Rolniczego Ubezpieczenia Społecznego
+FUS - Fundusz Ubezpieczeń Społecznych
+
+CEIDG - Centralna Ewidencja i Informacja o Działalności Gospodarczej
+KRS - Krajowy Rejestr Sądowy
+
+GUS - Główny Urząd Statystyczny
+
+PIP - Państwowa Inspekcja Pracy
+
+CEPIK - Centralna Ewidencja Pojazdów i Kierowców
+
+----
+NIP - numer identyfikacji podatkowej (nadawany przez Urząd Skarbowy)
+REGON - Rejestr Gospodarki Narodowej (nadawany przez GUS)
+
+====================================
+https://www.biznes.gov.pl/pl
+https://www.biznes.gov.pl/pl/portal/0516
+https://www.biznes.gov.pl/pl/wyszukiwarka-firm/
+
+https://prs.ms.gov.pl/krs
+
+
+==========================================================================================
+osoba fizyczna
+osoba prawna
+jednostka organizacyjna nieposiadająca osobowości prawnej (potocznie: ułomna/niezupełna osoba prawna, jonop) - podmiot niebędący osobą prawną, ale posiadający zdolność prawną
+
+----
+rodzaje działalności gospodarczej:
+jednoosobowa działalność gospodarcza (JDG)
+spółka cywilna (s.c.)
+spółka jawna (sp.j.)
+spółka partnerska (sp.p.)
+spółka komandytowa (sp.k.)
+spółka komandytowo-akcyjna (S.K.A.)
+spółka z ograniczoną odpowiedzialnością (sp. z o.o.)
+prosta spółka akcyjna (P.S.A.)
+spółka akcyjna (S.A.)
+
+działalność nierejestrowana/nierejestrowa/nieewidencjonowana (potocznie: NDG) - limit miesięcznego przychodu wynosi 75% minimalnego wynagrodzenia
+
+----
+spółki prawa cywilnego: spółka cywilna
+spółki prawa handlowego: spółki osobowe (jawna, partnerska, komandytowa, komandytowo-akcyjna) i spółki kapitałowe (z ograniczoną odpowiedzialnością, prosta spółka akcyjna, akcyjna)
+
+JDG oraz spółka cywilna nie są ani osobami fizycznymi, ani prawnymi, tylko są prowadzone przez osoby fizyczne
+spółki osobowe są ułomnymi osobami prawnymi (nie są osobami prawnymi, ale posiadają zdolność prawną)
+spółki kapitałowe są osobami prawnymi
+
+wspólnicy (w tym także: partnerzy, komplementariusze, komandytariusze, akcjonariusze)
+organy w sp. z o.o.: zgromadzenie wspólników, zarząd
+organy w S.A.: walne zgromadzenie akcjonariuszy, zarząd, rada nadzorcza
+
+TODO: spółki kapitałowe w organizacji
+
+----
+NGO - non-governmental organization (organizacja pozarządowa)
+
+organizacje pozarządowe:
+stowarzyszenie (zwykłe, rejestrowe lub sportowe)
+fundacja
+
+fundacja rodzinna nie jest organizacją pozarządową
+
+----
+samozatrudnienie - prowadzenie jednoosobowej działalności gospodarczej bez zatrudniania pracowników i wykonywanie usług dla jednego lub kilku kontrahentów
+
+freelancer - osoba pracująca na podstawie umów zleceń, umów o dzieło lub samozatrudnienia
+
+wolny zawód - zawód wykonywany samodzielnie na swojej działalności i wymagający specjalistycznego wykształcenia (np. tłumacze, adwokaci, notariusze, księgowi, niektórzy doradcy, niektórzy agenci, lekarze, pielęgniarki, architekci)
+
+----
+C2C - consumer-to-consumer
+B2C - business-to-consumer
+B2B - business-to-business
+
+B2G - business-to-government
+G2G - government-to-government
+
+====================================
+sprzedaż okazjonalna != działalność nierejestrowana
+sprzedaż okazjonalna to sporadyczna, nieregularna sprzedaż przez osobę prywatną
+
+Sprzedaż okazjonalna nie jest opodatkowana podatkiem VAT, ale może być opodatkowana podatkiem PIT.
+Gdy sprzedaje się produkt po pełnych 6 miesiącach od daty zakupu, to sprzedaż jest nieopodatkowana podatkiem PIT. W przeciwnym wypadku jest opodatkowana oraz trzeba dokonać rozliczenia w zeznaniu rocznym PIT, nawet jeśli nie było dochodu z tej sprzedaży.
+
+
+==========================================================================================
+umowa o pracę (UoP): na okres próbny, na czas określony, na czas nieokreślony
+
+umowy cywilnoprawne:
+umowa zlecenie
+umowa o dzieło / umowa rezultatu
+umowa B2B
+
+====================================
+dochód brutto = przychód (bez VAT) - koszty uzyskania przychodu
+dochód netto = dochód brutto - podatek
+
+----
+dochód (gdy przychód > koszty)
+strata (gdy przychód < koszty)
+
+----
+podstawa opodatkowania podatkiem dochodowym
+podstawa opodatkowania podatkiem VAT
+podstawa wymiaru składek na ubezpieczenia społeczne
+podstawa wymiaru składki na ubezpieczenie zdrowotne
+
+podstawy na UoP i umowie zleceniu:
+podstawa PIT = zaokr(wynagrodzenie brutto - składki społeczne - koszty uzyskania przychodu)
+podstawa składek społecznych = wynagrodzenie brutto
+podstawa składki zdrowotnej = wynagrodzenie brutto - składki społeczne
+
+podstawy na umowie o dzieło:
+podstawa PIT = zaokr(wynagrodzenie brutto - koszty uzyskania przychodu)
+
+podstawy na JDG:
+podstawa PIT zależy od formy opodatkowania
+podstawa składki zdrowotnej to dochód brutto albo stała kwota w zależności od formy opodatkowania
+podstawa składek społecznych to stała kwota zależna od tego, czy jest się na uldze na start, małym ZUS albo dużym ZUS
+
+----
+KUP - koszty uzyskania przychodu
+NKUP - niestanowiące kosztów uzyskania przychodu
+
+koszty rzeczywiście poniesione
+koszty określone kwotowo / koszty zryczałtowane (np. 250zł/mies., 300zł/mies.)
+koszty określone procentowo (np. 20% KUP, 50% KUP)
+
+20% KUP
+tylko na umowie zleceniu i umowie o dzieło
+odliczone koszty nie mają limitu
+
+50% KUP / autorskie KUP
+tylko na UoP, umowie zleceniu i umowie o dzieło
+tylko w przypadku przenoszenia praw autorskich
+w umowie powinna być zawarta odpowiednia informacja o przenoszeniu praw autorskich
+pracodawca lub zleceniodawca musi prowadzić ewidencję
+odliczone koszty mogą wynosić maksymalnie 120 tys. zł na rok
+honorarium autorskie - część wynagrodzenia, do którego stosuje się 50% KUP
+
+----
+marża kwotowa = narzut kwotowy = cena sprzedaży - cena zakupu
+
+marża procentowa  = (cena sprzedaży - cena zakupu) / cena sprzedaży * 100%
+narzut procentowy = (cena sprzedaży - cena zakupu) / cena zakupu * 100%
+
+cena sprzedaży = cena zakupu / (100% - marża procentowa)
+cena sprzedaży = cena zakupu * (100% + narzut procentowy)
+
+====================================
+podatki bezpośrednie (np. PIT, CIT, PCC, od spadków i darowizn, od nieruchomości)
+podatki pośrednie (np. VAT, akcyza)
+
+podatki dochodowe (np. PIT, CIT)
+podatki konsumpcyjne/obrotowe (np. VAT, akcyza)
+podatki majątkowe: od przyrostu majątku i od posiadanego majątku (np. od spadków i darowizn, od nieruchomości, leśny, rolny)
+
+podatki centralne/państwowe, lokalne/samorządowe, wspólne
+
+podatek progresywny - procent podatku rośnie wraz ze wzrostem dochodu
+podatek proporcjonalny - procent podatku jest stały
+podatek regresywny - procent podatku maleje wraz ze wzrostem dochodu
+
+====================================
+PIT - personal income tax - podatek dochodowy od osób fizycznych
+
+----
+deklaracja/zeznanie/rozliczenie PIT
+https://www.podatki.gov.pl/pit/formularze-do-druku-pit/
+
+PIT-4R - zeznanie roczne od pracodawcy o zaliczkach wszystkich pracowników
+PIT-11 - zeznanie roczne od pracodawcy o dochodach i pobranych zaliczkach pracownika lub zleceniobiorcy
+PIT-37 - zeznanie roczne od pracownika lub zleceniobiorcy
+
+PIT-8C - formularz roczny od biura maklerskiego o dochodach kapitałowych podatnika
+PIT-38 - zeznanie roczne o dochodach kapitałowych
+
+PIT-2 - oświadczenie o pomniejszeniu zaliczki co miesiąc (zamiast na koniec roku) z tytułu kwoty wolnej od podatku
+
+PIT-28 - zeznanie roczne od jdg na ryczałcie
+PIT-36 - zeznanie roczne od jdg na zasadach ogólnych
+PIT-36L - zeznanie roczne od jdg na podatku liniowym
+
+PIT/B - załącznik do PIT-36 i PIT-36L
+PIT/O - załącznik z innymi odliczeniami
+
+----
+podatek dochodowy
+zaliczka na podatek dochodowy (miesięczna, kwartalna lub wyjątkowo roczna)
+
+1.5% na OPP (Organizacja Pożytku Publicznego)
+
+----
+formy opodatkowania PIT:
+podatek progresywny / skala podatkowa / na zasadach ogólnych
+podatek liniowy/płaski
+ryczałt od przychodów ewidencjonowanych
+karta podatkowa - od 2022r tylko dla tych, którzy zaczęli używać jej wcześniej i kontynuują jej używanie
+
+progi podatkowe na skali podatkowej PIT (nowe od 2022r):
+<=  30 tys. zł dochodu rocznie  -   0% od dochodu  (kwota wolna od podatku)
+<= 120 tys. zł dochodu rocznie  -  12% od dochodu  (pierwszy próg podatkowy)
+>  120 tys. zł dochodu rocznie  -  32% od dochodu  (drugi próg podatkowy)
+
+podatek liniowy PIT (od 2004r): 19% od dochodu
+
+ryczałt PIT: 2-17% od przychodu
+12% dla programistów (od 2022r)
+
+danina solidarnościowa: +4% (od 1 mln zł dochodu rocznie)
+tylko na skali podatkowej i podatku liniowym
+
+stawki karty podatkowej na 2025r:
+https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WMP20240000975
+
+możliwość zmiany formy opodatkowania istnieje do 20 dnia miesiąca następującego po miesiącu, w którym osiągnąłeś pierwszy przychód w danym roku (najczęściej będzie to 20 luty)
+
+====================================
+CIT - corporate income tax - podatek dochodowy od osób prawnych
+
+podatek CIT płacą osoby prawne (np. spółki kapitałowe) oraz od 2014r spółki komandytowo-akcyjne i od 2021r spółki komandytowe
+
+----
+https://www.podatki.gov.pl/cit/formularze-do-druku-cit/
+
+CIT-8 - zeznanie roczne
+
+----
+podatek CIT:
+19%
+9% (dla małych firm)
+
+====================================
+ulga dla młodych (od 2019r): 0% PIT
+tylko dla osób poniżej 26 roku życia
+85528 zł przychodu w roku jest zwolnione z podatku PIT
+
+----
+ulga IP Box / Innovation Box (od 2019r): 5% PIT/CIT
+IP Box - Intellectual Property Box
+tylko dla przedsiębiorców na skali podatkowej lub podatku liniowym
+
+ewidencja IP Box
+
+wskaźnik nexus
+podatek IP = (przychód IP - koszty IP) * nexus * 5%
+
+PIT/IP - zeznanie roczne o dochodach z KPWI
+PNT-01 - sprawozdanie o działalności badawczej i rozwojowej
+
+w przypadku programów komputerowych bardzo zalecane jest otrzymanie pozytywnej indywidualnej interpretacji podatkowej dla każdego projektu z osobna
+trzeba przynajmniej raz w miesiącu ponieść jakiś koszt związany z IP (mogą to być składki ZUS), aby można było ustalić wskaźnik nexus
+w umowie B2B powinna być zawarta odpowiednia informacja o przenoszeniu praw autorskich
+w trakcie roku płaci się normalne zaliczki na PIT, a dopiero po rozliczeniu rocznym dostaje się zwrot podatku wg stawki 5%
+
+KPWI - kwalifikowane prawa własności intelektualnej
+
+----
+ulga B+R - ulga badawczo-rozwojowa (od 2016r)
+koszta badawczo-rozwojowe są liczone podwójnie
+tylko dla przedsiębiorców na skali podatkowej lub podatku liniowym
+
+ewidencja kosztów kwalifikowanych
+ewidencja czasu pracy
+
+PIT/BR - zeznanie roczne o dochodach z B+R
+
+====================================
+VAT - value-added tax - podatek od towarów i usług (PTiU, PTU)
+
+brutto = netto * (1 + VAT[%]/100)
+przykład: 500 * (1 + 23/100) = 500 * 1.23 = 615
+
+----
+podatnicy VAT:
+czynny podatnik VAT (potocznie: vatowiec)
+zwolniony podatnik VAT
+
+zwolnienie z VAT: przedmiotowe lub podmiotowe
+
+zwolnienie podmiotowe z VAT obowiązuje do 200 tys. zł przychodu na rok (od 2026r będzie to 240 tys. zł)
+w przypadku założenia działalności w trakcie roku ta wartość jest proporcjonalna do liczby dni prowadzenia działalności w danym roku
+
+formularz VAT-R - do rejestracji jako podatnik VAT lub rezygnacji z bycia podatnikiem VAT
+trzeba zarejestrować się przed dniem przekroczenia limitu zwalniającego z VAT
+można na nim także zarejestrować się do VAT-UE
+
+----
+jako czynny podatnik VAT trzeba doliczać VAT do wystawionych faktur, ale także można odliczyć sobie VAT z otrzymanych faktur
+
+VAT należny - z faktur sprzedażowych (wystawionych)
+VAT naliczony - z faktur zakupowych (otrzymanych)
+
+stawka VAT dla usług programistycznych wynosi 23%
+
+----
+ewidencja VAT / rejestr VAT
+składa się z ewidencji/rejestru sprzedaży VAT i ewidencji/rejestru zakupów VAT
+prowadzona przez czynnych podatników VAT
+
+----
+JPK - Jednolity Plik Kontrolny
+
+JPK_V7 (JPK_VAT z deklaracją):
+JPK_V7M - rozliczenie miesięczne (część ewidencyjna i deklaracyjna co miesiąc)
+JPK_V7K - rozliczenie kwartalne (część ewidencyjna co miesiąc, część deklaracyjna co 3 miesiące)
+
+część ewidencyjna
+część deklaracyjna
+
+przed październikiem 2020r składało się JPK_VAT oraz deklarację VAT-7 lub VAT-7K
+
+----
+GTU - grupy towarów i usług
+sprzedawca przy wystawianiu faktury musi wybrać odpowiedni kod GTU (lub brak kodu). Kod nie musi być widoczny na samym podglądzie czy wydruku, ale musi być zapisany w strukturze pliku.
+
+zwykłe usługi programistyczne nie mają kodu GTU
+usługi objęte IP box mają kod GTU_12
+
+----
+należyta staranność
+https://podatki-arch.mf.gov.pl/media/7236/aktualizacja-metodyki-w-zakresie-oceny-dochowania-nalezytej-starannosci-przez-nabywcow-towarow-w-transakcjach-krajowych.pdf
+
+----
+biała lista podatników VAT
+https://www.podatki.gov.pl/wykaz-podatnikow-vat-wyszukiwarka
+
+biała lista dotyczy tylko czynnych podatników VAT mających działalność gospodarczą
+znalezienie się na białej liście podatników VAT wymaga konta firmowego w banku
+dla transakcji powyżej 15 tys. zł trzeba weryfikować na białej liście numer konta bankowego sprzedawcy czy się zgadza z numerem podanym na fakturze. Gdyby się nie zgadzał to nie można wrzucić tej faktury w koszty oraz można podlegać pod solidarną odpowiedzialność za zaległości podatkowe sprzedawcy. Aby tego uniknąć trzeba powiadomić urząd
+
+ZAW-NR - zawiadomienie o zapłacie należności na rachunek bankowy poza białą listą
+
+----
+mechanizm podzielonej płatności (MPP) / podzielona płatność (split payment) - netto i VAT
+
+podzielona płatność jest obowiązkowa gdy: wartość transakcji wynosi co najmniej 15 tys. zł brutto; transkacja jest pomiędzy firmami (B2B); co najmniej jedna pozycja z faktury jest towarem lub usługą "wrażliwą" (załącznik nr 15 do ustawy o VAT)
+podzielona płatność wymaga konta firmowego oraz subkonta VAT na tym koncie
+
+usługi informatyczne nie są objęte obowiązkowym mechanizmem podzielonej płatności
+
+----
+VAT-UE
+
+transakcja wewnątrzwspólnotowa - transakcja między firmami w różnych państwach członkowskich UE
+
+wewnątrzwspólnotowa dostawa towarów (WDT) - sprzedaż
+wewnątrzwspólnotowe nabycie towarów (WNT) - kupno
+wewnątrzwspólnotowe świadczenie usług
+
+VIES - VAT Information Exchange System
+https://ec.europa.eu/taxation_customs/vies/#/vat-validation
+
+----
+odwrotne obciążenie (reverse charge) w transakcjach transgranicznych
+
+w przypadku odwrotnego obciążenia to nabywca rozlicza podatek VAT w swoim kraju, a nie sprzedawca
+występuje w przypadku niektórych transakcji B2B przy wystawianiu faktur dla zagranicznych firm
+gdy strony transakcji B2B są w różnych państwach UE, to muszą być zarejestrowane do VAT-UE (ale nie muszą być czynnymi podatnikami VAT)
+
+----
+VAT-OSS - VAT One Stop Shop (od 2021r)
+
+przydatne do niektórych transakcji B2C do innych krajów UE (np. sprzedaż wysyłkowa towarów)
+trzeba zarejestrować się do VAT-OSS albo zarejestrować się do VAT w każdym kraju UE, do którego sprzedajemy towar (jest to starsze i trudniejsze rozwiązanie) gdy przekroczy się roczny limit 10 tys. euro sprzedaży B2C do innych państw UE
+
+VIU-R
+VIU-DO
+
+====================================
+indywidualny rachunek podatkowy / mikrorachunek podatkowy
+https://www.podatki.gov.pl/generator-mikrorachunku-podatkowego
+
+
+==========================================================================================
+składki ZUS na:
+ubezpieczenia społeczne
+ubezpieczenie zdrowotne
+fundusze pozaubezpieczeniowe
+
+ubezpieczenia społeczne:
+emerytalne - 9.76% + 9.76% = 19.52%
+rentowe    - 1.50% + 6.50% =  8.00%
+chorobowe  - 2.45% + 0.00% =  2.45%
+wypadkowe  - 0.00% + 1.67% =  1.67% (zakres stawek: 0.67% - 3.33% (standardowa: 1.67%))
+
+ubezpieczenie zdrowotne:
+na skali podatkowej - 9%
+na podatku liniowym - 4.9%
+na ryczałcie - stałe kwoty zależne od przychodu
+
+fundusze pozaubezpieczeniowe:
+FP   - Fundusz Pracy           - 1.00%
+FS   - Fundusz Solidarnościowy - 1.45% (od 2019r; przed 2019r nie było FS, a składka na FP wynosiła 2.45%)
+FGŚP - Fundusz Gwarantowanych Świadczeń Pracowniczych - 0.10%
+
+----
+składka zdrowotna na ryczałcie:
+<=  60 tys. zł przychodu rocznie  -  9% *  60% przeciętnego wynagrodzenia
+<= 300 tys. zł przychodu rocznie  -  9% * 100% przeciętnego wynagrodzenia
+>  300 tys. zł przychodu rocznie  -  9% * 180% przeciętnego wynagrodzenia
+
+8549.18 zł - przeciętne wynagrodzenie w 4 kwartale 2024r (obowiązuje w 2025r)
+
+składka zdrowotna na ryczałcie w 2025r:
+<=  60 tys. zł przychodu rocznie  -  461.66 zł
+<= 300 tys. zł przychodu rocznie  -  769.43 zł
+>  300 tys. zł przychodu rocznie  - 1384.97 zł
+
+----
+ubezpieczenia na UoP lub umowie zleceniu po stronie pracownika lub zleceniobiorcy:
+emerytalne
+rentowe
+chorobowe (dobrowolne na umowie zleceniu)
+zdrowotne
+
+ubezpieczenia na UoP lub umowie zleceniu po stronie pracodawcy lub zleceniodawcy:
+emerytalne
+rentowe
+wypadkowe
+FP i FS
+FGŚP
+
+ubezpieczenia na umowie o dzieło: brak
+
+----
+wymiary składek społecznych, na FP i FS dla przedsiębiorców:
+ulga na start (pierwsze 6 pełnych miesięcy)
+mały ZUS / preferencyjne składki (kolejne 24 miesiące)
+mały ZUS plus (przy przychodzie do 120 tys. zł rocznie)
+duży ZUS - brak ulg
+
+podstawa składek małego ZUS wynosi 30% minimalnego wynagrodzenia
+podstawa składek dużego ZUS wynosi 60% prognozowanego przeciętnego wynagrodzenia
+
+ulga na start                   - 0.00%
+mały ZUS bez składki chorobowej - ok. 29.19% z małej podstawy (19.52% + 8.00% + 1.67%)
+mały ZUS ze składką chorobową   - ok. 31.64% z małej podstawy (19.52% + 8.00% + 2.45% + 1.67%)
+duży ZUS bez składki chorobowej - ok. 31.64% z dużej podstawy (19.52% + 8.00% + 1.67% + 2.45%)
+duży ZUS ze składką chorobową   - ok. 34.09% z dużej podstawy (19.52% + 8.00% + 2.45% + 1.67% + 2.45%)
+
+4666 zł - minimalne wynagrodzenie w 2025r
+8673 zł - prognozowane przeciętne wynagrodzenie w 2025r
+
+składki społeczne, na FP i FS dla przedsiębiorców w 2025r:
+ulga na start                   -    0.00 zł
+mały ZUS bez składki chorobowej -  408.60 zł
+mały ZUS ze składką chorobową   -  442.90 zł
+duży ZUS bez składki chorobowej - 1646.47 zł
+duży ZUS ze składką chorobową   - 1773.96 zł
+
+składka na ubezpieczenie wypadkowe dla firmy zatrudniającej do 9 osób wynosi 1.67%
+przedsiębiorca płaci FGŚP tylko w przypadku zatrudniania pracowników, w ramach składek na pracownika
+
+----
+wakacje składkowe / wakacje od ZUS
+1 miesiąc w roku, kiedy można nie płacić składek społecznych oraz na FP i FS
+
+pomoc de minimis
+https://sudop.uokik.gov.pl/search/aidBeneficiary
+
+----
+zbieg tytułów do ubezpieczeń ZUS
+
+----
+https://www.zus.pl/wzory-formularzy
+
+ZUS ZUA - zgłoszenie do ubezpieczeń społecznych i zdrowotnego
+ZUS ZZA - zgłoszenie tylko do ubezpieczenia zdrowotnego (ulga na start lub zbieg tytułów do ubezpieczeń)
+ZUS DRA - deklaracja rozliczeniowa
+RWS - wniosek o wakacje składkowe
+Z-3b - zaświadczenie o zasiłek chorobowy dla przedsiębiorców
+
+----
+NRS - numer rachunku składkowego
+https://eskladka.pl/Home
+
+----
+program Płatnik
+aplikacja internetowa ePłatnik (na PUE/eZUS)
+
+----
+wynagrodzenie chorobowe (finansowane przez pracodawcę przez 33 lub 14 dni w trakcie roku)
+zasiłek chorobowy (finansowany przez ZUS od 34 lub 15 dnia)
+
+w niektórych przypadkach zasiłek chorobowy obowiązuje od pierwszego dnia niezdolności do pracy
+
+wynagrodzenie chorobowe i zasiłek chorobowy wynoszą standardowo 80% podstawy wymiaru świadczenia chorobowego, a w niektórych przypadkach wynoszą 100%
+podstawa wymiaru świadczenia chorobowego = średnia podstawa składek z ostatnich 12 miesięcy - składki społeczne (13.71%)
+
+----
+obowiązkowe ubezpieczenie zdrowotne w ZUS (obowiązkowe dla m.in. pracowników, zleceniobiorców, osób prowadzących działalność gospodarczą, emerytów, rencistów)
+dobrowolne ubezpieczenie zdrowotne w NFZ (możliwość ubezpieczenia się gdy nie ma się obowiązkowego ubezpieczenia)
+
+prawo do świadczeń opieki zdrowotnej wygasa po 30 dniach od utraty tytułu do ubezpieczenia zdrowotnego
+
+
+==========================================================================================
+księgowość uproszczona (KPiR lub ewidencja przychodów)
+księgowość pełna (księgi rachunkowe/handlowe)
+brak księgowości
+
+księgowość pełna jest prowadzona w przypadku spółek kapitałowych, spółek komandytowych, spółek komandytowo-akcyjnych oraz w przypadku innych działalności, gdy przekroczone zostanie 2.5 mln euro przychodu w roku (kurs euro wg średniego kursu NBP z pierwszego dnia roboczego października poprzedniego roku)
+
+brak księgowości jest w przypadku opodatkowania kartą podatkową
+
+https://www.biznes.gov.pl/pl/portal/00260
+
+----
+PKPiR / KPiR - podatkowa księga przychodów i rozchodów
+prowadzona przez przedsiębiorców na skali podatkowej lub podatku liniowym
+
+ewidencja przychodów
+prowadzona przez przedsiębiorców na ryczałcie
+
+w KPiR oraz w ewidencji przychodów wpisuje się kwoty netto w przypadku bycia czynnym podatnikiem VAT albo kwoty brutto w przypadku bycia zwolnionym podatnikiem VAT
+
+
+==========================================================================================
+PKD - Polska Klasyfikacja Działalności (PKD 2025, PKD 2007)
+
+NACE - Nomenclature statistique des Activités économiques dans la Communauté Européenne (statystyczna klasyfikacja działalności gospodarczych w Unii Europejskiej)
+
+----
+poziomy klasyfikacji PKD:
+Y        - sekcja
+99       - dział
+99.9     - grupa
+99.99    - klasa
+99.99.A  - podklasa
+
+----
+przeważający kod PKD
+pozostałe kody PKD
+
+----
+62.10.A – Działalność w zakresie programowania gier komputerowych
+62.10.B – Pozostała działalność w zakresie programowania
+62.20.A – Działalność w zakresie cyberbezpieczeństwa
+
+PKD potrzebne do IP box:
+72.10.Z - Badania naukowe i prace rozwojowe w dziedzinie nauk przyrodniczych i technicznych
+
+https://klasyfikacje.gofin.pl/pkd2025/4,0.html
+https://klasyfikacje.stat.gov.pl/Pkd2025
+https://podatkiprogramisty.pl/programista-jakie-pkd-dla-dzialalnosci-gospodarczej/
+
+====================================
+PKWiU - Polska Klasyfikacja Wyrobów i Usług (PKWiU 2015, PKWiU 2008)
+
+CN - Combined Nomenclature (nomenklatura scalona)
+
+CN dla towarów i PKWiU dla usług
+
+----
+poziomy klasyfikacji PKWiU:
+Y           - sekcja
+99          - dział
+99.9        - grupa
+99.99       - klasa
+99.99.9     - kategoria
+99.99.99    - podkategoria
+99.99.99.9  - pozycja
+
+----
+PKWiU ex 62.01.1 - kod dla usług programistycznych z ryczałtem 12%
+62.01.11.0 - Usługi związane z projektowaniem, programowaniem i rozwojem oprogramowania
+
+https://klasyfikacje.gofin.pl/pkwiu2015/10,0.html
+https://klasyfikacje.stat.gov.pl/Pkwiu2015
+https://kglegal.pl/jaki-ryczalt-dla-informatyka/
+
+----
+zamieszczanie kodu PKWiU na fakturze jest nieobowiązkowe
+
+
+==========================================================================================
+faktura VAT (standardowa, uproszczona lub imienna)
+faktura zaliczkowa
+faktura rozliczeniowa/końcowa
+faktura VAT marża
+faktura VAT RR (rolnik ryczałtowy)
+faktura VAT OSS (One Stop Shop)
+faktura wewnętrzna / dokument wewnętrzny opodatkowania
+
+proforma
+
+KSeF - Krajowy System e-Faktur (od 2026r)
+e-Faktura
+
+Do odliczenia sobie VATu, w przypadku faktur VAT, potrzebna jest faktura standardowa lub uproszczona. Z faktury imiennej nie można sobie odliczyć VATu, ale jest możliwość wrzucenia jej w koszty uzyskania przychodu.
+
+fakturę można wystawić do 15 dnia następnego miesiąca po sprzedaży towaru lub wykonaniu usługi
+faktury należy przechowywać przez okres pełnych 5 lat
+
+----
+paragon fiskalny
+paragon z NIP
+
+paragon z NIP do 450zł = faktura uproszczona
+
+faktura do paragonu:
+do paragonu fiskalnego można dodatkowo wystawić fakturę imienną
+do paragonu z NIPem do 450zł nie można wystawić faktury standardowej, ale w przypadku paragonu z NIPem powyżej 450zł można wystawić fakturę standardową
+
+----
+rachunek
+
+rachunek wystawia się w przypadku całkowitego niepodlegania pod ustawę o VAT (np. zleceniobiorca na umowie zleceniu wystawia rachunek zleceniodawcy)
+rachunek można wystawić w terminie 7 dni od dnia wykonania usługi, wydania towaru lub zgłoszenia żądania wystawienia
+
+====================================
+EOD - Elektroniczny Obieg Dokumentów
+
+====================================
+kasa fiskalna/rejestrująca
+drukarka fiskalna
+
+rodzaje kas fiskalnych:
+z papierowym zapisem kopii
+z elektronicznym zapisem kopii
+on-line
+wirtualna (w formie oprogramowania)
+
+terminal płatniczy
+
+system POS (point of sale)
+
+CRK - Centralne Repozytorium Kas
+
+----
+kasa fiskalna jest potrzebna tylko w przypadku sprzedaży towarów lub świadczenia usług dla osób prywatnych
+w przypadku sprzedaży wysyłkowej przez internet i spełnieniu odpowiednich warunków nie jest wymagana kasa fiskalna
+
+zwolnienie podmiotowe z kasy fiskalnej obowiązuje, jeśli obrót ze sprzedaży osobom prywatnym nie przekroczył 20 tys. zł netto (bez VAT) w roku
+w przypadku założenia działalności w trakcie roku ta wartość jest proporcjonalna do okresu sprzedaży (od dnia pierwszej transakcji na rzecz osoby prywatnej)
+zwolnienie przestaje obowiązywać po 2 pełnych miesiącach po przekroczeniu limitu
+
+w przypadku gdy sprzedaż jest na rzecz osób prywatnych i nie jest ona udokumentowana fakturą ani rachunkiem oraz gdy jest się zwolnionym z kasy fiskalnej, to należy tę sprzedaż wprowadzić do ewidencji sprzedaży bezrachunkowej lub ewidencji VAT (jeśli jest się czynnym podatnikiem VAT)
+
+
+==========================================================================================
+aktywa (składniki majątkowe): aktywa trwałe i aktywa obrotowe
+pasywa (źródła finansowania): kapitał własny i zobowiązania
+
+bilans
+
+====================================
+środek trwały - składnik majątku, który będzie używany w działalności ponad 1 rok
+
+ewidencja środków trwałych oraz wartości niematerialnych i prawnych (ŚT oraz WNiP)
+
+amortyzacja środka trwałego - zużycie środka trwałego uwzględniane w formie comiesięcznych odpisów amortyzacyjnych
+metody amortyzacji środków trwałych: liniowa, degresywna, jednorazowa
+jednorazowa amortyzacja de minimis (do 50 tys. euro w roku)
+jednorazowa amortyzacja fabrycznie nowych środków trwałych (do 100 tys. zł w roku)
+
+KŚT - Klasyfikacja Środków Trwałych
+https://klasyfikacje.gofin.pl/kst2016/2,0.html
+
+Niskocenne składniki majątkowe, czyli przedmioty o wartości początkowej do 10 tys. zł (netto dla czynnych podatników VAT albo brutto dla zwolnionych podatników VAT) oraz przedmioty, które nie będą używane dłużej niż 1 rok nie muszą zostać wprowadzone do ewidencji. W takich przypadkach wydatek można zaliczyć bezpośrednio do kosztów uzyskania przychodu.
+
+wartość początkowa - cena zakupu powiększona o koszty dodatkowe (np. transport, wyładunek, montaż, ubezpieczenie) w przypadku kupna albo koszt wytworzenia w przypadku wytworzenia we własnym zakresie
+
+====================================
+towar handlowy
+
+materiał/surowiec (podstawowy i pomocniczy)
+produkt / wyrób gotowy
+
+----
+gospodarka magazynowa
+magazyn przechowuje informacje o towarach, materiałach i produktach
+
+PZ -> magazyn -> WZ
+PZ - przyjęcie zewnętrzne
+WZ - wydanie zewnętrzne
+
+magazyn -> RW (z materiałami) -> PW (z produktem) -> magazyn
+RW - rozchód wewnętrzny / wydanie wewnętrzne
+PW - przyjęcie wewnętrzne
+
+magazyn 1 -> MM -> magazyn 2
+MM - przesunięcie międzymagazynowe
+
+----
+remanent / inwentaryzacja / spis z natury
+tylko na skali podatkowej i podatku liniowym
+
+remanent zerowy (w przypadku braku składników majątku podlegających spisowi)
+remanent początkowy (stan na dzień rozpoczęcia działalności lub pierwszy dzień roku)
+remanent końcowy (stan na ostatni dzień roku)
+remanent likwidacyjny (stan na dzień likwidacji firmy)
+
+stan magazynowy
+stan faktyczny
+
+
+==========================================================================================
+https://isap.sejm.gov.pl/
+https://dziennikustaw.gov.pl/DU
+https://legislacja.rcl.gov.pl/
+
+Dziennik Ustaw (Dz. U.)
+
+----
+kodeks pracy (KP)
+kodeks cywilny (KC)
+kodeks spółek handlowych (KSH)
+
+----
+ustawa o rachunkowości (UoR)
+ustawa o podatku dochodowym od osób fizycznych (u.p.d.o.f.)
+ustawa o podatku dochodowym od osób prawnych (u.p.d.o.p.)
+ustawa o podatku od towarów i usług (u.p.t.u.)
+
+----
+średni kurs walut NBP
+https://nbp.pl/statystyka-i-sprawozdawczosc/kursy/archiwum-kursow-srednich-tabela-a/
+
+----
+przedsiębiorczość
+rachunkowość (w tym: księgowość, rachunek kosztów, sprawozdawczość finansowa)
+finanse
+ekonomia
+
+====================================
+wniosek o interpretację
+wezwanie do uzupełnienia wniosku
+
+indywidualna interpretacja podatkowa (wydaje KIS)
+https://www.gov.pl/web/gov/uzyskaj-podatkowa-interpretacje-indywidualna
+
+ogólna interpretacja podatkowa (wydaje MF)
+
+----
+WIS - Wiążąca Informacja Stawkowa (wydaje KIS)
+
+----
+KIS - Krajowa Informacja Skarbowa
+MF - Minister Finansów
+
+
+==========================================================================================
+działalność rolnicza
+
+produkcja podstawowa/pierwotna
+dostawy bezpośrednie (produkty roślinne) i sprzedaż bezpośrednia (produkty zwierzęce)
+RHD - Rolniczy Handel Detaliczny
+
+----
+podatek rolny
+
+----
+podatek PIT nie obowiązuje w działalności rolniczej, poza działami specjalnymi produkcji rolnej
+
+sprzedaż w ramach RHD jest zwolniona z podatku PIT dla przychodów do 100 tys. zł na rok
+
+----
+VAT dla rolnika - ryczałt albo zasady ogólne
+
+rolnik ryczałtowy (RR) - dobrowolne zwolnienie przedmiotowe z VAT
+rolnik czynny podatnik VAT
+
+RR korzysta ze zryczałtowanego zwrotu podatku VAT
+RR dolicza 7% stawki ryczałtu do ceny sprzedaży, którą zachowuje dla siebie
+
+----
+ubezpieczenie w KRUS
+
+
+==========================================================================================
+ZFŚS - Zakładowy Fundusz Świadczeń Socjalnych
+wczasy pod gruszą - dofinansowanie do wypoczynku z ZFŚS dla niezamożnych pracowników
+
+system kafeteryjny
+
+
+==========================================================================================
+prawo do błędu (od 2020r)
+przez pierwszy rok prowadzenia JDG
+
+----
+czynny żal
+trzeba złożyć zanim organ skarbowy wykryje popełnienie wykroczenia
+
+
+==========================================================================================
+JDG B2B 2025
+
+na początku:
+- założyć JDG w CEIDG
+- zgłosić się do ZUS za pomocą formularza ZUS ZZA
+- rejestracja VAT + VAT-UE za pomocą deklaracji VAT-R (w przypadku chęci bycia vatowcem)
+- założyć konto firmowe w banku i wpisać go w CEIDG (w przypadku bycia vatowcem i transakcji o wartości powyżej 15tys zł; potrzebne aby być na białej liście)
+- remanent początkowy (na skali lub liniówce)
+
+w trakcie zakładania JDG w CEIDG można od razu w tym samym formularzu złożyć zgłoszenie się do ZUS oraz zgłoszenie o rejestrację VAT
+
+dobrze jest założyć firmę w inny dzień niż pierwszy dzień miesiąca (najlepiej drugi dzień miesiąca) aby wydłużyć czas ulgi na start o niecały miesiąc
+
+lepiej nie przechodzić z UoP na B2B u tego samego pracodawcy na tym samym lub podobnym stanowisku, ponieważ wtedy nie można skorzystać z ulgi na start ani z preferencyjnych składek oraz przez pewien okres nie można być na podatku liniowym ani na ryczałcie
+
+----
+co miesiąc:
+- zapłacić ZUSowi ubezpieczenie - do 20 dnia następnego miesiąca
+- wysłać ZUSowi deklarację ZUS DRA - do 20 dnia następnego miesiąca
+- zapłacić urzędowi skarbowemu zaliczkę PIT - do 20 dnia następnego miesiąca
+- zapłacić urzędowi skarbowemu VAT - do 25 dnia następnego miesiąca (w przypadku bycia vatowcem)
+- wysłać urzędowi skarbowemu rozliczenie VAT (JPK_V7M) - do 25 dnia następnego miesiąca (w przypadku bycia vatowcem)
+- wysłać urzędowi skarbowemu deklarację VAT-UE - do 25 dnia następnego miesiąca (w przypadku bycia vatowcem i tylko gdy wystąpiły transakcje wewnątrzwspólnotowe)
+
+----
+co rok:
+- deklaracja PIT-28, PIT-36 albo PIT-36L - do 30 kwietnia
+- rozliczenie roczne składki zdrowotnej na ZUS DRA - do 20 maja
+- remanent - 31 grudnia (na skali lub liniówce)
+
+----
+cały czas:
+- prowadzenie KPiR (na skali lub liniówce) albo ewidencji przychodów (na ryczałcie)
+- prowadzenie ewidencji VAT (w przypadku bycia vatowcem)
+- prowadzenie ewidencji ŚT oraz WNiP
+
+----
+https://www.biznes.gov.pl/pl
+https://www.biznes.gov.pl/pl/portal/00236
+
+https://podatkiprogramisty.pl/programista-jak-zalozyc-jednoosobowa-dzialalnosc-gospodarcza-poradnik-w-3-krokach
+https://solidnaksiegowa.com/wp-content/uploads/2025/05/E-book-16-bledow-JDG.pdf
+https://www.youtube.com/watch?v=FRlsfxbO6Do
+
+====================================
+na UoP:
+koszt pracodawcy = brutto + ZUS po stronie pracodawcy
+netto = brutto - PIT - ZUS
+na rękę = netto
+
+----
+na B2B:
+koszt pracodawcy = brutto
+netto = brutto - VAT
+na rękę = netto - PIT - ZUS
+
+gdy jest się zwolnionym z VAT na B2B, to wtedy:
+netto = brutto = koszt pracodawcy
+
+====================================
+najlepsze opcje dla programisty:
+1. liniówka + IP box (5% + 4.9%)
+2. ryczałt (12% + stała kwota)
+
+
+==========================================================================================
+https://wynagrodzenia.pl/kalkulator-wynagrodzen
+https://zarobki.pracuj.pl/kalkulator-wynagrodzen
+https://www.kalkb2b.pl/
+
+https://www.infakt.pl/kalkulatory/
+https://www.infakt.pl/kalkulatory/kalkulator-przejscia-uop-b2b/
+https://www.infakt.pl/kalkulatory/zmiany-podatkowe/
+
+https://www.zus.pl/firmy/przedsiebiorco-przeczytaj-wazne/kalkulator-skladki-zdrowotnej
+https://www.zus.pl/firmy/przedsiebiorco-przeczytaj-wazne/kalkulator-rocznej-skladki-zdrowotnej
+
+====================================
+UoP w 2025r
+miesięczne wynagrodzenie brutto = 10000   (<= 120 tys. rocznie)
+
+podstawa składek społecznych = 10000
+składka emerytalna = 9.76% * 10000 = 976
+składka rentowa    = 1.50% * 10000 = 150
+składka chorobowa  = 2.45% * 10000 = 245
+składki społeczne = 976 + 150 + 245 = 1371
+
+podstawa składki zdrowotnej = 10000 - 1371 = 8629
+składka zdrowotna = 9% * 8629 = 776.61
+
+zryczałtowane koszty uzyskania przychodu = 250
+podstawa PIT = zaokr(10000 - 1371 - 250) = 8379
+miesięczna kwota zmniejszająca podatek = 12% * 30000 / 12 = 300
+PIT = zaokr(12% * 8379) - 300 = 705
+
+wynagrodzenie netto = 10000 - 1371 - 776.61 - 705 = 7147.39
+
+----
+UoP w 2025r
+miesięczne wynagrodzenie brutto = 18000   (> 120 tys. rocznie)
+
+podstawa składek społecznych = 18000
+składka emerytalna = 9.76% * 18000 = 1756.80
+składka rentowa    = 1.50% * 18000 = 270
+składka chorobowa  = 2.45% * 18000 = 441
+składki społeczne = 1756.80 + 270 + 441 = 2467.80
+
+podstawa składki zdrowotnej = 18000 - 2467.80 = 15532.20
+składka zdrowotna = 9% * 15532.20 = 1397.90
+
+zryczałtowane koszty uzyskania przychodu = 250
+podstawa PIT = zaokr(18000 - 2467.80 - 250) = 15282
+PIT 12% = zaokr(12% * (10000 - 2500)) = 900
+PIT 32% = zaokr(32% * (15282 - 10000)) = 1690
+PIT = 900 + 1690 = 2590
+
+średnie wynagrodzenie netto w przybliż. = 18000 - 2467.80 - 1397.90 - 2590 = 11544.30
+normalnie PIT liczy się dla każdego miesiąca i dopiero po przekroczeniu progu 120 tys. zaczyna się stawka 32%
+
+====================================
+B2B ryczałt + ulga na start w 2025r
+netto = 18000
+
+składki społeczne = 0.00
+składki na FP i FS = 0.00
+
+składka zdrowotna = 769.43
+
+podstawa PIT = zaokr(18000 - 50% * 769.43) = 17615
+PIT = zaokr(12% * 17615) = 2114
+
+na rękę = 18000 - 769.43 - 2114 = 15116.57
+
+----
+B2B ryczałt + duży ZUS ze składką chorobową w 2025r
+netto = 18000
+
+składki społeczne = 1773.96 - 127.49 = 1646.47
+składki na FP i FS = 127.49
+
+składka zdrowotna = 769.43
+
+podstawa PIT = zaokr(18000 - 1646.47 - 50% * 769.43) = 15969
+PIT = zaokr(12% * 15841) = 1916
+
+na rękę = 18000 - 1773.96 - 769.43 - 1916 = 13540.61
+
+----
+https://www.youtube.com/shorts/pAtDwmZN5Kc
+
+
+==========================================================================================
+https://www.youtube.com/@mistrzpodatkow/videos
+https://www.youtube.com/@biurorachunkowesolidnaksiegowa/videos
+https://www.youtube.com/@Pokoj-Podatkowy/videos
+https://www.youtube.com/@PrawoSp%C3%B3%C5%82ekwPraktyce/videos
+https://www.youtube.com/c/S%C5%82awomirMentzen/search?query=%22mentzen%20o%20podatkach%22
+
+https://www.youtube.com/playlist?list=PLZmMLJ6Fj9coF24GVFAf5hHb6ZJ_M1kpx
+https://www.youtube.com/playlist?list=PLDmhnLAZBIw9JJVVqRkJKymMuHJxoZhjl

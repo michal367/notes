@@ -1,0 +1,120 @@
+
+%PROGRAMDATA%\Microsoft\Windows\Start Menu\Programs\Visual Studio 2019\Visual Studio Tools
+
+x64 Native Tools Command Prompt for VS 2019   (vcvars64.bat)
+Developer Command Prompt for VS 2019          (VsDevCmd.bat)
+Developer PowerShell for VS 2019              (Import-Module Microsoft.VisualStudio.DevShell.dll)
+
+----
+vcvars:
+%PROGRAMFILES(X86)%\Microsoft Visual Studio\2019\Community\VC\Auxiliary\Build
+%PROGRAMFILES(X86)%\Microsoft Visual Studio\2019\BuildTools\VC\Auxiliary\Build
+%PROGRAMFILES(X86)%\Microsoft Visual Studio\2019\Community\Common7\Tools\vsdevcmd\ext\vcvars
+
+call vcvars64.bat
+
+----
+installer (useful for installing more components):
+%PROGRAMFILES(X86)%\Microsoft Visual Studio\Installer\vs_installer.exe
+
+===============================
+bins (cl.exe, link.exe, lib.exe etc.):
+%PROGRAMFILES(X86)%\Microsoft Visual Studio\2019\Community\VC\Tools\MSVC\14.29.30133\bin\Hostx64\x64
+%PROGRAMFILES(X86)%\Microsoft Visual Studio\2019\BuildTools\VC\Tools\MSVC\14.29.30133\bin\Hostx64\x64
+
+msbuild:
+%PROGRAMFILES(X86)%\Microsoft Visual Studio\2019\Community\MSBuild\Current\Bin
+
+-----
+headers:
+%PROGRAMFILES(X86)%\Microsoft Visual Studio\2019\Community\VC\Tools\MSVC\14.29.30133\include
+%PROGRAMFILES(X86)%\Microsoft Visual Studio\2019\BuildTools\VC\Tools\MSVC\14.29.30133\include
+
+===============================
+msbuild - build tool
+cl - compiler
+link - linker
+
+===============================
+https://en.wikipedia.org/wiki/Microsoft_Visual_C%2B%2B#Internal_version_numbering
+
+Visual Studio 2017 (version 15)  =  MSVC 19.1X         =  C/C++ runtime lib 14.1Y
+Visual Studio 2019 (version 16)  =  MSVC 19.2X         =  C/C++ runtime lib 14.2Y
+Visual Studio 2022 (version 17)  =  MSVC 19.3X, 19.4X  =  C/C++ runtime lib 14.3Y, 14.4Y
+
+Platform Toolsets:
+VS 2017 - v141
+VS 2019 - v142
+VS 2022 - v143 (and there is no v144)
+
+==========================================================================================
+https://learn.microsoft.com/en-us/cpp/build/reference/compiler-options-listed-by-category
+https://learn.microsoft.com/en-us/cpp/build/reference/linker-options
+
+cl /EHsc program.cpp
+cl /EHsc /std:c++17 program.cpp /Fe: out.exe
+
+----
+exception handling (EH):
+/EHsc - enable standard C++ exception handling behavior. Only standard C++ ("synchronous") exceptions will be caught, and extern "C" functions won't throw exceptions.
+
+warnings:
+/W0, /W1, /W2, /W3, /W4, /Wall
+/WX
+
+debug:
+/Zi - generate debug information (option for compiler - cl.exe). It produces a program database (PDB) file 
+/DEBUG - generate debug information (option for linker - link.exe)
+
+optimization:
+https://learn.microsoft.com/en-us/cpp/build/reference/o-options-optimize-code?view=msvc-170
+/O2 - max optimization
+
+assembler:
+/FA, /FAs
+
+build with multiple processes:
+/MP
+
+sanitizer:
+/fsanitize
+
+----
+SIMD x64:
+/arch:[AVX|AVX2|AVX512]
+
+SIMD x86:
+/arch:[IA32|SSE|SSE2|AVX|AVX2|AVX512]
+
+SSE2 is the default instruction set on x64 and x86
+if we want something more than SSE2, setting the /arch flag is necessary to do auto-vectorization
+
+if you use intrinsics directly in code, then there is no need to set the /arch flag,
+but it is better to do so because for example, if you have code with SSE intrinsics and /arch:AVX is set, it might use the AVX version of the itrinsics, e.g.:
+_mm_loadu_si128  ->  AVX: vmovdqu, SSE: movdqu
+
+there is no flag for enabling FMA on MSVC
+
+/d2archSSE42
+
+----
+floating point behavior:
+/fp:precise, /fp:fast
+
+----
+/d1... and /d2... are "secret" (undocumented) options to tune compiler behavior
+/d1... - apply to complier front-end
+/d2... - apply to compiler back-end
+https://lectem.github.io/msvc/reverse-engineering/build/2019/01/21/MSVC-hidden-flags.html
+
+
+===============================
+linking in source code:
+#pragma comment(lib, "<libname>")
+
+
+==========================================================================================
+clang-cl
+
+https://clang.llvm.org/docs/UsersManual.html#clang-cl
+https://marco-c.github.io/2018/01/09/code-coverage-with-clang-on-windows.html

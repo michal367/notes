@@ -1,0 +1,44 @@
+
+linalg - linear algebra
+
+----
+LINPACK - predecessor of LAPACK, uses BLAS
+EISPACK - predecessor of LAPACK for eigenvalues and eigenvectors
+
+----
+BLAS - Basic Linear Algebra Subprograms - Fortran
+LAPACK - Linear Algebra Package - Fortran - uses BLAS
+reference implementations of BLAS and LAPACK are made by Netlib
+
+----
+https://en.wikipedia.org/wiki/Basic_Linear_Algebra_Subprograms#Implementations
+https://en.wikipedia.org/wiki/LAPACK#Implementations
+
+CBLAS   - C-style interface to BLAS
+LAPACKE - C-style interface to LAPACK
+CLAPACK - translation of the Fortran LAPACK code into C
+
+GotoBLAS - C - made by Kazushige Goto; obsolete
+OpenBlas - C - includes implementation of BLAS and LAPACK; based on GotoBLAS2
+
+BLIS - BLAS-like Library Instantiation Software - C
+libflame - alternative to LAPACK
+
+GSL - GNU Scientific Library - C - slower than OpenBLAS
+
+----
+linalg libs for distributed memory architectures:
+PBLAS - Parallel Basic Linear Algebra Subprograms
+BLACS - Basic Linear Algebra Communication Subprograms
+ScaLAPACK - Scalable LAPACK; uses PBLAS
+
+----
+intel MKL - Math Kernel Library 
+intel oneMKL - oneAPI MKL
+
+ACML - AMD Core Math Library; obsolete
+AOCL - AMD Optimizing CPU Libraries; successor of ACML
+AOCL includes, among other components, AOCL-BLIS, AOCL-libFLAME, AOCL-ScaLAPACK
+
+----
+NumPy from PyPI uses openBLAS, and NumPy from Conda uses intel MKL

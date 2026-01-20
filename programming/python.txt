@@ -1,0 +1,59 @@
+
+python installation path (on windows):
+one user  - %LocalAppData%\Programs\Python\Python<version>
+all users - C:\Program Files\Python<version>
+
+====================================
+python -m pip install <package>
+python -m pip install --dry-run <package>
+python -m pip install -r requirements.txt
+
+python -m pip install -U <package>   (-U = --upgrade)
+
+python -m pip uninstall <package>
+
+python -m pip list
+python -m pip show <package>
+
+python -m pip cache dir
+python -m pip cache info
+python -m pip cache list
+python -m pip cache purge
+
+----
+install from local source code:
+python -m pip install --use-feature=in-tree-build <python project path>
+
+install from git branch:
+python -m pip install https://github.com/<user|org>/<repo>.git@<branch>
+
+install using mingw32 compiler for c/c++ files:
+python -m pip install --global-option build_ext --global-option --compiler=mingw32 <package>
+
+----
+remove all installed packages (on windows):
+python -m pip freeze > unins && python -m pip uninstall -y -r unins && del unins
+
+====================================
+venv (python 3):
+python -m venv <venv dir>
+
+----
+virtualenv (python 2):
+python -m pip install virtualenv
+python -m virtualenv <venv dir>
+
+====================================
+error: Microsoft Visual C++ 9.0 is required
+https://stackoverflow.com/questions/43645519/microsoft-visual-c-9-0-is-required
+
+====================================
+print(vars())
+print(globals())
+
+sys.version_info[:3] -> (3, 12, 10)
+
+matplotlib.matplotlib_fname()
+
+----
+TODO: dis - disassembler for python bytecode

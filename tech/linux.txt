@@ -1,0 +1,475 @@
+
+https://explainshell.com/
+
+====================================
+apt - Advanced Packaging Tool
+RPM - Red Hat Package Manager
+yum - Yellowdog Updater Modified
+pacman - package manager
+
+----
+apt list
+apt list <package>
+apt list --installed
+apt list --installed <package>
+
+apt show <package>
+apt search <package>
+apt install <package>
+
+sudo apt update
+
+====================================
+#!/bin/bash
+#!/usr/bin/bash
+#!/usr/bin/env bash
+
+#! - shebang
+
+chmod +x script.sh
+
+----
+echo $0
+echo $SHELL
+
+/etc/shells
+
+----
+shells:
+sh (Bourne shell)
+bash (Bourne-Again shell)
+csh (C shell)
+tcsh (Tenex C shell)
+ksh (Korn shell)
+zsh
+fish
+
+----
+tty - teletype, teletypewriter, terminal
+
+ctrl + alt + F1-F7
+sudo chvt <1-7>
+
+pty - pseudotty, pseudoterminal
+ptmx - pseudoterminal master multiplexer
+ptm - pseudoterminal master
+pts - pseudoterminal slave
+
+----
+ctrl+r - reverse-i-search
+!... - history expansion
+
+
+==========================================================================================
+var=xyz
+var="xyz abc"
+var="xyz&"
+
+$var
+
+$#
+$0, $1, $2, ...
+$@
+$*
+
+$?
+
+getopts
+shift
+
+----
+;  - commands separator
+&& - run next command only if previous succeeded
+|| - run next command only if previous failed
+
+command substitution:
+`command`
+$(command) - newer
+
+'...' - single quotes don't do interpolation, substitution and escaping
+"..." - double quotes do interpolation, substitution and escaping
+
+----
+if [ condition ]
+if [[ condition ]]
+if ((condition))
+if (command)
+if command
+
+[[ $a == 2 && $b == 3 ]]
+[ $a == 2 ] && [ $b == 3 ]
+
+z == y    - strings comparison
+x -eq y   - integers comparison
+
+----
+IFS - Internal Field Separator
+space, tab, newline
+
+----
+passing variables to child process
+
+export variable:
+export VAR=val
+./script.sh
+
+inline environment variable:
+VAR=val ./script.sh
+
+----
+env
+env | grep VARIABLE
+
+----
+program &   - run program in background
+
+----
+command > out.txt
+command > out.txt 2>err.txt
+command > out.txt 2> err.txt
+command > out_err.txt 2>&1
+command > out_err.txt 2>& 1
+
+command &> out_err.txt   (it works only in some shells)
+
+command > /dev/null
+
+
+==========================================================================================
+type
+arch
+uname -a
+hostnamectl
+
+show distribution:
+cat /etc/*-release
+cat /etc/os-release
+lsb_release -a
+
+dmesg | grep tty
+
+echo $XDG_CURRENT_DESKTOP
+
+plasmashell --version
+kf5-config --version
+
+----
+su
+sudo su
+
+----
+whoami
+who
+w
+
+----
+ps
+kill -9 <pid>
+
+top
+top -i
+htop
+vmstat -w
+
+lscpu
+cat /proc/cpuinfo
+nproc
+
+----
+which <program>
+whereis <program>
+type -a <program>
+
+time <program>
+
+----
+service <service> start
+service <service> status
+service <service> stop
+
+----
+module load
+module unload
+module purge
+
+module list
+module avail
+
+module show
+module help
+
+----
+find 
+tar
+ps, top, htop
+ssh, scp, tcpdump, nc (netcat)
+
+gcore - gdb core
+perf
+
+tee
+ssh ... | tee ssh_log.txt
+
+----
+man <program>
+info <program>
+
+----
+readlink -f <symlink_path>
+realpath <symlink_path>
+ll <symlink_path>
+
+----
+count newlines in a file (may not count trailing empty line):
+cat <file> | wc -l
+wc -l <file>
+
+====================================
+lsblk
+sudo fdisk -l
+ls -l /dev/disk/by-id
+
+----
+du - disk usage
+
+du -sh <file>
+
+du -sh ./*
+du -sh ./* | sort -h
+
+du -sx ~/{,.[^.],.?}* | sort -rn | head -n 40
+du -shx ~/{,.[^.],.?}* | sort -rh | head -n 40
+
+du -shc $(ls -A)
+
+----
+df - disk free
+
+df -h /
+df -h /dev/sda1
+
+----
+free - memory free
+
+free -h
+
+----
+mount
+
+cat /proc/mounts
+
+findmnt
+findmnt -l
+
+
+==========================================================================================
+grep - g/re/p (global/regular expression/print)
+
+grep '<regex>'      - select lines matching regex
+
+-i   - case-insensitive
+-w   - select lines matching regex as whole word
+-x   - select lines matching regex as whole line
+-v   - invert match
+-c   - count selected lines
+
+-o   - print only strings matching regex
+-n   - print line numbers and lines
+
+grep --color=never '<regex>'   - don't color output
+grep '<regex>' | cat           - hack for no color
+
+----
+rg - ripgrep
+
+====================================
+awk - Aho, Weinberger, Kernighan (authors)
+
+awk '<script>'
+awk -f script.awk
+
+#!/usr/bin/awk -f
+
+----
+awk '{print}'      - print whole record
+awk '{print $0}'   - print whole record
+awk '{print $2}'   - print second field
+awk '{print $NF}'  - print last field
+
+awk -F ':' '{print $1}'
+awk 'BEGIN{FS=":"} {print $1}'
+
+awk '{print $1 $2}'   !=   awk '{print $1,$2}'
+
+awk '{print $1 ";" $2}'
+awk 'BEGIN{OFS=";"} {print $1,$2}'
+
+----
+awk '/text/'
+awk '/text/ {print NR":", $0}'
+awk '!/text/'
+awk '$2 ~ /text/'
+awk '$2 == "text"'
+awk '$2 == "text1" && $3 == "text2"'
+awk '{if($2 == "text") print $0}'
+awk '{if($2 == "text") {print $0} else {print "-"}}
+awk 'length($0) > 8'
+
+awk 'NR <= 3'
+awk 'NR%2 == 0'
+awk 'NR>1 {print $1}'
+awk 'NR>=3 && NR<=6 {print NR":", $0}'
+awk 'END{print NR}'
+
+awk '{print length}'
+awk '/text/ {++cnt} END{print cnt}'
+awk 'NR>1 {sum += $1; cnt++} END{print "avg=" sum/cnt}'
+
+----
+NF - number of fields (in current record)
+NR - record number (current record)
+
+FS - field separator
+OFS - output field separator
+RS - record separator
+ORS - output record separator
+
+BEGIN - run block once at the beginning
+END - run block once at the end
+
+====================================
+sed - stream editor
+
+sed '<script>'
+sed '<script1>; <script2>'
+sed -e '<script1>' -e '<script2>'
+
+----
+sed 's/old/new/'
+sed 's/old/new/2'
+sed 's/old/new/g'
+sed -n 's/old/new/p'
+sed -n 's/old/new/gp'
+
+sed 'y/abc/xyz/'
+
+sed 'a\after'
+sed 'i\before'
+sed 'c\instead'
+sed 'a\xyz'  =  sed 'a xyz'  =  sed 'axyz'
+
+sed '/text/d'
+
+sed -n '/text/l'
+sed -n '/text/p'
+sed -n '/text/='
+
+----
+sed -i 's/old/new/g' file.txt
+sed -i 's/\(regex\) old/\1 new/g' file.txt
+sed -i 's/[[:space:]]*$//' file.txt   - remove white chars at the end of the lines
+sed -i '/^$/d' file.txt               - remove empty lines
+sed -i 's/[a-z]/\U&/g' file.txt       - convert to uppercase
+sed -i 's/[A-Z]/\L&/g' file.txt       - convert to lowercase
+
+----
+commands:
+s - substitute
+y - transliterate characters
+a - append (in the new line after)
+i - insert (in the new line before)
+c - change (instead of the line)
+d - delete line
+l - list lines
+p - print lines
+= - print line numbers
+
+flags for substitute:
+<number> - nth occurence in each line
+g - global (all occurences in each line)
+p - print
+i, I - case-insensitive
+
+----
+sed '<address>...'  =  sed '<address> ...'
+
+address examples:
+/text/
+/text/!
+2
+2!
+3,8
+3,+5
+7,$
+4,/text/
+
+sed '/text/ s/old/new/g'
+sed '2 s/old/new/g'
+sed '3a\new'
+sed '5d'
+
+----
+default delimeter (/) examples:
+sed 's/old/new/'      sed '/text/s/old/new/'
+
+custom delimeters examples:
+sed 's;old;new;'      sed '\;text;s;old;new;'
+sed 's|old|new|'      sed '\|text|s.old.new.'
+sed 'sXoldXnewX'      sed '\XtextXs old new '
+
+====================================
+jq - json query
+xmllint - xml linter
+
+
+==========================================================================================
+strace (system calls trace)
+ltrace (library calls trace)
+
+man syscalls
+
+ptrace (process trace)
+ptrace is used by strace, ltrace, debuggers, code coverage tools
+
+----
+ftrace (function trace) - official tracer of Linux kernel
+
+trace-cmd
+KernelShark - GUI for reading output from trace-cmd
+
+/sys/kernel/tracing
+/sys/kernel/debug/tracing/
+
+----
+kprobe (kernel probe)
+kretprobe (kernel return probe)
+
+uprobe (user probe)
+uretprobe (user return probe)
+
+----
+tracepoint - in static tracing
+probe - in dynamic tracing
+
+
+==========================================================================================
+kbuild - kernel build system
+kconfig - kernel configuration
+
+make menuconfig
+
+https://www.linuxjournal.com/content/kbuild-linux-kernel-build-system
+
+
+==========================================================================================
+/etc/profile
+~/.bash_profile  or  ~/.bash_login  or  ~/.profile
+~/.bashrc
+~/.bash_logout
+
+rc - run commands
+
+login shell
+non-login shell
+
+/etc/skel (skeleton)

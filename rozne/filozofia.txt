@@ -1,0 +1,356 @@
+
+działy filozofii
+
+ontologia i metafizyka - nauka o bycie, istnieniu
+epistemologia / gnoseologia - teoria poznania, wiedzy
+aksjologia (etyka i estetyka) - nauka o wartościach
+
+etyka - nauka o moralności
+estetyka - nauka o pięknie
+
+logika
+historia filozofii
+
+====================================
+filozofia Zachodu/europejska (Europa)
+filozofia Wschodu/azjatycka/orientalna (Azja)
+filozofia afrykańska (Afryka)
+filozofia rdzennej Ameryki (rdzenna Ameryka)
+
+====================================
+filozofia Zachodu:
+filozofia starożytna      -  VI w. p.n.e. - VI w. n.e.
+filozofia średniowieczna  -  VII w. - XV w.
+filozofia nowożytna       -  XVI w. - XIX w.
+filozofia współczesna     -  od XX w.
+
+----
+filozofia starożytna:
+okres presokratejski  -  VI - V w. p.n.e.
+okres klasyczny       -  V - IV w. p.n.e.
+okres filozofii hellenistycznej  -  III - I w. p.n.e.
+okres mistyczny (w Aleksandrii) i moralistyczny (w Rzymie)  -  I w. p.n.e. - I w. n.e.
+okres starożytnej myśli chrześcijańskiej  -  I - VI w.
+
+====================================
+filozofowie Zachodu
+
+Tales z Miletu          - Grek           -  VII/VI w. p.n.e.
+Anaksymander z Miletu   - Grek           -  ok. 610 - 546 p.n.e.
+Anaksymenes z Miletu    - Grek           -  ok. 585 - 525 p.n.e.
+Pitagoras               - Grek           -  ok. 572 - 497 p.n.e.
+Ksenofanes              - Grek           -  ok. 570 - 470 p.n.e.
+Heraklit z Efezu        - Grek           -  ok. 540 - 480 p.n.e.
+Parmenides z Elei       - Grek           -  ok. 540 - 470 p.n.e.
+Anaksagoras z Kladzomen - Grek           -  ok. 500 - 428 p.n.e.
+Empedokles z Akragas    - Grek           -  ok. 494 - 434 p.n.e.
+Zenon z Elei            - Grek           -  ok. 490 - 430 p.n.e.
+Gorgiasz z Leontinoi    - Grek           -  ok. 480 - 385 p.n.e.
+Sokrates                - Grek           -      469 - 399 p.n.e.
+Demokryt z Abdery       - Grek           -  ok. 460 - 370 p.n.e.
+Antystenes z Aten       - Grek           -  ok. 445 - 365 p.n.e.
+Arystyp z Cyreny        - Grek           -  ok. 435 - 356 p.n.e.
+Platon                  - Grek           -  424/423 - 348/347 p.n.e.
+Diogenes z Synopy       - Grek           -  ok. 413 - 323 p.n.e.
+Arystoteles             - Grek           -      384 - 322 p.n.e.
+Pyrron z Elidy          - Grek           -  ok. 360 - 286 p.n.e.
+Epikur                  - Grek           -      341 - 270 p.n.e.
+Zenon z Kition          - Grek           -  ok. 335 - 263 p.n.e.
+Augustyn z Hippony      - Rzymianin      -  354 - 430
+Boecjusz                - Rzymianin      -  480 - 524/526
+
+Jan Szkot Eriugena      - Irlandczyk     -  810 - 877
+Anzelm z Canterbury     - Włoch          -  1033 - 1109
+Bernard z Clairvaux     - Francuz        -  1090 - 1153
+Franciszek z Asyżu      - Włoch          -  1181 - 1226
+Tomasz z Akwinu         - Włoch          -  1225 - 1274
+Jan Duns Szkot          - Szkot          -  1266 - 1308
+
+Thomas Hobbes           - Anglik         -  1588 - 1679
+Kartezjusz              - Francuz        -  1596 - 1650
+Blaise Pascal           - Francuz        -  1623 - 1662
+Baruch Spinoza          - Niderlandczyk  -  1632 - 1677
+John Locke              - Anglik         -  1632 - 1704
+George Berkeley         - Irlandczyk     -  1685 - 1753
+David Hume              - Szkot          -  1711 - 1776
+Immanuel Kant           - Niemiec        -  1724 - 1804
+Georg Hegel             - Niemiec        -  1770 - 1831
+Arthur Schopenhauer     - Niemiec        -  1788 - 1860
+Auguste Comte           - Francuz        -  1798 - 1857
+Søren Kierkegaard       - Duńczyk        -  1813 - 1855
+Karl Marx               - Niemiec        -  1818 - 1883
+Fiodor Dostojewski      - Rosjanin       -  1821 - 1881
+Friedrich Nietzsche     - Niemiec        -  1844 - 1900
+
+Edmund Husserl          - Niemiec        -  1859 - 1938
+Bertrand Russell        - Brytyjczyk     -  1872 - 1970
+George Edward Moore     - Brytyjczyk     -  1873 - 1958
+Ludwig Wittgenstein     - Austriak       -  1889 - 1951
+Martin Heidegger        - Niemiec        -  1889 - 1976
+Jean-Paul Sartre        - Francuz        -  1905 - 1980
+Albert Camus            - Francuz        -  1913 - 1960
+
+----
+Boecjusz (Anicius Boethius)
+Kartezjusz (René Descartes)
+
+najważniejsi: Sokrates, Platon, Arystoteles, Tomasz z Akwinu, Kartezjusz, Kant, Hegel, Nietzsche
+
+Platon był uczniem Sokratesa
+Arystoteles był uczniem Platona
+
+TODO: https://www.historiasztuki.com.pl/strony/012-00-00-HISTORIA-FILOZOFII.html
+TODO: https://sady.up.krakow.pl/sady.dzieje.wielcy.htm
+
+
+==========================================================================================
+hylozoizm - Tales z Miletu
+
+statyzm - Parmenides z Elei
+wariabilizm - Heraklit z Efezu
+
+atomizm - Leukippos i Demokryt
+
+----
+cynizm - Antystenes z Aten
+cyrenaizm - Arystyp z Cyreny - hedonizm skrajny, przyjemność
+epikureizm - Epikur - hedonizm umiarkowany, brak cierpienia
+stoicyzm - Zenon z Kition
+
+sceptycyzm - Pyrron z Elidy
+
+hedonizm
+eudajmonizm / eudemonizm - Arystoteles
+
+platonizm - Platon
+arystotelizm - Arystoteles
+
+mniejsze szkoły sokratyczne: cynizm, cyrenaizm, megareizm
+główne szkoły hellenistyczne: stoicyzm, epikureizm, sceptycyzm
+
+----
+augustynizm - Augustyn z Hippony
+franciszkanizm - Franciszek z Asyżu
+tomizm - Tomasz z Akwinu
+
+----
+nihilizm - z literatury
+egzystencjalizm
+absurdyzm - Albert Camus
+
+personalizm
+
+----
+pozytywizm - Auguste Comte
+empiriokrytycyzm / drugi pozytywizm
+neopozytywizm / pozytywizm logiczny
+
+scjentyzm
+
+----
+postmodernizm
+
+----
+subiektywizm
+obiektywizm
+
+relatywizm
+absolutyzm
+
+psychologizm
+antypsychologizm
+
+----
+optymizm
+pesymizm
+
+----
+pragmatyzm
+TODO: instrumentalizm
+
+====================================
+TODO: realizm, antyrealizm
+TODO: realizm i idealizm epistemologiczny
+TODO: idealizm umiarkowany i rygorystyczny
+
+TODO: naturalizm
+TODO: humanizm
+TODO: strukturalizm
+TODO: esencjalizm, fenomenalizm
+TODO: konsekwencjalizm, deontologizm, teonomizm
+TODO: determinizm, indeterminizm, fatalizm
+TODO: kantyzm, transcendencja, transcendentalizm, filozofia transcendentalna
+
+====================================
+elitaryzm / elityzm
+egalitaryzm
+
+----
+utylitaryzm
+
+====================================
+teizm (monoteizm, politeizm)
+ateizm
+deizm
+panteizm
+panenteizm
+
+----
+agnostycyzm
+
+----
+teizm anzelmiański - (w chrześcijaństwie) bóg jest wszechmocny, wszechwiedzący i nieskończenie dobry
+
+paradoks omnipotencji
+problem zła
+
+====================================
+skąd pochodzi nasza wiedza?
+racjonalizm genetyczny (natywizm) - część wiedzy ma charakter wrodzony
+empiryzm genetyczny - nie ma wiedzy wrodzonej
+
+tabula rasa - czysta tablica
+
+sensualizm - wiedza ma pochodzenie wyłącznie zmysłowe
+
+----
+skąd bierze się wiarygodna wiedza?
+racjonalizm metodologiczny (aprioryzm) - rozum jest głównym narzędziem zdobywania wiedzy
+empiryzm metodologiczny (aposterioryzm) - zmysły są głównym narzędziem zdobywania wiedzy
+
+----
+racjonalizm - intersubiektywizm wiedzy
+irracjonalizm - uwzględnianie czynników nieintersubiektywnych (np. objawienie, intuicja)
+
+====================================
+z ilu rodzajów budulca składa się świat?
+monizm rodzajowy - jeden rodzaj budulca (np. atomy)
+dualizm rodzajowy - dwa rodzaje budulca (np. ciała i dusze)
+pluralizm rodzajowy - więcej niż dwa rodzaje budulca (np. ziemia, woda, ogień i powietrze)
+
+monizm materialistyczny (materializm) - tworzywem świata jest materia
+monizm spirytualistyczny (idealizm) - tworzywem świata jest to, co niematerialne, umysłowe
+monizm neutralny - tworzywo świata nie jest ani materialne ani umysłowe
+
+dualizm substancji - dwie substancje
+dualizm własności - jedna substancja z dwoma rodzajami własności
+
+----
+ile rzeczy istnieje w świecie?
+monizm numeryczny
+dualizm numeryczny
+pluralizm numeryczny
+
+
+==========================================================================================
+podział nauk wg Arystotelesa:
+nauki teoretyczne (metafizyka, fizyka, matematyka)
+nauki praktyczne (etyka, polityka)
+nauki pojetyczne/wytwórcze (technika, rzemiosło, sztuka, estetyka)
+
+====================================
+filozofia kontynentalna
+filozofia analityczna
+
+====================================
+a priori - poznanie powstałe niezależnie od doświadczenia
+a posteriori - poznanie powstałe na podstawie doświadczenia
+
+====================================
+podmiot (subject) - "obserwator"
+przedmiot (object) - "rzecz obserwowana"
+
+====================================
+logika formalna/symboliczna i nieformalna
+logika klasyczna i nieklasyczna (należą do logiki formalnej)
+
+logika matematyczna i filozoficzna
+logika matematyczna zajmuje się logiką formalną w matematyce
+logika filozoficzna zajmuje się logiką formalną i nieformalną w filozofii
+
+----
+rozumowanie:
+dedukcyjne (ogólna zasada -> szczegółowy wniosek (zawsze prawdziwy))
+indukcyjne (obserwacje -> ogólna zasada (niekoniecznie prawdziwa))
+abdukcyjne (obserwacje -> najlepsze wyjaśnienie (niekoniecznie prawdziwe))
+
+----
+sąd
+fakt - rzeczywisty stan rzeczy
+
+klasyczna koncepcja prawdy (korespondencyjna)
+nieklasyczna koncepcja prawdy (koherencyjna, konsensualna, ewidencyjna, pragmatyczna)
+
+====================================
+dialektyka
+retoryka
+sofistyka
+erystyka
+
+----
+paralogizm
+sofizmat
+
+paradoks
+antynomia (rodzaj paradoksu)
+
+----
+błędy logiczne
+błędy logiczno-językowe
+chwyty erystyczne
+
+https://www.youtube.com/playlist?list=PLGPZe7n16J9_-5fHedn9BA92muW3qsl4y
+
+====================================
+metodologia - nauka o metodach badań naukowych
+meontologia - nauka o niebycie, nicości
+teleologia - nauka o celowości
+fenomenologia - nauka o fenomenach (zjawiskach), czyli o tym co się jawi, co jest bezpośrednio dane
+
+----
+prakseologia (praxeology) - nauka o sprawnym działaniu, ludzkim działaniu. Związana z ekonomią i zarządzaniem.
+tymologia (thymology) - nauka o wewnętrznych motywacjach działania. Związana z psychologią (a konkretnie z "literary psychology") i historią.
+http://www.jakubw.com/2012/09/the-tangled-issue-of-praxeology-and.html
+https://link.springer.com/article/10.1007/s11138-010-0138-9
+
+----
+ideologia - w filozofii nauka o ideach, wrażeniach; obecnie ma inne znaczenie - polityczne
+https://prezi.com/9oup7ga4kiz-/filozofia-a-swiatopoglad-i-ideologia-czym-jest-swiatopoglad/
+
+
+==========================================================================================
+wszystko płynie (panta rhei) - Heraklit z Efezu
+jedyną pewną rzeczą w życiu jest zmiana - Heraklit z Efezu
+nie da się wejść dwa razy do tej samej rzeki - Heraklit z Efezu
+wiem, że nic nie wiem - Sokrates
+głos ludu głosem Boga (vox populi, vox Dei) - Alkuin
+myślę, więc jestem (cogito ergo sum) - Kartezjusz
+jeśli teoria nie zgadza się z faktami, tym gorzej dla faktów - Georg Hegel
+kiedy spoglądasz w otchłań ona również patrzy na ciebie - Friedrich Nietzsche
+co nas nie zabije, to nas wzmocni - Friedrich Nietzsche
+to smutne, że głupcy są tak pewni siebie, a ludzie mądrzy tak pełni wątpliwości - Bertrand Russell
+
+----
+chwytaj dzień (carpe diem) - Horacy
+
+
+==========================================================================================
+https://zpe.gov.pl/szukaj?query=&stage=E4&subject=Filozofia+LICEUM/TECHNIKUM
+https://www.filozofia.org.pl/filozofia-i-mysl/
+
+https://www.youtube.com/@PanodFilozofii/playlists
+https://www.youtube.com/@FilozoficzneMamboDzambo/videos
+https://www.youtube.com/@CarneadesOfCyrene/playlists
+
+----
+Sokrates i syreny - Marcin Iwanicki
+https://www.kul.pl/art_87300.html
+https://www.youtube.com/watch?v=_C5xKi2MKFk
+
+Zagadnienia i kierunki filozofii. Teoria poznania. Metafizyka - Kazimierz Ajdukiewicz
+
+----
+https://wolnelektury.pl/katalog/lektura/tako-rzecze-zaratustra/
+https://wolnelektury.pl/katalog/lektura/rozmyslania-marek-aureliusz/
+https://wolnelektury.pl/katalog/lektura/platon-fedon/
+https://wolnelektury.pl/katalog/lektura/schopenhauer-sztuka-prowadzenia-sporow/

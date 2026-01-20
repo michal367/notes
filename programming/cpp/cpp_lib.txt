@@ -1,0 +1,76 @@
+
+C standard libraries:
+GNU:  glibc
+LLVM: libc
+MSVC: CRT (C Runtime)
+
+C++ standard libraries:
+GNU:  libstdc++
+LLVM: libc++
+MSVC: STL (C++ Standard Library)
+
+----
+TODO:
+https://learn.microsoft.com/en-us/cpp/c-runtime-library/crt-library-features
+https://stackoverflow.com/questions/4209684/ms-visual-c-runtime-library-what-for/4209803#4209803
+
+CRT:
+MSVCRT - Microsoft Visual C Runtime - legacy
+UCRT - Universal C Runtime
+
+MSVCRT: msvcrXXX.dll (for C), msvcpXXX.dll (for C++)
+UCRT: ucrtbase.dll, vcruntimeXXX.dll, msvcpXXX.dll
+
+----
+Clang-only flag:
+-stdlib=libc++
+-stdlib=libstdc++
+
+====================================
+ls /lib/x86_64-linux-gnu | grep libc.so
+ls /lib/x86_64-linux-gnu | grep libstdc++.so
+/sbin/ldconfig -p | grep libc.so
+/sbin/ldconfig -p | grep libstdc++.so
+
+strings /lib/x86_64-linux-gnu/libc.so.6 | grep LIBC
+strings /lib/x86_64-linux-gnu/libstdc++.so.6 | grep LIBCXX
+readelf -sV /lib/x86_64-linux-gnu/libc.so.6 | grep -o @@GLIBC_.* | sort -u -V
+readelf -sV /lib/x86_64-linux-gnu/libstdc++.so.6 | grep -o @@GLIBCXX_.* | sort -u -V
+
+====================================
+static lib:
+libXXX.a     - Linux
+XXX.lib      - Windows
+
+dynamic lib:
+libXXX.so    - Linux
+XXX.dll      - Windows
+
+object file:
+XXX.o        - Linux
+XXX.obj      - Windows
+
+====================================
+ld - static linker/loader
+ld.so - dynamic linker/loader
+
+LD_LIBRARY_PATH   (used by dynamic loader)
+export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/path/to/dynamic_lib/dir
+
+====================================
+libltdl - libtool dlopen wrapper
+https://www.gnu.org/software/libtool/manual/html_node/Using-libltdl.html
+
+====================================
+list dynamic dependencies of a program
+
+Linux:
+ldd
+
+Windows:
+ListDLLs
+Process Explorer (procexp)
+Process Monitor (procmon)
+API Monitor
+Dependency Walker (depends)
+Dependencies - https://github.com/lucasg/Dependencies

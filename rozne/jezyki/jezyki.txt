@@ -1,0 +1,120 @@
+
+litera (letter)
+cyfra (digit)
+znak (character)
+
+znak (sign)
+symbol (symbol)
+
+----
+pictogram - symbol showing picture of something
+ideogram  - symbol representing idea of something
+logogram  - symbol representing word/s or morpheme/s
+phonogram - symbol representing sound
+
+====================================
+samogłoska (vowel)
+spółgłoska (consonant)
+
+sylaba (syllable)
+
+----
+systemy pisma (writing systems):
+abdżad (abjad)                   - pismo spółgłoskowe (np. arabski, hebrajski)
+alfabet (alphabet)               - pismo głoskowe (np. łaciński)
+sylabariusz (syllabary)          - pismo sylabiczne (np. hiragana, katakana)
+abugida (abugida)                - pismo alfabetyczno-sylabiczne (np. hindi)
+logosylabariusz (logosyllabary)  - pismo wyrazowo-sylabiczne (np. chiński)
+
+----
+Latin alphabet = Roman alphabet
+
+
+==========================================================================================
+wyraz (word)
+
+leksem, wyraz słownikowy (lexeme)
+lemma, lemat, forma słownikowa (lemma)
+
+----
+słowotwórstwo (word formation) - tworzenie nowych wyrazów
+
+derywacja (derivation)
+kompozycja (composition, compounding)
+
+wyraz podstawowy (base word)
+wyraz pochodny (derived word)
+
+----
+morfem (morpheme)
+rdzeń, pierwiastek (root word) - główny morfem
+
+formant, zrostek, afiks (affix)
+przedrostek, prefiks (prefix)
+przyrostek, sufiks (suffix)
+wrostek, infiks (infix)
+
+przedrostek + rdzeń + przyrostek
+
+przedrostki:
+izo-      - równy
+homo-     - taki sam
+hetero-   - różny
+mono-     - jeden, pojedynczy
+bi-       - dwa, podwójny
+inter-    - między, pomiędzy
+intra-    - wewnątrz, w środku
+hipo-     - pod, poniżej normy
+hiper-    - nad, powyżej normy
+ko-, kon-, kom-   - razem, wspólnie
+
+przyrostki:
+-oid      - podobny, przypominający
+
+----
+fleksja (inflection) - odmiana wyrazów (np. odmiana przez czasy, liczby, osoby, przypadki)
+
+temat wyrazu (word stem)
+końcówka fleksyjna (inflectional suffix)
+
+====================================
+kolumna (column)
+łam (column)
+
+akapit (paragraph)
+akapit != paragraf
+
+wers (line)
+
+
+==========================================================================================
+części mowy:
+rzeczownik (noun)
+czasownik (verb)
+przymiotnik (adjective)
+przysłówek (adverb)
+liczebnik (numeral)
+zaimek (pronoun)
+przyimek (preposition)
+spójnik (conjunction)
+partykuła (particle)
+wykrzyknik (interjection)
+przedimek (article) - nie ma w języku polskim
+
+----
+części zdania:
+podmiot (subject)
+orzeczenie (predicate)
+przydawka (modifier)
+dopełnienie (object)
+okolicznik (adverbial)
+
+
+==========================================================================================
+'...'  - straight/undirected single quotes
+"..."  - straight/undirected double quotes
+
+‘...’  - curly/directed single quotes
+“...”  - curly/directed double quotes
+
+https://en.wikipedia.org/wiki/Quotation_mark#Summary_table

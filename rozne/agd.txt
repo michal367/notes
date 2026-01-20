@@ -1,0 +1,689 @@
+
+AGD - artykuły gospodarstwa domowego
+
+duże AGD (np. lodówka, pralka, kuchenka)
+małe AGD (np. odkurzacz, żelazko, mikrofalówka, mop)
+
+----
+wolnostojące lub do zabudowy
+
+
+==========================================================================================
+lodówka, chłodziarka (fridge, refrigerator)
+zamrażarka (freezer)
+chłodziarko-zamrażarka (refrigerator-freezer)
+
+----
+rodzaje chłodziarko-zamrażarek:
+bottom freezer (zamrażarka na dole)
+top freezer (zamrażarka u góry)
+side by side (zamrażarka obok lodówki)
+french door
+multi door
+
+rodzaje zamrażarek:
+pionowa (upright freezer)
+pozioma/skrzyniowa (chest freezer)
+
+----
+pojemność [l]
+klasa klimatyczna - nowe: 3, 4, 5, 7; stare: SN, N, ST, T
+zdolność zamrażania [kg/24h]
+klasa zamrażarki (freezer star rating) - *, **, ***, ****
+
+http://eng-shady-mohsen.blogspot.com/2014/03/refrigerator-star-rating.html
+
+----
+odszranianie/rozmrażanie chłodziarki i/lub zamrażarki
+
+ręczne/tradycyjne rozmrażanie
+automatyczne rozmrażanie
+technologia bezszronowa (no frost / frost free)
+
+----
+półki (shelves)
+półki na drzwi / balkoniki (door shelves)
+szuflada na owoce i warzywa (crisper drawer)
+
+półka druciana/metalowa (wire/metal), plastikowa (plastic) lub szklana (glass)
+
+dodatkowe funkcje:
+kostkarka (ice maker)
+dystrybutor wody (water dispenser)
+
+----
+termostat
+czujnik temperatury
+
+odpływ skroplin
+pojemnik na skropliny
+
+filtr powietrza
+filtr wody (tylko w przypadku lodówek z kostkarką lub dystrybutorem wody)
+
+----
+temperatury:
+lodówka:     2-5°C
+zamrażarka:  <= -18°C (****), -18°C (***), -12°C (**), -6°C (*)
+
+----
+lodówka sprężarkowa
+
+obieg chłodziwa:
+|-> sprężarka -> skraplacz -> filtr -> kapilara -> parownik -|
+|------------------------------------------------------------|
+
+sprężarka tłokowa lub inwerterowy kompresor liniowy
+
+filtr odwadniacz/osuszacz
+
+----
+czynniki chłodnicze / chłodziwa (refrigerants):
+R-12, R-13B1, R-22, R-410A, R-502, R-503 - freony
+R-134a - tetrafluoroetan
+R-600a - izobutan
+
+----
+pianka poliuretanowa/PUR/PU - materiał termoizolacyjny w lodówce
+
+środki spieniające / porofory (blowing agents):
+CFC-11 / R-11 / freon-11
+HCFC-141b / R-141b
+n-pentan (pentan)
+i-pentan (izopentan)
+c-pentan (cyklopentan)
+
+----
+Termostat powinien być tak ustawiony, aby temperatura wewnątrz chłodziarki wynosiła około 2-5°C.
+
+Dolna część lodówki jest chłodniejsza niż górna, ponieważ zimne powietrze jest cięższe od ciepłego, przez co zimne powietrze gromadzi się na dole, a ciepłe unosi się do góry. Wyjątkiem są szuflady na owoce i warzywa, które przez to, że są zamknięte, to zimne powietrze ma do nich trudniejszy dostęp, przez co pomimo tego, że są najniżej, to nie są najzimniejszą częścią lodówki.
+
+Tył lodówki jest chłodniejszy niż przód, dlatego że jest dalej od drzwi, które przez to, że są otwierane, są wystawiane na kontakt z ciepłem. Dlatego też półki drzwiowe mają najwyższą i najbardziej niestabilną temperaturę z całej lodówki.
+
+Biorąc pod uwagę, jakie są temperatury w różnych częściach lodówki, produkty powinno się przechowywać na odpowiedniej półce. Na górnej półce powinno się trzymać niektóre wyroby mleczne (np. jogurty, śmietanę, masło), dżemy oraz ciasta. Na środkowej półce powinno się trzymać wędliny, sery, twarogi, mleko, jajka oraz dania gotowe. Na dolnej półce powinno się przechowywać surowe mięso i ryby. Oczywiście produkty z wyższych półek można przenieść na niższą półkę z niższą temperaturą, ale nie powinno się przenosić produktów z niższych półek na wyższe. Natomiast w dolnych szufladach powinno się przechowywać owoce i warzywa, ponieważ tam panuje odpowiednia dla nich (wyższa) wilgotność. Na półkach drzwiowych powinno się przechowywać soki i sosy.
+
+Nie powinno się wstawiać ciepłego i gorącego jedzenia do lodówki. Trzeba najpierw odczekać aż wystygnie.
+
+Produkty w lodówce nie powinny dotykać tylnej ściany lodówki. Powinien być tam odstęp, aby skropliny mogły swobodnie spływać oraz aby była odpowiednia cyrkulacja powietrza.
+
+Nie powinno się przeładowywać lodówki dużą liczbą produktów, ponieważ zaburza to cyrkulację powietrza.
+
+Co jakiś czas powinno się sprawdzić, czy nie jest zatkany odpływ skroplin w lodówce i jeśli jest, to trzeba go udrożnić.
+
+Jeśli zamrażarka wymaga ręcznego rozmrażania, to średnio 1-2 razy w roku trzeba ją rozmrozić. Nie wolno używać metalowych narzędzi do usuwania lodu, ponieważ można przez to uszkodzić ścianę lodówki. Można natomiast użyć nieostrych drewnianych narzędzi.
+
+Nie warto dopłacać, kupując lodówkę z dodatkowymi funkcjami takimi jak kostkarka i dystrybutor wody, bo zabierają one miejsce i są zawodne (potrafią szybko się psuć).
+
+Lodówka nie powinna znajdować się blisko źródeł ciepła (np. grzejników, kuchenki).
+
+Lodówka powinna być wypoziomowana, bo w przeciwnym wypadku może ona głośniej chodzić oraz drzwi mogą się nie domykać. Można ją wyregulować tak, aby była ona pochylona minimalnie do tyłu, pozwalając na łatwiejsze i szczelniejsze zamykanie drzwi oraz lepsze odprowadzanie roztopionej wody.
+
+Chłodziarka po odłączeniu prądu powinna utrzymać odpowiednią temperaturę we wnętrzu przez około 4-6 godzin. Oczywiście musi być ona zamknięta oraz trzeba ograniczyć jej otwieranie do minimum.
+
+Zamrażarka po odłączeniu prądu utrzyma temperaturę przez czas zależny od ilości produktów w środku. Gdy jest zapełniona po brzegi, to może wytrzymać nawet 2 dni. Natomiast gdy jest zapełniona w połowie, to wytrzyma około 1 dzień. Oczywiście drzwi zamrażarki muszą być cały czas zamknięte. Gdyby jednak jedzenie się rozmroziło, to nie należy go ponownie zamrażać, lecz trzeba je zjeść lub wyrzucić.
+
+====================================
+kuchenka = piekarnik + płyta grzewcza
+
+----
+płyta grzewcza:
+gazowa
+elektryczna (żeliwna, ceramiczna/witroceramiczna/szklano-ceramiczna, indukcyjna)
+
+TODO: płyta halogenowa
+
+Aby ocenić, czy dane naczynie może być używane na płycie indukcyjnej, wystarczy sprawdzić, czy magnes przyciąga się do zewnętrznej strony dna naczynia.
+
+----
+piekarnik
+
+blacha
+ruszt/kratka
+
+TODO: https://www.al.to/poradniki/5678-kuchenki-gazowe-elektryczne-i-gazowo-elektryczne-jaka-kuchnie-wolnostojaca-wybrac.html
+
+temperatura maksymalna [°C]
+
+TODO: chłodne/zimne drzwi piekarnika
+
+Do piekarnika można wkładać tylko naczynia, które są odporne na wysokie temperatury. Czyli można wkładać naczynia stalowe, aluminiowe, żeliwne, miedziane, ze szkła żaroodpornego, z ceramiki żaroodpornej, silikonowe i z powłoką emaliowaną. Natomiast nie wolno wkładać naczyń plastikowych, drewnianych, gumowych, ze zwykłego szkła, ze zwykłego papieru, styropianowych ani posiadających elementy (np. uchwyty) z takich materiałów.
+Tylko niektóre naczynia z powłokami nieprzywierającymi można wkładać do piekarnika, jeśli producent na to pozwala i tylko do temperatury zalecanej przez producenta.
+
+Zimne naczynia ceramiczne i szklane dobrze jest wkładać do zimnego piekarnika i nagrzewać razem z nim, aby ograniczyć ryzyko szoku termicznego. Natomiast gorących naczyń nie należy gwałtownie schładzać.
+
+Większość domowych piekarników może osiągnąć maksymalną temperaturę 250°C.
+
+====================================
+TODO: kuchenka mikrofalowa / mikrofala / mikrofalówka
+
+TODO: czego nie można wkładać do mikrofalówki
+
+====================================
+naczynia kuchenne
+
+garnek
+rondel
+patelnia (zwykła, do naleśników, do jajek, do ryb, grillowa, wok, sauté)
+
+szybkowar
+garnek do gotowania na parze
+sokownik parowy
+kociołek
+
+pokrywka (szklana, metalowa (zwykła lub emaliowana))
+
+----
+korpusy garnka: ze stali nierdzewnej, aluminiowy, żeliwny, miedziany, gliniany, szklany
+korpusy patelni: aluminiowy, ze stali nierdzewnej, ze stali węglowej, żeliwny, miedziany
+
+powłoki nieprzywierające/non-stick: PTFE ("teflonowa"), ceramiczna, mineralna (granitowa, marmurowa), tytanowa
+inne powłoki: emaliowana
+
+rodzaje konstrukcji metalowych naczyń:
+jednowarstwowe - z jednego metalu
+wielowarstwowe (clad: fully clad, disc bottom/clad) - złączone kilka warstw różnych metali
+z powłoką (coated)
+
+cienkie dno lub grube dno
+
+----
+Nie wolno gorącego naczynia gwałtownie schładzać np. zalewając zimną wodą. Także nie wolno szybko rozgrzewać zimnego naczynia, zwłaszcza wyjętego z lodówki.
+
+Nie powinno się przegrzewać naczyń z powłoką nieprzywierającą, bo może to uszkodzić powłokę. Temperaturę naczynia można sprawdzić za pomocą pirometru.
+
+Nie powinno się używać metalowych akcesoriów kuchennych na naczyniu z powłoką nieprzywierającą, ponieważ można przez to porysować powłokę. Najlepiej używać akcesoria drewniane lub silikonowe.
+
+Nie powinno się używać naczyń z uszkodzoną powłoką po wewnętrznej stronie naczynia, ponieważ mogą być szkodliwe dla zdrowia.
+
+Powłoki mineralne i tytanowe nie są w całości wykonane z kamienia bądź tytanu, lecz są to powłoki PTFE lub ceramiczne wzbogacone cząsteczkami minerałów lub tytanu.
+
+Aluminiowe naczynia mogą być z surowego aluminium lub z anodowanego/anodyzowanego aluminium.
+
+Bezpośredni kontakt żywności z aluminium lub miedzią podczas gotowania jest szkodliwy dla zdrowia. Zwłaszcza w przypadku kwaśnych potraw.
+
+Nie powinno się solić zimnej wody w naczyniu ze stali nierdzewnej bez powłoki, ponieważ sól w zimnej wodzie dłużej się rozpuszcza i może osadzać się na dnie naczynia co może powodować korozję wżerową (wżery). Sól powinno się dodawać dopiero do wrzącej wody.
+https://www.stalenierdzewne.pl/2013/02/28/stal-nierdzewna-i-sol-kuchenna/
+https://support.potsandpans.com/support/solutions/articles/65000173391-stainless-steel-product-pitting
+
+Na naczyniach ze stali nierdzewnej bez powłoki może pojawić się barwa nalotowa (heat tint / rainbow stains) spowodowana zbyt wysoką temperaturą. Można jej się pozbyć za pomocą octu.
+
+Naczynia żeliwne i ze stali węglowej bez powłoki należy myć samą wodą bez detergentów, a po myciu należy je całkowicie wysuszyć i zabezpieczyć cienką warstwą oleju. Przed pierwszym użyciem oraz raz na jakiś czas powinno się je zasezonować w piekarniku, aby wytworzyć ochronną powłokę.
+Także nie powinno się w nich robić kwaśnych potraw, ponieważ mogą one osłabiać ochronną powłokę oraz żelazo może przenikać do takich potraw, przez co potrawy mogą nabrać metalicznego posmaku.
+
+====================================
+blacha do pieczenia
+forma do pieczenia
+
+keksówka - podłużna forma do pieczenia
+tortownica (okrągła lub prostokątna) - forma do pieczenia z zaciskiem
+
+naczynie żaroodporne
+brytfanna/gęsiarka
+
+kamień do pieczenia pizzy
+
+papilotka
+ramekin/kokilka/kokila
+
+----
+papier do pieczenia
+rękaw do pieczenia
+folia aluminiowa
+
+====================================
+roboty kuchenne:
+mikser - do mieszania
+blender (ręczny/żyrafa, kielichowy/stojący) - do blendowania
+rozdrabniacz - do rozdrabniania
+termorobot
+TODO: malakser, planetarny, wielofunkcyjny
+
+----
+wyciskarka wolnoobrotowa
+sokowirówka
+
+----
+opiekacz / opiekacz do kanapek / tostownica
+gofrownica
+grill elektryczny (kontaktowy/zamykany, stołowy/otwarty, stojący/ogrodowy)
+toster
+
+frytkownica beztłuszczowa / air fryer
+kombiwar
+prodiż
+
+wolnowar
+parowar
+ryżowar
+jajowar
+frytkownica
+multicooker
+
+----
+dehydrator / suszarka do żywności
+
+====================================
+czajnik (tradycyjny lub elektryczny)
+
+----
+gwizdek zdejmowany lub podnoszony (w czajniku tradycyjnym)
+grzałka spiralna lub płytowa (w czajniku elektrycznym)
+ścianki pojedyncze lub podwójne (w czajniku elektrycznym)
+
+dodatkowe funkcje czajnika elektrycznego:
+automatyczny wyłącznik
+sygnał dźwiękowy
+zabezpieczenie przed gotowaniem bez wody
+zabezpieczenie przed przegrzaniem
+regulacja temperatury
+podtrzymywanie ciepła
+
+====================================
+dzbanek filtrujący
+butelka filtrująca
+
+filtry do dzbanków filtrujących:
+classic (podłużne)
+maxtra (prostokątne)
+
+https://aquamelior.pl/pl/blog/Jaki-wybrac-filtr-do-dzbanka/74
+
+----
+rodzaje zanieczyszczeń wody pitnej:
+fizyczne/mechaniczne
+chemiczne
+biologiczne
+radiologiczne
+
+----
+Filtry w dzbankach filtrujących pochłaniają zanieczyszczenia chemiczne i trochę mechanicznych, ale nie biologiczne.
+
+Gotowanie wody neutralizuje część zanieczyszczeń biologicznych oraz niektóre chemiczne.
+
+Należy zmieniać filtr po przefiltrowaniu pewnej ilości wody (zazwyczaj kilkaset litrów) lub po odpowiednim czasie (1-3 miesiące) - zależy co nastąpi wcześniej. Ilość wody i czas zależy od filtra i od jakości wody jaką filtrujemy.
+
+====================================
+szpatułka/łopatka (zwykła, z otworami, do naleśników, do ryb, do ciasta)
+łyżka (zwykła, cedzakowa/szumówka (zwykła, pajęczynka, sitko), do makaronu, do lodów / gałkownica)
+chochla / łyżka wazowa
+trzepaczka/rózga
+szczypce
+pędzelek
+tłuczek do ziemniaków
+tłuczek do mięsa
+widelec do mięsa
+wałek do ciasta
+pałka/kula do ucierania
+
+tarka
+lejek
+sitko
+cedzak/durszlak
+
+deska do krojenia
+stolnica
+
+materiały na przybory kuchenne: drewno, stal nierdzewna, aluminium, tworzywo sztuczne (np. polipropylen, silikon, nylon/poliamid, melamina)
+
+Drewniane akcesoria kuchenne (np. szpatułka, deska do krojenia) po kupieniu należy zaimpregnować za pomocą oleju spożywczego.
+
+Drewniane akcesoria kuchenne dobrze jest od razu po użyciu przemyć i nie należy zostawiać ich w wodzie na długo.
+
+----
+miarka kuchenna
+waga kuchenna
+
+----
+moździerz - do miażdżenia i rozdrabniania
+makutra - do ucierania
+
+----
+słoik twist-off
+słoik weck
+słoik mason
+
+====================================
+TODO: okap
+
+====================================
+zmywarka
+
+pełnowymiarowa lub kompaktowa
+szerokość pełnowymiarowej: 60cm (szeroka) lub 45cm (wąska)
+
+----
+pojemność [komplety naczyń]
+
+----
+sól do zmywarki
+detergent
+płyn nabłyszczający / nabłyszczacz
+
+detergenty:
+proszek
+żel/płyn
+tabletka/kapsułka/kostka
+
+detergent jednoskładnikowy
+detergent wieloskładnikowy (np. 2w1, 3w1, 4w1, 5w1, all in one)
+
+----
+kosz na naczynia
+kosz na sztućce
+spryskiwacz/zraszacz/śmigło
+
+dozownik detergentu i nabłyszczacza
+pojemnik na sól
+
+filtry (płaski, zgrubny i mikrofiltr)
+misa
+
+zmiękczacz wody (złoże żywicy jonowymiennej)
+
+----
+grzałka elektryczna
+pompa myjąca
+elektrozawór
+
+wąż AquaStop
+
+----
+etapy zmywania:
+wstępne płukanie -> mycie zasadnicze -> płukanie -> suszenie
+
+----
+Lepszym wyborem dla zmywarki jest proszek oraz nabłyszczacz zamiast kapsułek wieloskładnikowych.
+
+W zmywarce nie można myć naczyń, sztućców i akcesoriów z drewna, delikatnej porcelany, szkła kryształowego, aluminium, żeliwa, srebra, miedzi, mosiądzu i cynku. Także nie można myć rzeczy z powłoką nieprzywierającą (np. teflon), ręcznie zdobionych oraz niektórych plastikowych, które nie są odporne na wysokie temperatury. Oprócz tego należy unikać mycia ostrych noży w zmywarce, ponieważ mogą się stępić.
+
+Kubki, miski i garnki w zmywarce powinny być ustawione do góry dnem.
+
+Sztućce w zmywarce powinny być tak ułożone, aby nie złączyły się ze sobą.
+
+Po zakończonym cyklu zmywania zaleca się otworzyć drzwi zmywarki, aby para wodna mogła się wydostać. Dobrze jest nie opróżniać tak otwartej zmywarki przez około 15 minut, aby naczynia mogły w tym czasie wyschnąć i ostygnąć.
+
+Co kilka zmywań powinno się wyczyścić filtry oraz co kilkanaście/kilkadziesiąt zmywań dysze spryskiwaczy.
+
+Gdy planuje się nie używać zmywarki przez dłuższy okres, dobrze jest zostawić uchylone drzwi zmywarki, aby w środku nie powstała pleśń. Oprócz tego dobrze jest wyczyścić filtry z resztek jedzenia, aby nie zaczęły się psuć w zmywarce. Dodatkowo dobrze jest zakręcić zawór wody od zmywarki.
+
+Nie powinno się zostawiać żadnych przedmiotów w środku zamkniętej zmywarki na dłużej niż kilka dni, ponieważ może pojawić się na nich pleśń. Najprostszym rozwiązaniem zapobiegającym temu jest zostawienie uchylonych drzwi zmywarki.
+
+Zmywarkę montuje się zazwyczaj przy zlewozmywaku.
+
+Należy dopasować ustawienie twardości wody w zmywarce do twardości wody jaką mamy w domu.
+
+
+==========================================================================================
+pralka bębnowa/automatyczna
+pralka wirnikowa
+
+----
+ładowanie od przodu lub od góry
+pojemność/ładowność [kg] (wartość dla suchego wsadu i standardowego programu do bawełny)
+prędkość wirowania [obr/min, RPM]
+wilgotność resztkowa [%]
+
+----
+detergent
+płyn do płukania / płyn zmiękczający
+
+detergenty:
+proszek
+płyn/żel
+kapsułka
+chusteczka/listek piorący
+
+inne:
+wybielacz
+odplamiacz
+krochmal
+barwnik do tkanin
+płyn do dezynfekcji prania
+chusteczka wyłapująca kolor
+worek/siatka do prania
+piłki/kule (do prania rzeczy z puchu i pierza)
+
+----
+bęben
+zabierak/mieszak/mieszacz/próg
+kołnierz/fartuch
+
+szuflada na detergent i płyn do płukania
+
+filtr pompy odpływowej
+
+----
+grzałka elektryczna
+silnik szczotkowy, indukcyjny lub inwerterowy
+elektrozawór
+
+----
+etapy prania:
+pranie wstępne -> pranie zasadnicze -> płukanie -> wirowanie
+
+----
+Najlepszym detergentem do prania jest płyn/żel, ponieważ zawsze się rozpuszcza oraz można łatwo dozować precyzyjną ilość płynu.
+
+Proszek do prania, płyn/żel do prania oraz płyn zmiękczający dozuje się do szuflady. Natomiast kapsułki do prania oraz chusteczki piorące wrzuca się na dno bębna pod pranie.
+
+Lepiej nie używać płynu do płukania przy praniu ręczników, ścierek, mikrofibry i odzieży sportowej.
+
+Nie wolno przeładowywać pralki przez załadowanie do pełna całego bębna, ponieważ ubrania będą przez to gorzej wyprane oraz bardziej pogniecione.
+Z drugiej strony wrzucenie zbyt małego wsadu (np. jeden, dwa podkoszulki) spowoduje, że pralka nie będzie działała w pełni efektywnie.
+
+Po praniu nie można zostawiać mokrych ubrań w pralce, bo będą przez to bardziej pogniecione, a nawet mogą zgnić. Należy je wyjąć i rozwiesić od razu po skończonym praniu.
+
+Pranie powinno się segregować na cztery grupy: całkiem białe, bardzo ciemne (czarne i granatowe), jasne kolorowe i ciemne kolorowe. Oprócz segregacji według kolorów powinno się zwrócić uwagę na materiał, z jakiego jest wykonany dany przedmiot oraz na informacje zawarte na metce.
+
+Przed praniem trzeba opróżnić kieszenie oraz zapiąć zamki i guziki.
+
+Do sprawdzenia, czy ubranie może farbować można użyć ściereczki. Należy zwilżyć ściereczkę oraz fragment ubrania i pocierać o siebie. Jeżeli kolor przeniesie się na ściereczkę, to należy to ubranie prać oddzielnie.
+
+Nowe ubrania, zwłaszcza o intensywnych kolorach, warto na początku prać osobno kilka razy, ponieważ mają one większą szansę na zafarbowanie innych ubrań.
+
+Pranie w wysokiej temperaturze zwiększa ryzyko wypłukiwania barwnika z ubrań, przez co ubrania mogą blaknąć (tracić kolor), a nawet czasami farbować inne ubrania w przypadku gdy barwnik osiądzie na innych ubraniach. Dlatego im niższa temperatura prania, tym niższe ryzyko wystąpienia takich zdarzeń.
+
+Białe ubrania nie zawierają barwnika. Biały kolor uzyskuje się poprzez wybielenie materiału.
+
+Niektóre ubrania (np. z bawełny, wełny) mogą się skurczyć po praniu w zbyt wysokiej temperaturze. W przypadku bawełny włókna kurcząc się, tak naprawdę powracają do swojego pierwotnego stanu sprzed procesu produkcji ubrania. A w przypadku wełny włókna zazębiają się o siebie, przez co materiał ulega tak zwanemu filcowaniu.
+
+Pranie na lewej stronie niektórych ubrań (np. czarne, o intensywnym kolorze, z nadrukami, z odblaskami) zmniejsza ryzyko ich blaknięcia i uszkodzenia, ale za to może gorzej doprać plamy na prawej stronie ubrania.
+
+W przypadku cienkich firanek i cienkich zasłon można je złożyć w kostkę przed włożeniem do pralki, dzięki czemu mniej się pogniotą.
+
+Wirowanie na niskich obrotach tworzy mniejszą liczbę zagnieceń na ubraniach niż w przypadku wysokich obrotów. Za to ubrania po praniu są bardziej mokre.
+
+Raz na jakiś czas powinno się wyczyścić filtr pompy, kołnierz i szufladę.
+
+Rzeczy, które zaginęły w praniu mogą znajdować się w kołnierzu lub w filtrze.
+
+Dobrze jest zostawiać uchylone drzwi pralki oraz wysuniętą szufladę gdy nie pierzemy, aby w środku nie powstawała pleśń. Dodatkowo dobrze jest zakręcić zawór wody od pralki.
+
+Czyszczenie pralki w środku:
+1. włączyć pranie na najwyższą temperaturę bez wirowania
+2. wlać wodę z rozpuszczonym kwaskiem cytrynowym do szuflady do komory II
+3. poczekać aż woda w pralce się zagrzeje
+4. zatrzymać pranie i poczekać około 2 godziny
+5. włączyć pranie z powrotem
+
+Sposoby czyszczenia różnych zabrudzeń na ubraniach:
+https://www.youtube.com/watch?v=Lahq9nymD-w
+https://www.youtube.com/watch?v=khhRVucm6mg
+
+====================================
+suszarka bębnowa/automatyczna (kondensacyjna lub wywiewowa)
+pralko-suszarka
+
+suszarka rozkładana (zwykła lub elektryczna)
+sznurek/linka na pranie
+
+----
+pojemność/ładowność [kg] (wartość dla suchych ubrań i standardowego programu do bawełny)
+wydajność skraplania [%]
+
+----
+bęben
+mieszacz/mieszak/zabierak/próg
+czujnik wilgoci
+
+zbiornik kondensatu/skroplin
+filtr kłaczków (dwa filtry lub jeden podwójny)
+
+wymiennik ciepła
+
+kosz do suszenia butów
+piłki/kule (do suszenia rzeczy z puchu i pierza)
+
+----
+grzałka elektryczna lub pompa ciepła
+silnik indukcyjny lub inwerterowy
+
+----
+Po każdym suszeniu w suszarce bębnowej należy opróżnić zbiornik skroplin i wyczyścić filtr kłaczków.
+Aby nie trzeba było za każdym razem opróżniać zbiornika skroplin, można podpiąć suszarkę do kanalizacji.
+
+Jeśli suszarka nie posiada funkcji samoczyszczenia wymiennika ciepła, to należy go czyścić co parę miesięcy za pomocą szczotki i odkurzacza. Należy to robić delikatnie, aby nie uszkodzić blaszek wymiennika ciepła. W niektórych starszych suszarkach jest on wyjmowalny.
+Aby zminimalizować ryzyko zabrudzenia wymiennika ciepła, można wstawić przed niego prosty filtr piankowy. Wtedy wystarczy czyścić lub wymieniać tylko ten filtr co jakiś czas.
+
+Po skończonym suszeniu w suszarce bębnowej należy wyjąć od razu ubrania i je poskładać lub powiesić na wieszaku, aby nie pogniotły się leżąc długo w suszarce.
+
+Przy suszarce bębnowej nie ma problemu z nadmierną wilgocią w pomieszczeniu tak jak w przypadku suszenia tradycyjnego. W suszarce kondensacyjnej większość wilgoci z ubrań skrapla się do zbiornika, którego zawartość wylewamy.
+
+Pralka i suszarka osobno są lepszym rozwiązaniem niż pralko-suszarka - zużywają sumarycznie mniej wody i prądu oraz można prać kolejne ubrania gdy inne się suszą
+
+Ładowność suszarki bębnowej powinna być taka sama lub większa niż ładowność pralki.
+
+Suszarkę można postawić na pralce, łącząc je za pomocą specjalnego łącznika. Taki układ nazywa się słupkiem.
+
+Schemat działania suszarki bębnowej z pompą ciepła vs z grzałką:
+https://www.paniagd.pl/data/domains/1/pl/c_blog/1512/images/schemat.jpg
+
+Przy suszeniu tradycyjnym, dobrze jest strzepnąć każde ubranie z kilku stron przed powieszeniem go na suszarce, ponieważ zmniejszy to liczbę zagnieceń i dzięki temu będzie mniej prasowania.
+https://www.youtube.com/watch?v=8iO6n_y6Wos
+
+Suszenie w pełnym słońcu może powodować blaknięcie ubrań, a nawet ich skurczenie. Dlatego najbezpieczniej jest suszyć w cieniu.
+Suszenie na grzejniku może prowadzić do uszkodzenia ubrań (np. kurczenia się, zdeformowania) w wyniku działania zbyt wysokiej temperatury.
+
+====================================
+żelazko tradycyjne/suche
+żelazko parowe
+żelazko systemowe (z generatorem pary / ze stacją parową)
+
+parownica/steamer
+
+deska do prasowania
+rękawnik do prasowania
+
+----
+czas nagrzewania stopy [s, min]
+
+strumień/przepływ pary [g/min]
+uderzenie/wyrzut pary [g/min]
+pojemność zbiornika na wodę [ml, l]
+
+----
+stopa grzewcza
+otwory parowe
+
+zbiornik na wodę
+
+spryskiwacz
+
+----
+żelazko w sprayu
+
+----
+W żelazkach najlepiej używać wody destylowanej lub demineralizowanej, aby zapobiec osadzaniu się kamienia w żelazku. Niektóre żelazka są przystosowane do używania wody z kranu, lecz i w tym przypadku lepiej z niej nie korzystać, zwłaszcza gdy jest ona bardzo twarda.
+
+Po skończonym prasowaniu należy opróżnić zbiornik z pozostałej wody, aby zapobiec pojawieniu się kamienia (w przypadku twardej wody) i glonów.
+
+Przed prasowaniem powinno się zwrócić uwagę na informacje o temperaturze prasowania znajdujące się na metce. Dobrze jest posegregować ubrania i zacząć prasowanie od ubrań z materiałów, które wymagają niskich temperatur (jedna kropka), a skończyć na tych, które można prasować w wysokich (trzy kropki).
+
+Temperatury prasowania:
+jedna kropka - max 110°C
+dwie kropki  - max 150°C
+trzy kropki  - max 200°C
+
+Aby zapobiec wybłyszczaniu/wyświecaniu się niektórych ubrań (zwłaszcza ciemnych), należy nie używać zbyt wysokiej temperatury prasowania oraz należy prasować przez materiał (np. przez bawełnianą ściereczkę, przez nakładkę na stopę żelazka) lub na lewej stronie. Tak samo należy postępować w przypadku ubrań z nadrukiem, aby nie zniszczyć nadruku.
+
+Lepiej nie składać ubrania ani nie ubierać go na siebie od razu po prasowaniu, ponieważ może się pognieść. Należy poczekać chwilę aż ostygnie.
+
+Żelazko z funkcją pary i parownica są w stanie pozbyć się drobnoustrojów, pleśni, roztoczy i brzydkiego zapachu z ubrań. Jest to szczególnie przydatne gdy danego ubrania nie można prać w wysokich temperaturach.
+
+Oprócz tradycyjnego prasowania w poziomie istnieje również możliwość prasowania w pionie za pomocą pary z żelazka lub parownicy. Prasowanie w pionie jest mniej skuteczne, ale wystarczające do odświeżenia ubrania.
+
+
+==========================================================================================
+odkurzacze:
+tradycyjny
+pionowy
+ręczny
+automatyczny (robot sprzątający)
+przemysłowy
+piorący
+
+odkurzacz workowy lub bezworkowy (cyklonowy lub wodny)
+
+odkurzacz centralny
+
+----
+wąż ssący
+rura
+końcówka
+
+zwijacz kabla
+
+----
+końcówki:
+szczotki - z włosiem (np. uniwersalna, do podłóg twardych, do tapicerki, turboszczotka, elektroszczotka, okrągła)
+ssawki - bez włosia (np. szczelinowa)
+
+standardowe średnice wewnętrzne końcówek: 35mm, 32mm
+
+----
+TODO: filtry powietrza w odkurzaczach
+
+----
+DPU - dust pick-up
+DPU (hf) - DPU on hard floors
+DPU (cp) - DPU on carpets
+
+----
+Etykieta energetyczna odkurzacza:
+https://www.directvacuums.co.uk/vacuum-ratings-explained
+
+TODO: https://broendum.com/en/insight-into-the-technical-aspects-of-vacuum-cleaners/
+
+====================================
+mopy:
+płaski
+sznurkowy
+paskowy
+gąbkowy
+elektryczny
+parowy
+robot mopujący
+
+----
+trzonek
+stelaż lub uchwyt
+wkład/mop (z mikrofibry, bawełniany, akrylowy)
+
+wiadro
+wyciskarka/wyciskacz lub wirówka
+
+----
+Wkłady z mikrofibry są najbardziej uniwersalne i nadają się do wszystkich rodzajów podłóg. Wkłady bawełniane są bardziej mokre, przez co nie nadają się do podłóg drewnianych. Wkłady akrylowe nadają się tylko do czyszczenia na sucho, czyli do zamiatania.
+
+Po skończonym myciu podłóg należy dobrze wyczyścić wkład mopa pod bieżącą wodą lub w pralce, a następnie dobrze go wysuszyć.
+
+Przed mopowaniem posadzki należy ją odkurzyć.
+
+Dobrą praktyką pozwalającą lepiej myć podłogi jest stosowanie dwóch wiaderek - jedno wiaderko na czystą wodę z detergentem, a drugie na brudną wodę. W pierwszym wiaderku tylko moczy się mop, a w drugim  płuka się go i wyciska.
+https://www.youtube.com/watch?v=fMdn_mX5MGo
+
+Mop parowy nie nadaje się do podłóg drewnianych pokrytych olejem lub woskiem, ponieważ nie są one odporne na wysokie temperatury. Także nie powinno się go używać do podłóg drewnianych niezabezpieczonych żadnymi środkami ochronnymi.
+
+Za pomocą mopa parowego można pozbyć się drobnoustrojów i roztoczy z podłóg.
+
+Do mycia mopem parowym nie używa się detergentów, tylko samej wody.

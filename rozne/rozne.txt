@@ -1,0 +1,555 @@
+
+przedłużacz
+rozgałęźnik/rozgałęziacz (potocznie: złodziejka)
+listwa zasilająca (przedłużacz z rozgałęźnikiem)
+
+listwa zasilająca (zwykła, filtrująca lub antyprzepięciowa/przeciwprzepięciowa)
+surge protector - listwa antyprzepięciowa
+
+bezpiecznik topikowy lub automatyczny (zabezpieczenie przeciwprzeciążeniowe)
+warystor lub dioda transil (zabezpieczenie przeciwprzepięciowe)
+filtr EMI/RFI (zabezpieczenie przeciwzakłóceniowe)
+
+EMI - Electromagnetic Interference
+RFI - Radio Frequency Interference
+
+funkcja master/slave
+
+listwa antyprzepięciowa jest ostatnim stopniem ochrony (klasa D / typu 3) i likwiduje tylko niewielkie przepięcia
+
+https://www.elektroda.pl/rtvforum/topic813838.html#4174620
+
+----
+zasilacz UPS/awaryjny/bezprzerwowy
+UPS - uninterruptible power supply
+
+wartość mocy dla UPSów jest podawana jako moc pozorna [VA]
+
+współczynnik mocy = moc czynna [W] / moc pozorna [VA] = cos(phi)
+współczynnik mocy dla UPSów może się wahać od 55% do 100%
+
+====================================
+ogniwo
+bateria
+akumulator
+
+baterie zegarkowe/guzikowe/pastylkowe
+
+ogniwo:
+cynkowo-węglowe (najgorsze)
+alkaliczne
+litowe
+srebrowe
+cynkowo-powietrzne
+rtęciowe (zakazane)
+
+technologia wykonania ogniwa:
+brak - cynkowo-węglowe
+L - alkaliczno-braunsztynowe
+C - litowo-manganowe
+S - srebrowe
+A - cynkowo-powietrzne
+
+kształt ogniwa:
+R - cylindryczne (round)
+F - płytkowe (flat)
+S - prostopadłościenne (square)
+
+----
+AA (R6) - "paluszek"
+AAA (R03) - "mały paluszek"
+C (R14) - "baby"
+D (R20) - "mono"
+PP3 (6LR61, 6F22) - 9V
+
+LR9 (V625U, PX625A)
+LR44 (AG13, PX675A)
+LR54 (AG10, LR1130)
+
+CR<xx><yy>
+xx - średnica [mm], yy - 10 * grubość [mm]
+np. CR2032, CR2025, CR2016
+
+----
+pojemność baterii:
+mAh
+Wh
+
+[Ah] = [Wh / V]
+[Wh] = [Ah * V]
+
+1 Wh = 3600 Ws = 3600 J
+
+----
+https://www.smallbattery.company.org.uk/index.htm
+https://www.bto.pl/Zdjecia/zdjecia/baterie_zegarkowe.pdf
+https://pl.wikipedia.org/wiki/Bateria_ogniw
+https://docs.google.com/spreadsheets/d/1UCgmOpakl8062Joau-KA1MAkM-ou3mRu7XzP_mbQEt0
+
+----
+TODO: akumulator
+TODO: jak najlepiej ładować różne rodzaje akumulatorów
+
+
+==========================================================================================
+CE - Conformité Européenne (zgodność europejska)
+RoHS - Restriction of Hazardous Substances
+WEEE - Waste Electrical and Electronic Equipment
+
+UKCA - UK Conformity Assessed
+EAC - Eurasian Conformity
+CCC - China Compulsory Certificate
+KC - Korea Certification
+NOM - Norma Oficial Mexicana
+PSE - Product Safety Electrical Appliance & Material - Japonia
+SEC - Superintendencia de Electricidad y Combustibles - Chile
+BSMI - Bureau of Standards, Metrology and Inspection - Tajwan
+ISC - Institute of Standards of Cambodia - Kambodża
+AAA - Serbia
+UkrSEPRO - Ukraina
+Cم (CMIM) - Maroko
+SAFETY Mark - Singapur
+S-Mark - Argentyna
+
+BIS - Bureau of Indian Standards - Indie
+BIS-CRS - BIS Compulsory Registration Scheme
+BIS-ISI - BIS Indian Standards Institution
+
+C-Tick - Australia
+A-Tick - Australia
+RCM - Regulatory Compliance Mark - Australia
+RCM = C-Tick + A-Tick
+
+GS - Geprüfte Sicherheit
+TÜV - Technischer Überwachungsverein
+VDE - Verband der Elektrotechnik, Elektronik und Informationstechnik
+
+UL - Underwriters Laboratories
+RU - UL Recognized
+
+FCC - Federal Communications Commission
+IC - Industry Canada
+
+EU Energy Label - etykieta energetyczna
+energy efficiency class - klasa efektywności energetycznej (nowe: A - G, stare: A+++ - D)
+TODO: https://www.komputronik.pl/informacje/co-oznacza-klasa-energetyczna/
+
+International Efficiency Marking Protocol (I - VI)
+
+EFUP - Environment Friendly Use Period (China RoHS)
+China Energy Conservation Certification
+
+----
+ISO 7000 / IEC 60417
+
+----
+IP - ingress protection (stopień ochrony)
+IK - impact protection  (stopień odporności mechanicznej)
+
+----
+serial number, s/n - unique identifier of an item
+product number, p/n - identifier of a product model
+part number - identifier of a particular part
+
+SNID - serial number identification number (used by Acer)
+
+
+==========================================================================================
+płyta drewnopochodna
+
+fiberboard, fibreboard - płyta pilśniowa
+HDF - high-density fiberboard
+MDF - medium-density fiberboard
+LDF - low-density fiberboard, particle board - płyta wiórowa
+CDF - compact-density fiberboard
+
+OSB - oriented strand board
+MFP - multi function panel
+
+plywood - sklejka
+
+----
+wykończenia płyt meblowych:
+laminat
+melamina
+fornir
+lakier
+
+====================================
+szkło bezpieczne:
+hartowane
+laminowane/wielowarstwowe/klejone
+
+====================================
+pianka/gąbka tapicerska (np. T25)
+
+T - standardowa pianka tapicerska
+R - pianka polieterowa
+RF - pianka trudnopalna
+HR - pianka wysokoelastyczna
+
+gęstość pianki [kg/m^3]
+
+
+==========================================================================================
+ciśnienie [Pa = N/m^2]
+
+siła nacisku / nacisk [N] - siła prostopadła do podłoża
+parcie [N] - siła nacisku wywierana przez gaz lub ciecz
+siła reakcji podłoża [N] - siła przeciwna do siły nacisku
+
+----
+Pa - paskal
+atm - atmosfera normalna/fizyczna
+at - atmosfera techniczna
+bar - bar
+psi - funt na cal kwadratowy (pound per square inch)
+psf - funt na stopę kwadratową (pound per square foot)
+mmHg - milimetr słupa rtęci
+Tr - tor
+
+1 atm  = 101325 Pa
+1 bar  = 100000 Pa  (100 kPa)
+1 at   =  98066.5 Pa
+1 psi  =   6894.75729 Pa
+1 mmHg =    133.322387415 Pa
+1 Tr   ≈    133.322368421 Pa  (1/760 atm)
+1 psf  ≈     47.880258958 Pa  (1/144 psi)
+
+----
+ciśnienie statyczne (hydrostatyczne, aerostatyczne, atmosferyczne)
+ciśnienie dynamiczne
+ciśnienie całkowite = statyczne + dynamiczne
+
+ciśnienie względne - ciśnienie względem ciśnienia otoczenia
+podciśnienie - ciśnienie niższe niż ciśnienie otoczenia
+nadciśnienie - ciśnienie wyższe niż ciśnienie otoczenia
+
+----
+ciśnienie hydrostatyczne 1 atm:
+słup wody o wysokości około 10.35 metra (dla wody w 20°C o gęstości około 998 kg/m^3)
+słup rtęci o wysokości około 0.76 metra (dla rtęci w 20°C o gęstości około 13545 kg/m^3)
+
+----
+gazy są łatwo ściśliwe
+ciecze są bardzo trudno ściśliwe
+ciała stałe są ekstremalnie trudno ściśliwe
+
+
+==========================================================================================
+TODO: żelazo (iron), ruda żelaza (iron ore), łupka żelaza (iron bloom), surówka (pig iron), żeliwo (cast iron), kute żelazo (wrought iron)
+
+TODO: miedź, brąz, mosiądz, cynk
+TODO: srebro, złoto, platyna, tytan, aluminium i inne
+
+----
+TODO: temperatury topnienia
+
+----
+stal (steel):
+stal niestopowa/węglowa (non-alloy/carbon steel)
+stal stopowa (alloy steel)
+
+TODO: dodatki stopowe w stalach:
+Ni - nikiel
+Cr - chrom
+Mn - mangan
+W  - wolfram
+Mo - molibden
+V  - wanad
+Si - krzem
+
+TODO: 3Cr13MoV, ...
+
+----
+stal nierdzewna / inox (stainless steel)
+stal szlachetna - potoczna, nietechniczna nazwa stali nierdzewnej
+
+rodzaje stali nierdzewnych:
+austenityczna
+ferrytyczna
+austenityczno-ferrytyczna / duplex
+martenzytyczna
+
+----
+https://www.youtube.com/@StaloweFakty/videos
+
+====================================
+dymarka / piec dymarski (bloomery)
+wielki piec (blast furnace)
+
+----
+piece do wytapiania stali:
+piec fryszerski
+piec pudlarski
+konwertor Bessemera / gruszka Bessemera
+konwertor Thomasa
+piec martenowski / piec Siemensa-Martina
+konwertor tlenowy
+elektryczny piec łukowy / EAF
+
+proces fryszerski / fryszowanie
+proces pudlarski / pudlingowanie
+procesy konwertorowe (bessemerowski, tomasowski, tlenowy / Linz-Donawitz (LD))
+proces martenowski
+procesy elektrotermiczne
+
+odlewanie stali:
+odlewanie stali do wlewnic (metoda tradycyjna)
+ciągłe odlewanie stali (COS)
+
+półprodukty, półwyroby (kęsy, kęsiska, slaby)
+
+----
+kuźnia
+walcownia
+
+----
+tygiel
+kleszcze kowalskie
+
+====================================
+ogniotrwałość - żaroodporność i/lub żarowytrzymałość
+żaroodporność - odporność na korozję gazową w wysokiej temperaturze
+żarowytrzymałość - odporność na odkształcenia w wysokiej temperaturze
+
+====================================
+klasa korozyjności środowiska - C1, C2, C3, C4, C5-I, C5-M
+
+====================================
+maszyny proste (np. dźwignia, kołowrót, przekładnia, śruba)
+
+====================================
+TODO: śruby, wkręty, konfirmaty, złącza mimośrodowe, kołki, mufy/tuleje wkręcane, gwoździe, ...
+TODO: https://pl.wikipedia.org/wiki/Szablon:Elementy_z%C5%82%C4%85czne
+
+https://f.kafeteria.pl/temat-3442131-czy-mufa-zlaczka-i-tuleja-to-to-samo/?do=findComment&comment=44399975
+
+budowa śruby: łeb, trzpień (z gwintem pełnym lub niepełnym)
+TODO: oznaczenia wymiarów śrub (np. M10x25)
+TODO: klasa wytrzymałości śrub (np. 8.8)
+
+====================================
+TODO: sprężyny
+
+
+==========================================================================================
+odpady komunalne (bytowo-gospodarcze):
+tworzywa sztuczne i metale (żółty)
+papier (niebieski)
+szkło (zielony)
+bio/bioodpady/biodegradowalne (brązowy)
+zmieszane/resztkowe (czarny)
+
+czasami szkło jest podzielone na dwa pojemniki:
+szkło bezbarwne (biały)
+szkło kolorowe (zielony)
+
+inne odpady:
+elektroniczne/elektroodpady/elektrośmieci
+zużyte baterie i akumulatory
+wielkogabarytowe
+tekstylia
+zielone
+budowlane
+niebezpieczne
+medyczne
+przeterminowane leki
+
+----
+https://ekofabrykawejherowo.pl/wyszukiwarka-odpadow/
+https://segregujna5.um.warszawa.pl/
+https://mpo.krakow.pl/wyszukiwarka-odpadow/
+
+https://mpo.krakow.pl/wp/wp-content/uploads/2024/07/ulotka-zasady-segregacji-2024-07.pdf
+https://lubelski.pl/wp-content/uploads/2018/07/Segregacja-%C5%9Bmieci-podzia%C5%82.jpg
+https://eco-market.pl/img/product_media/18001-19000/Plakat_Zasady_segregacji_smieci_format_A3_110287.jpg
+https://pomoceszkolne.edu.pl/media/products/fba5e8bca440a8d219a9f0e337ebe16e/images/thumbnail/big_MR-BI-126-Zasady-segregacji-odpadow-recykling-materialowyweb.jpg
+https://images.bibliotekawszkole.pl/shproducts/cbb17715-db18-403c-b9c5-ca98ba5199c4.jpg
+
+wytyczne co wrzuca się do jakiego kontenera lub worka mogą się różnić między gminami
+
+----
+PSZOK - Punkt Selektywnej Zbiórki Odpadów Komunalnych
+
+https://elektrosmieci.pl/
+https://www.elektroeko.pl/
+
+----
+w jakich opakowaniach można wyrzucać śmieci do kontenerów:
+zmieszane             -> worki foliowe, luzem
+tw. sztuczne i metale -> worki foliowe, luzem
+papier                -> torba papierowa, karton, luzem
+szkło                 -> luzem
+biodegradowalne       -> worki kompostowalne, luzem
+
+kompostowalne != biodegradowalne
+materiały kompostowalne to podzbiór materiałów biodegradowalnych
+norma EN 13432
+
+----
+europejskie oznaczenia materiałów do recyklingu:
+1-7 - plastik
+8-14 - baterie
+20-22 (PAP) - papier
+40-41 - metale
+50-69 (FOR, TEX) - drewno, tekstylia
+70-79 (GL) - szkło
+80-99 - kompozyty
+
+https://en.wikipedia.org/wiki/Recycling_codes
+
+----
+symbole:
+universal recycling symbol, mobius loop
+glass recycling
+aluminium recycling
+compostable
+Resin Identification Code (RIC)
+Waste of Electrical and Electronic Equipment (WEEE)
+Green Dot, Zielony Punkt
+Tidyman, "dbaj o czystość"
+
+Triman
+Info-Tri
+
+przydatność opakowania do wielokrotnego użytku (dwie poziome strzałki skierowane w przeciwne strony)
+przydatność opakowania do recyklingu (jedna okrągła strzałka) 
+
+FSC (Forest Stewardship Council)
+PEFC (Programme for the Endorsement of Forest Certification)
+
+https://ekofabrykawejherowo.pl/pszok/co-oznaczaja-symbole/
+
+
+==========================================================================================
+torba foliowa/plastikowa (płaska, z fałdami bocznymi, z fałdą denną)
+torba papierowa (płaska, fałdowa, krzyżowa, klockowa)
+torba materiałowa
+
+torba z klapką
+torba strunowa (zwykła lub z suwakiem)
+torba typu Market
+torba typu T-shirt / torba typu koszulka
+torba z uchwytami
+
+foliopak / koperta foliowa
+
+siatka
+
+====================================
+atomizer/rozpylacz (w spryskiwaczach i sprayach)
+pompka dozująca (w dozownikach)
+
+====================================
+MFG - manufacturing
+PKG - packaging
+EXP - expiration
+
+====================================
+farby do malowania obrazów:
+wodne (akrylowe, akwarelowe, plakatowe, tempera, gwasz)
+olejne
+
+
+==========================================================================================
+TODO: zawieszenie - zestaw elementów łączący koła z resztą pojazdu
+
+piasta
+łożysko
+
+przegub
+
+----
+tarcza hamulcowa
+zacisk hamulcowy
+klocki hamulcowe
+przewód hamulcowy
+
+----
+koło samochodu:
+felga/obręcz
+opona
+kołpak
+
+alufelga - felga aluminiowa
+
+====================================
+akumulator samochodowy
+
+alternator z prostownikiem
+
+prostownik/ładowarka samochodowa
+kable rozruchowe
+
+klemy akumulatorowe (przykład zacisku główkowego)
+
+----
+napięcie naładowanego typowego akumulatora samochodowego i motocyklowego w stanie spoczynku mieści się w przedziale 12.4-12.8V, co skrótowo oznacza się 12V
+
+przy podpinaniu akumulatora samochodowego najpierw podpinamy plus (czerwony), a potem minus (czarny)
+przy odpinaniu postępujemy odwrotnie - najpierw odpinamy minus (czarny), a potem plus (czerwony)
+
+uruchamianie pojazdu z rozładowanym akumulatorem przy użyciu naładowanego akumulatora:
+1. wyłączyć oba pojazdy
+2. upewnić się, że obydwa akumulatory mają taki sam parametr napięcia
+3. podłączyć plus (czerwony) do rozładowanego akumulatora
+4. podłączyć plus (czerwony) do naładowanego akumulatora
+5. podłączyć minus (czarny) do naładowanego akumulatora
+6. podłączyć minus (czarny) do metalowej części pojazdu z rozładowanym akumulatorem
+7. włączyć pojazd z naładowanym akumulatorem
+8. po chwili spróbować włączyć pojazd z rozładowanym akumulatorem
+9. odłączyć przewody w odwrotnej kolejności (6->5->4->3)
+
+====================================
+RDS - Radio Data System
+
+AF - Alternative Frequencies
+TP - Traffic Programme
+TA - Traffic Announcement
+PTY - Program Type
+
+AST - Auto Store
+
+----
+AM - Amplitude Modulation
+FM - Frequency Modulation (usually on VHF - very high freq)
+PM - Phase Modulation
+
+----
+LW - long wave (LF - low frequency)
+MW - medium wave (MF - medium frequency)
+SW - short wave (HF - high frequency)
+
+LW AM Radio:  148.5 kHz - 283.5 kHz
+MW AM Radio:  520 kHz - 1700 kHz
+SW AM Radio:  3 MHz - 30 MHz
+
+radio frequency bands:
+ELF :  3   - 30    Hz
+SLF :  30  - 300   Hz
+ULF :  300 - 3000  Hz
+VLF :  3   - 30   kHz
+LF  :  30  - 300  kHz
+MF  :  300 - 3000 kHz
+HF  :  3   - 30   MHz
+VHF :  30  - 300  MHz
+UHF :  300 - 3000 MHz
+SHF :  3   - 30   GHz
+EHF :  30  - 300  GHz
+THF :  300 - 3000 GHz
+
+====================================
+motocykl/motor
+motorower/moped
+
+rodzaje motocykli:
+sportowy/ścigacz
+turystyczny
+naked
+cruiser
+chopper
+adventure/ADV
+enduro
+cross/motocross
+skuter

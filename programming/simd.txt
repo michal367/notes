@@ -1,0 +1,322 @@
+
+SIMD - Single Instruction Multiple Data
+vectorization
+
+----
+scalar processor
+array processor - instruction operates on multiple data elements at the same time using different spaces
+vector processor - instruction operates on multiple data elements in consecutive time steps using the same space
+
+SIMD != vector processor
+existing systems are combination of both (array processor and vector processor)
+most "modern" SIMD processors are a combination of both - they exploit data parallelism in both time and space
+
+vector register, vector data register
+PE - Processing Element
+
+VLEN, VSTR, VMASK
+
+compute/memory operation balance
+
+vector chaining (vector data forwarding) - in vector processor
+SIMD by design and definition cannot perform chaining except to the entire group of results
+
+load and store
+gather and scatter
+
+data level parallelism
+
+----
+static instructions
+dynamic instructions
+
+----
+SIMD unit - unit for SIMD in a CPU
+in some current architectures, the FPU (floating-point unit) is combined with SIMD unit
+
+vector register
+vector lane
+vector element
+
+vector register is divided into lanes and each lane contains a data value called an element
+
+====================================
+byte    -   8 bits  (1 byte)
+word    -  16 bits  (2 bytes)
+dword   -  32 bits  (4 bytes)
+qword   -  64 bits  (8 bytes)
+xmmword - 128 bits (16 bytes)
+ymmword - 256 bits (32 bytes)
+zmmword - 512 bits (64 bytes)
+
+dword - double word
+qword - quad/quadruple word
+dqword - double-quad word
+oword - oct/octuple word
+
+xmmword = dqword = oword
+
+====================================
+SIMD (x86 (CISC)) instruction set extensions:
+MMX (Matrix Math Extensions)      - 1996 - designed by Intel         - 64 bits
+3DNow!                            - 1998 - designed by AMD           - 64 bits
+SSE (Streaming SIMD Extensions)   - 1999 - designed by Intel         - 128 bits
+SSE2                              - 2001 - designed by Intel         - 128 bits
+SSE3                              - 2004 - designed by Intel         - 128 bits
+SSSE3 (Supplemental SSE3)         - 2006 - designed by Intel         - 128 bits
+SSE4                              - 2006 - designed by Intel         - 128 bits
+AVX (Advanced Vector Extensions)  - 2008 - designed by Intel and AMD - 256 bits
+AVX2                              - 2013 - designed by Intel and AMD - 256 bits
+AVX-512                           - 2015 - designed by Intel         - 512 bits
+AVX10                             - ???? - designed by Intel         - 256 or optional 512 bits
+
+FMA - fused multiply–add
+FMA4 - its instructions have 4 operands - 2011
+FMA3 - its instructions have 3 operands - 2012
+
+BMI sets - bit manipulation instructions sets
+All the instructions in BMI sets are non-SIMD and operate only on general-purpose registers.
+ABM (Advanced Bit Manipulation)
+BMI1 (Bit Manipulation Instruction Set 1)
+BMI2 (Bit Manipulation Instruction Set 2)
+TBM (Trailing Bit Manipulation)
+
+MMX (Multi-Media eXtensions / Matrix Math Extensions)
+
+AVX-512:
+F - Foundation
+CD - Conflict Detection Instructions
+ER - Exponential and Reciprocal Instructions
+PF - Prefetch Instructions
+VL - Vector Length Extensions
+DQ - Doubleword and Quadword Instructions
+BW - Byte and Word Instructions
+IFMA - Integer Fused Multiply Add
+VBMI - Vector Byte Manipulation Instructions
+4VNNIW - Vector Neural Network Instructions Word variable precision
+4FMAPS - Fused Multiply Accumulation Packed Single precision
+VPOPCNTDQ - Vector Population Count Doubleword and Quadword Instructions
+VNNI - Vector Neural Network Instructions
+VBMI2 - Vector Byte Manipulation Instructions 2
+BITALG - Bit Algorithms
+VP2INTERSECT - Vector Pair Intersection to a Pair of Mask Registers
+GFNI - Galois Field New Instructions
+VPCLMULQDQ - Vector Carry-Less Multiplication of Quadwords
+VAES - Vector AES Instructions
+
+----
+<mmintrin.h>  MMX
+<xmmintrin.h> SSE
+<emmintrin.h> SSE2
+<pmmintrin.h> SSE3
+<tmmintrin.h> SSSE3
+<smmintrin.h> SSE4.1
+<nmmintrin.h> SSE4.2
+<ammintrin.h> SSE4A
+<wmmintrin.h> AES
+<immintrin.h> AVX, AVX2, FMA
+<zmmintrin.h> AVX512
+
+<x86intrin.h>
+
+----
+MM  -  64-bit  (8-byte) register
+XMM - 128-bit (16-byte) register
+YMM - 256-bit (32-byte) register
+ZMM - 512-bit (64-byte) register
+
+x86-64 uses XMM registers as part of the calling convention for scalar float and double
+
+MMX    -  8 x  64-bit registers in 64-bit cpu;   8 x  64-bit registers in 32-bit cpu
+SSE    - 16 x 128-bit registers in 64-bit cpu;   8 x 128-bit registers in 32-bit cpu
+AVX    - 16 x 256-bit registers in 64-bit cpu;   8 x 256-bit registers in 32-bit cpu
+AVX512 - 32 x 512-bit registers in 64-bit cpu;   8 x 512-bit registers in 32-bit cpu
+
+MXCSR (MX Control Status Register) - control/status register
+
+====================================
+SIMD (RISC) instruction set extensions:
+ARM:
+  NEON/ASIMD (Advanced SIMD)                      - 128 bits
+  SVE (Scalable Vector Extension)          - 2016 - dynamic width vector (min 128 bits, max 2048 bits)
+  SVE2                                     - 2019 - dynamic width vector (min 128 bits, max 2048 bits)
+  Helium/MVE (M-profile Vector Extension)         - 128 bits
+RISC-V:
+  RVV (RISC-V Vector)                      - 2021 - dynamic width vector
+PowerPC:
+  VMX (Vector Multimedia Extension)/Velocity Engine/AltiVec - old - 128 bits
+  VSX (Vector Scalar Extension)                             - new - 128 bits
+MIPS:
+  MSA (MIPS SIMD Architecture)                    - 128 bits
+
+
+==========================================================================================
+page size - multiple of 4096 bytes (4 kB)
+
+----
+frequency scaling - mostly with AVX512
+
+----
+AoS - array of structures
+SoA - structure of arrays
+
+----
+architecture agnostic / platform agnostic / width agnostic
+
+----
+static dispatch
+dynamic/runtime dispatch
+
+dynamic dispatch solutions:
+function multi-versioning (FMV)
+library multi-versioning (LMV)
+
+----
+tail handling
+alignment handling
+unrolling
+strip-mining (loop sectioning) - is used to expose vectorization opportunities by sectioning loop into vectorizable part and scalar part
+
+----
+saxpy - single precision a*x+y
+daxpy - double precision a*x+y
+caxpy - complex with single precision a*x+y
+zaxpy - complex with double precision a*x+y
+
+
+==========================================================================================
+gcc flags:
+-mmmx
+-msse, -msse2, -msse3, -mssse3, -msse4, -msse4a, -msse4.1, -msse4.2
+-mavx, -mavx2
+-mfma
+-mavx512f, -mavx512pf, -mavx512er, -mavx512cd, -mavx512vl, -mavx512bw, -mavx512dq, ...
+
+-march=native
+-march=X  ->  -march=X -mtune=X
+-march=<oldest CPU you want to run on> -mtune=generic
+
+----
+auto-vectorization
+it can be enabled using -ftree-vectorize flag, that is enabled at -O3, or even at -O2 (since GCC12)
+default auto-vectorization uses SSE2
+
+-fno-tree-vectorize
+
+-mno-sse
+-mno-<...>
+-mgeneral-regs-only
+
+turn off auto-vectorization for function or loop:
+gcc:     __attribute__((optimize("no-tree-vectorize")))
+clang:   #pragma clang loop vectorize(disable)
+msvc:    #pragma loop(no_vector)
+
+====================================
+s - scalar
+p - packed (vector)
+ep - extended packed
+
+ss - scalar single-precision (float)
+sd - scalar double-precision (double)
+si - scalar int
+
+ph - packed half-precision
+ps - packed single-precision (float)
+pd - packed double-precision (double)
+pi - packed int
+
+epi - extended packed int
+
+there is no _mm_div_epi* intrinsic in the official intel intrinsics
+maybe because there was not enough space on the CPU for a hardware unit to perform vector integer division
+
+----
+vector register types:
+__m64
+__m128, __m128d, __m128i
+__m256, __m256d, __m256i
+__m512, __m512d, __m512i
+
+----
+TODO: basic intrinsics
+
+_mm256_hadd_ps
+hadd - horizontal add
+
+_mm256_extractf128_ps(vecreg, 1) - get high part of __m256
+_mm256_extractf128_ps(vecreg, 0) - get low part of __m256
+_mm256_castps256_ps128(vecreg)   - get low part of __m256
+
+TODO: mm_prefetch
+
+====================================
+aligned address
+unaligned address
+
+padding
+
+----
+sizeof(T)
+alignof(T)
+offsetof(T, m)
+
+alignas(n), alignas(T)
+
+----
+malloc allocates memory aligned according to std::max_align_t
+usually: alignof(std::max_align_t) = alignof(long double) = 16 bytes
+
+----
+struct alignas(...) S {...}  // align the entire struct, not its members (doesn't work like pack)
+
+struct S{
+    alignas(...) int x;  // align a member
+};
+
+----
+gcc and clang:
+struct __attribute__((packed)) S {...}
+
+msvc:
+#pragma pack(push)
+#pragma pack(1)
+struct S {...}
+#pragma pack(pop)
+
+
+==========================================================================================
+built-in commands for getting cpu info in terminal:
+Linux:  lscpu
+macOS:  sysctl machdep.cpu
+
+tools for getting cpu info on windows:
+CPU-Z
+HWiNFO
+Coreinfo - https://learn.microsoft.com/en-us/sysinternals/downloads/coreinfo
+
+====================================
+CPU                     AMD Ryzen 7 5800H
+Codename                Cezanne (Zen 3)
+Technology              7 nm
+Number of cores         8 (max 8)
+Number of threads       16 (max 16)
+Core speed              3.2 GHz
+Instructions sets       MMX (+), SSE, SSE2, SSE3, SSSE3, SSE4.1, SSE4.2, SSE4A, x86-64, AES, AVX, AVX2, FMA3, SHA
+L1 Data cache           8 x 32 KB  (8-way,  64-byte (512-bit) line)
+L1 Instruction cache    8 x 32 KB  (8-way,  64-byte (512-bit) line)
+L2 cache                8 x 512 KB (8-way,  64-byte (512-bit) line)
+L3 cache                16 MB      (16-way, 64-byte (512-bit) line)
+
+----
+CPU                     Intel Core i7 6700HQ
+Codename                Skylake
+Technology              14 nm
+Number of cores         4
+Number of threads       8
+Core speed              2.6 GHz - 3.5 GHz
+Instructions sets       MMX, SSE, SSE2, SSE3, SSSE3, SSE4.1, SSE4.2, EM64T, VT-x, AES, AVX, AVX2, FMA3, TSX
+L1 Data cache           4 x 32 KB  (8-way,  64-byte (512-bit) line)
+L1 Instruction cache    4 x 32 KB  (8-way,  64-byte (512-bit) line)
+L2 cache                4 x 256 KB (4-way,  64-byte (512-bit) line)
+L3 cache                6 MB       (12-way, 64-byte (512-bit) line)

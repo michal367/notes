@@ -1,0 +1,584 @@
+
+CPU - central processing unit
+
+CPUs:
+Intel Core (i3, i5, i7, i9)
+AMD Ryzen (3, 5, 7, 9)
+
+----
+https://en.wikipedia.org/wiki/List_of_Intel_processors
+https://en.wikipedia.org/wiki/List_of_Intel_CPU_microarchitectures
+
+https://en.wikipedia.org/wiki/List_of_AMD_processors
+https://en.wikipedia.org/wiki/List_of_AMD_CPU_microarchitectures
+
+----
+performance cores (P-cores)
+efficiency cores (E-cores)
+
+====================================
+GPU - graphics processing unit
+
+GPUs:
+Nvidia GeForce
+AMD Radeon
+
+----
+dGPU - dedicated GPU
+iGPU - integrated GPU
+
+MUX switch - multiplexer switch
+
+TGP - Total Graphics Power
+TBP - Total Board Power
+
+====================================
+RAM - random-access memory
+
+DDR - Double Data Rate
+DDR, DDR2, DDR3, DDR4, DDR5
+
+XMP - Extreme Memory Profile (intel-based)
+A-XMP, DOCP, EOCP (amd-based)
+
+====================================
+AIDA64
+HWiNFO
+CPU-Z
+GPU-Z
+
+====================================
+Mac SoCs:
+Apple M1, M2, M3, M4, M5
+
+they are ARM based
+
+
+==========================================================================================
+prąd stały (DC - direct current)
+
+napięcie [V]
+natężenie [A]
+
+potencjał/biegun dodatni (+) - czerwony
+potencjał/biegun ujemny  (-) - czarny lub niebieski
+
+umowny kierunek prądu DC:       + -> -
+rzeczywisty kierunek prądu DC:  - -> +
+
+----
+prąd przemienny (AC - alternating current)
+
+napięcie skuteczne [V]
+częstotliwość [Hz]
+natężenie [A]
+
+RMS - root mean square - średnia kwadratowa, wartość skuteczna
+
+wartość napięcia skutecznego prądu przemiennego informuje nas o tym, jakie napięcie prądu stałego należałoby podać, aby dostarczyć identyczną co w prądzie przemiennym moc do urządzenia
+
+dla przebiegu sinusoidalnego:
+U_sk = U_max / sqrt(2)
+
+----
+masa - punkt odniesienia
+masa w DC jest najczęściej ujemnym biegunem
+masa w AC jest najczęściej punktem podziału napięć symetrycznych
+
+w zasilaczach sieciowych są dwie masy:
+masa "gorąca"
+masa "zimna"
+masy "gorącej" i masy "zimnej" nie wolno łączyć
+
+masa != uziemienie
+masa - chassis ground
+uziemienie - earth ground
+
+====================================
+drut (strand)
+żyła (conductor)
+
+żyła może być jednodrutowa lub wielodrutowa
+żyła drut (solid conductor)
+żyła linka (stranded conductor)
+
+przewód (wire)
+kabel (cable) - składa się z jednego lub kilku przewodów
+
+cord - cienki kabel
+
+----
+fiber/fibre - włókno
+
+====================================
+TODO: PSU, PDU, zasilacz, ładowarka
+
+----
+napięcie [V, volt] ładowarki powinno być takie samo jak zalecane napięcie ładowanego urządzenia
+natężenie [A, amper] ładowarki napisane na ładowarce to maksymalne natężenie (ładowarka ma możliwość dać mniejsze natężenie)
+
+waty = volty * ampery
+
+szybkie ładowanie (fast charging):
+Quick Charge (Qualcomm)
+Adaptive Fast Charging, Super Fast Charging (Samsung)
+SuperCharge (Huawei)
+Mi Fast Charge (Xiaomi)
+TurboPower (Motorola)
+Pump Express (Mediatek)
+VOOC (OPPO)
+Dash Charge, Warp Charge (OnePlus)
+USB Power Delivery
+
+kompatybilne z QC:
+Adaptive Fast Charging, Mi Fast Charge, TurboPower
+
+====================================
+TODO: złącza do ładowania laptopów
+
+====================================
+przewody od zasilacza komputerowego:
+pomarańczowy  - 3.3V
+czerwony      - 5V
+żółty         - 12V
+czarny        - ground
+
+----
+VCC - voltage at common collector (positive supply voltage)
+VEE - voltage at common emitter (negative supply voltage)
+GND - ground
+
+----
+J - jack (gniazdo) - stationary (more fixed) connector
+P - plug (wtyk/wtyczka) - movable (less fixed) connector
+
+pin header / male header / header
+pin socket / female header
+
+jumper (zworka)
+
+https://en.wikipedia.org/wiki/Electrical_connector
+https://en.wikipedia.org/wiki/Reference_designator
+
+----
+port   (e.g. USB port)
+socket (e.g. CPU socket)
+slot   (e.g. PCIe slot)
+
+connector (złącze) - the most general term
+interface != connector
+
+
+==========================================================================================
+USB - Universal Serial Bus
+
+USB 1.0/1.1                              -  Low Speed    -  1.5 Mbps
+USB 1.0/1.1                              -  Full Speed   -  12 Mbps
+USB 2.0                                  -  High Speed   -  480 Mbps
+USB 3.0 / USB 3.1 Gen 1 / USB 3.2 Gen 1  -  SuperSpeed   -  5 Gbps
+USB 3.1 Gen 2 / USB 3.2 Gen 2            -  SuperSpeed+  -  10 Gbps
+USB 3.2 Gen 2x2                                          -  20 Gbps
+USB4 Gen 3x2                                             -  40 Gbps
+USB4 Gen 4 (USB4 2.0)                                    -  80 Gbps
+
+SS  - SuperSpeed
+SS+ - SuperSpeed+
+
+----
+USB BC (Battery Charging) 1.2  -  up to 7.5W
+USB PD (Power Delivery)        -  up to 240W
+
+Always-on-USB
+
+----
+DisplayPort Alternate Mode
+HDMI Alternate Mode
+
+alt mode != tunneling
+alt mode - uses dedicated physical chip connected to USB port
+tunneling - converts signal into packets
+
+----
+USB connector types:
+A, Mini-A, Micro-A
+B, Mini-B, Micro-B
+B 3.0, Micro-B 3.0
+C
+
+USB B plug fits into USB B 3.0 port
+USB Micro-B plug fits into USB Micro-B 3.0 port
+but they don't fit the other way around 
+
+USB A-B cable
+USB C cable
+
+====================================
+Thunderbolt
+
+Thunderbolt 1  -  20 Gbps
+Thunderbolt 2  -  20 Gbps
+Thunderbolt 3  -  40 Gbps
+Thunderbolt 4  -  40 Gbps
+Thunderbolt 5  -  80 Gbps
+
+Thunderbolt 1 and 2 use Mini DisplayPort connector
+Thunderbolt 3, 4 and 5 use USB-C connector
+
+====================================
+Lightning
+introduced with iPhone 5 in 2012
+iPhone's Lightning speed is limited to USB 2.0 speed (480 Mbps)
+
+====================================
+ATA - Advanced Technology Attachment
+PATA - Parallel ATA
+PATA = ATA
+
+SATA - Serial ATA
+
+SATA I    -  1.5 Gb/s
+SATA II   -  3 Gb/s
+SATA III  -  6 Gb/s
+
+data, power
+regular: 7-pin data, 15-pin power
+slimline: 7-pin data, 6-pin power
+micro: 7-pin data, 9-pin (7+2) power
+
+mSATA - mini SATA
+uSATA - micro SATA
+
+eSATA - external SATA
+
+SATAe - SATA Express
+PCIe
+M.2 SATA
+M.2 PCIe
+
+----
+SCSI - Small Computer Systems Interface
+SAS - Serial Attached SCSI
+
+====================================
+DAS - direct-attached storage
+NAS - network-attached storage
+
+====================================
+karty pamięci:
+MMC - MultiMedia Card
+CF - CompactFlash
+CFast
+XQD
+CFexpress
+SD - Secure Digital
+
+====================================
+serial port = RS-232 port = COM port
+COM - Communication
+
+parallel port = LPT port
+LPT - Line Print Terminal
+
+IEEE 1284 port = Centronics port = Micro Ribbon
+
+old printer cable: LPT DB-25 <--> Centronics 36-pin
+
+----
+game port
+
+----
+D-sub - D-subminiature
+np. DE-15, DE-9, DB-25, DA-15
+
+====================================
+TV antenna connectors:
+Belling-Lee connector
+F connector
+
+----
+dekoder
+moduł CAM (Conditional Access Module)
+
+----
+przystawka smart TV (dongle lub box)
+
+----
+Miracast (by Wi-Fi Alliance)
+Google Cast (by Google)
+AirPlay (by Apple)
+WiDi (by Intel, discontinued) - Wireless Display
+
+====================================
+microprocessor  - contains only CPU
+microcontroller - contains a CPU, Memory, I/O all integrated into one chip
+
+IC - integrated circuit
+GPIC - general-purpose integrated circuit
+ASIC - application-specific integrated circuit
+FPGA - field-programmable gate array
+
+------
+HAL - Hardware Abstraction Layer
+
+IDL - Interface Definition Language
+
+
+==========================================================================================
+metody komunikacji IoT:
+WiFi
+ZigBee
+Z-Wave
+Bluetooth
+technologia radiowa (RF)
+
+aplikacje IoT:
+Tuya Smart
+Smart Life
+Home Assistant
+
+====================================
+UV - ultraviolet
+IR - infrared
+RF - radio frequency
+BT - Bluetooth
+
+====================================
+metody dostępu do Internetu:
+kablowy
+światłowodowy
+mobilny
+radiowy
+satelitarny
+dial-up - przez linię telefoniczną
+DSL - przez linię telefoniczną
+PLC - przez sieć elektroenergetyczną
+DOCSIS - przez telewizję kablową
+
+----
+DSL - Digital Subscriber Line
+ADSL - Asymmetric DSL
+SDSL - Symmetric DSL
+
+PLC - Power Line Communication
+
+DOCSIS - Data Over Cable Service Interface Specification
+
+====================================
+rodzaje kabli sieciowych:
+skrętka (twisted-pair)
+kabel koncentryczny (coaxial cable / coax)
+światłowód (optical fiber/fibre)
+
+====================================
+Wi-Fi - Wireless Fidelity
+
+IEEE 802 - standards for local area networks
+IEEE 802.11 - Wireless LAN and Wi-Fi standard
+
+----
+Wi-Fi 0 - 802.11   - 1997  - 2 Mbps
+Wi-Fi 1 - 802.11b  - 1999  - 11 Mbps
+Wi-Fi 2 - 802.11a  - 1999  - 54 Mbps
+Wi-Fi 3 - 802.11g  - 2003  - 54 Mbps
+Wi-Fi 4 - 802.11n  - 2009  - 600 Mbps
+Wi-Fi 5 - 802.11ac - 2013  - 6933 Mbps
+Wi-Fi 6 - 802.11ax - 2019  - 9608 Mbps
+Wi-Fi 7 - 802.11be - 2024  - 46120 Mbps
+Wi-Fi 8 - 802.11bn - 2028? - 100000 Mbps?
+
+Wi-Fi 6E - 6 extented
+
+802.11x - shorthand for "any version of 802.11"
+
+----
+Wi-Fi frequency bands:
+2.4 GHz
+5 GHz
+6 GHz (since Wi-Fi 6E)
+
+----
+Wi-Fi Alliance
+
+----
+MLO - Multi-Link Operation (since Wi-Fi 7)
+
+----
+Wi-Fi Direct
+
+Miracast - for screen mirroring through Wi-Fi Direct
+
+====================================
+Bluetooth
+
+IEEE 802.15 - Wireless PAN
+IEEE 802.15.1 - Bluetooth
+IEEE no longer maintains the standard
+
+Bluetooth Special Interest Group (Bluetooth SIG)
+
+----
+Bluetooth 1.0       – 1999 - 732.2 kbps - 10m
+Bluetooth 1.1       – 2001 - 732.2 kbps - 10m
+Bluetooth 1.2       - 2003 – 1 Mbps     - 10m
+Bluetooth 2.0 + EDR - 2004 – 2.1 Mbps   - 30m
+Bluetooth 2.1 + EDR - 2007 – 2.1 Mbps   - 30m
+Bluetooth 3.0 + HS  – 2009 - 24 Mbps    - 30m
+Bluetooth 4.0 + LE  - 2010 - 24 Mbps    - 60m
+Bluetooth 4.1       - 2013 - 25 Mbps    - 60m
+Bluetooth 4.2       - 2014 - 25 Mbps    - 60m
+Bluetooth 5.0       – 2016 - 50 Mbps    - 240m
+Bluetooth 5.1       - 2019 - 50 Mbps    - 240m
+Bluetooth 5.2       - 2019 - 50 Mbps    - 240m
+Bluetooth 5.3       - 2021 - 50 Mbps    - 240m
+Bluetooth 5.4       - 2023 - 50 Mbps    - 240m
+
+BR - Basic Rate
+EDR - Enhanced Data Rate
+HS - High Speed
+LE - Low Energy
+
+----
+Bluetooth Classic
+Bluetooth Low Energy (BLE), Bluetooth Smart
+Bluetooth Smart Ready - dual-mode (compatible with both)
+
+BLE has 1 Mbps (in Bluetooth 4) or 2 Mbps (in Bluetooth 5)
+
+----
+Auracast
+
+----
+Bluetooth frequency band - 2.4 GHz
+
+----
+https://www.headphonesty.com/2021/01/bluetooth-versions/
+
+====================================
+tethering, phone-as-modem (using Wi-Fi, Bluetooth, or USB)
+
+
+==========================================================================================
+youtube-dl
+youtube-dlc - fork of youtube-dl, inactive
+yt-dlp - fork of youtube-dl based on youtube-dlc
+
+TODO: yt-dlp
+
+====================================
+JPEG - Joint Photographic Experts Group
+MPEG - Moving Picture Experts Group
+
+----
+multimedia container formats:
+AVI - Audio Video Interleave
+MKV - Matroska Video
+MP4 - MPEG-4 Part 14
+Ogg
+WebM - Web Media File
+
+
+==========================================================================================
+Cisco Packet Tracer
+GNS3
+EVE-NG
+
+====================================
+Blender
+3ds Max
+Maya
+Houdini
+Cinema 4D
+Adobe Substance 3D
+
+Unreal Engine
+Unity (ProBuilder)
+
+ZBrush
+Mudbox
+
+
+==========================================================================================
+AI - artificial intelligence
+ML - machine learning (part of AI)
+DL - deep learning (part of ML)
+
+GAI, GenAI - Generative AI
+
+LXM - large x model, foundation model (FM)
+LLM - large language model
+
+RLM - reasoning language model
+
+----
+training
+pre-training
+post-training
+
+fine-tuning (dostrajanie)
+RLHF - reinforcement learning from human feedback
+https://www.srajdev.com/p/a-deep-dive-into-llm-post-training
+
+model/knowlegde distillation - transferring knowledge from a large model to a small one
+
+----
+RAG - retrieval augmented generation
+CAG - cache augmented generation
+
+----
+prompt engineering
+reverse prompt engineering (reconstructing the prompt from the output)
+
+prompt components in order of importance:
+task, context, exemplar, persona, format, tone
+
+chain of thought (CoT) - "go one step at a time", "think step by step"
+tree of thoughts (ToT) - "propose multiple options at each step of a problem and each time choose the best option before going to the next step"
+zero-shot, one-shot, few-shot prompting - prompt without examples, with one example or with a few
+role prompting - "you are ..."
+pros and cons - "give me pros and cons of each method"
+q&a strategy - "ask me a series of yes/no questions that will help you provide a better answer")
+asking for tool/technology - "which libraries are best suited for creating ...?"
+specifying tool/technology - "create ... using python and matplotlib library"
+
+modalities: text, audio, image, video
+
+----
+model collapse
+AI slop
+hallucination
+
+
+==========================================================================================
+digital signature (certificate-based signature)
+electronic signature (captured signature)
+
+====================================
+compliant (with a standard or a spec)
+compatible (with a piece of hardware or software)
+
+====================================
+Java VM
+Dalvik VM
+
+Android:
+.java -> .class -> .dex -> .apk
+
+NDK - Native Development Kit
+SDK - Software Development Kit
+
+------
+CSMA - Carrier Sense Multiple Access
+CA - Collision Avoidance
+CD - Collision Detection
+
+------
+Global navigation satellite systems (GNSS):
+GPS - USA
+GALILEO - Europe
+GLONASS - ZSRR, Russia
+BeiDou - China
+
+------
+system przywoławczy (paging system)
+telefonia komórkowa
+telefonia satelitarna

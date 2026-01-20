@@ -1,0 +1,201 @@
+
+code documentation generators:
+Doxygen (many langs)
+Natural Docs (many langs)
+QDoc (C++)
+clang-doc (C, C++)
+Javadoc (Java)
+docfx (C#, VB)
+Sphinx autodoc (Python)
+
+----
+XML documentation (format used in C# and VB)
+
+----
+plugins for generating comments:
+Doxygen Documentation Generator (VS Code)
+Atomineer Pro Documentation (Visual Studio)
+
+
+==========================================================================================
+Doxyfile
+
+doxygen -g
+doxygen -g -s
+
+doxygen -x
+
+----
+https://www.doxygen.nl/manual/config.html
+
+PROJECT_NAME = ""
+ALWAYS_DETAILED_SEC = YES
+INLINE_INHERITED_MEMB = YES
+EXTRACT_ALL = YES
+EXTRACT_PRIVATE = YES
+EXTRACT_STATIC = YES
+GENERATE_TREEVIEW
+HIDE_UNDOC_RELATIONS = NO
+
+INPUT
+RECURSIVE
+EXCLUDE
+EXCLUDE_PATTERNS = */test/*
+USE_MDFILE_AS_MAINPAGE = <path to md>
+
+EXAMPLE_PATH = <path to example dir>
+EXAMPLE_PATTERNS = *.cpp
+
+SORT_*
+
+STRIP_CODE_COMMENTS
+
+IMAGE_PATH
+
+HTML_TIMESTAMP
+
+----
+GENERATE_HTML
+GENERATE_LATEX
+GENERATE_MAN
+GENERATE_RTF
+GENERATE_XML
+GENERATE_DOCBOOK
+
+----
+Graphviz
+
+HAVE_DOT
+
+CLASS_GRAPH
+COLLABORATION_GRAPH
+CALL_GRAPH
+CALLER_GRAPH
+
+inheritance graph (the only one that doesn't require Graphviz)
+collaboration graph
+call graph
+caller graph
+dependency graph
+include graph
+directory graph
+
+----
+adding project version automatically to doxygen documentation
+linux:     (cat Doxyfile; echo PROJECT_NUMBER=$VERSION) | doxygen -
+windows:   (type Doxyfile & echo PROJECT_NUMBER=%VERSION%) | doxygen -
+
+====================================
+https://www.doxygen.nl/manual/docblocks.html
+
+multi-line comment block
+
+Javadoc style:
+/**
+ * ...
+ */
+
+Qt style:
+/*!
+ * ...
+ */
+
+----
+one-line comment block
+
+before members:
+/// ...
+//! ...
+/** ... */
+
+after members:
+///< ...
+//!< ...
+/**< ... */
+
+----
+https://www.doxygen.nl/manual/commands.html
+
+@brief
+@param
+@param[out]
+@param[in]
+@param[in, out]
+@tparam
+@return
+
+@note
+@warning
+@throws
+@overload
+@par
+
+@image
+@link, @endlink
+@include
+@snippet
+
+#variable
+
+----
+@defgroup
+@{
+@}
+
+
+==========================================================================================
+Doxygen + Sphinx + Breathe (+ Exhale)
+
+sphinx-quickstart
+sphinx-build, make html
+
+https://www.sphinx-doc.org/en/master/usage/configuration.html
+https://breathe.readthedocs.io/en/latest/directives.html#config-values
+
+https://sphinx-themes.org/
+
+----
+RST - reStructuredText
+
+https://www.sphinx-doc.org/en/master/usage/restructuredtext/directives.html
+https://breathe.readthedocs.io/en/latest/directives.html#directives
+
+.. literalinclude:: ../../examples/example1.cpp
+    :language: cpp
+    :linenos:
+    :lines: 19-
+
+----
+https://sphinx-rtd-theme.readthedocs.io/en/stable/configuring.html
+
+conf.py (with RTD<3.0):
+html_theme_options = {
+    "display_version": True
+}
+
+set 'version' variable in conf.py or by using SPHINXOPTS=-Dversion=...
+'version' is built-in variable in sphinx
+
+====================================
+adding custom config variable in sphinx and printing it in documentation
+
+conf.py:
+def add_substitution(app, config):
+    config.rst_epilog = f".. |variable| replace:: {config.variable}"
+def setup(app):
+    app.add_config_value("variable", "default_value", "")
+    app.connect("config-inited", add_substitution)
+
+using variable in rst file:
+|variable|
+
+----
+setting variable directly:
+sphinx-build -b html -Dvariable=value source build
+
+setting variable using SPHINXOPTS on Linux:
+make html SPHINXOPTS=-Dvariable=value
+
+setting variable using SPHINXOPTS on Windows:
+set SPHINXOPTS=-Dvariable=value
+call make.bat html

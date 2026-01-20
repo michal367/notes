@@ -1,0 +1,940 @@
+
+programming paradigms:
+imperative (procedural, structured, object-oriented)
+declarative (functional, logic)
+
+====================================
+general-purpose language (GPL) - examples: C, C++, Java, Python, XML
+domain-specific language (DSL) - examples: Verilog, VHDL, MATLAB, SQL, HTML
+
+====================================
+basic programming constructs:
+sequence  (order of instructions)
+selection (if statement)
+iteration (loop)
+
+====================================
+subroutine:
+procedure
+function
+
+coroutine
+semicoroutine / generator
+
+predicate - function returning boolean
+
+====================================
+four pillars of OOP:
+encapsulation (enkapsulacja/hermetyzacja)
+abstraction (abstrakcja)
+inheritance (dziedziczenie)
+polymorphism (polimorfizm)
+
+SOLID principles:
+SRP - single responsibility principle
+OCP - open/closed principle
+LSP - Liskov substitution principle
+ISP - interface segregation principle
+DIP - dependency inversion principle
+
+low/loose coupling & high cohesion
+
+----
+class relationships:
+dependency  - "uses-a"
+association - "knows-about", also general "has-a"
+aggregation - weak "has-a" ("contains")
+composition - strong "has-a" ("consists of")
+inheritance/generalization - "is-a"
+implementation/realization - "implements-a"
+
+----
+OOP design patterns:
+creational (factory method, abstract factory, builder, prototype, singleton)
+structural (adapter, bridge, composite, decorator, facade, flyweight, proxy)
+behavioral (chain of responsibility, command, interpreter, iterator, mediator, memento, observer, state, strategy, template method, visitor)
+
+https://refactoring.guru/design-patterns/catalog
+https://www.mcdonaldland.info/files/designpatterns/designpatternscard.pdf
+https://en.wikipedia.org/wiki/Template:Design_patterns
+
+====================================
+manual testing
+automated testing
+
+functional testing:
+unit testing
+integration testing
+system testing (e.g. end-to-end (E2E) testing)
+acceptance testing - tests business requirements
+
+non-functional testing:
+performance testing (e.g. benchmark testing, load testing, stress testing)
+compatibility testing (e.g. software, hardware, version compatibility testing)
+security testing (e.g. penetration testing, vulnerability scanning)
+usability testing (e.g. UX testing, accessibility testing)
+
+smoke testing
+
+----
+black-box testing (zero-knowledge)
+white-box testing (full-knowledge)
+grey-box testing (partial-knowledge)
+
+----
+testability
+
+repeatability (powtarzalność)                     - the same test result in the same environment
+reproducibility (odtwarzalność, reprodukowalność) - the same test result in a different environment
+replicability (powielalność, replikowalność)      - the same test result using new data or an independent implementation in a different environment
+
+verification - checking if specification is correctly implemented ("doing things right")
+validation   - checking if user needs/requirements are met ("doing right things")
+
+----
+patterns for writing tests:
+Arrange-Act-Assert (AAA / 3A)
+Given-When-Then (GWT)
+Setup, Exercise, Verify, Teardown (Four-Phase Test)
+
+----
+FIRST principles for unit tests:
+F - fast
+I - independent or isolated
+R - repeatable
+S - self-validating
+T - timely or thorough
+
+====================================
+memory order:
+row-major
+column-major
+
+indexing order:
+row-first
+column-first
+
+C and C++ are row-major order and row-first indexing
+Fortran is column-major order and row-first indexing
+
+----
+introspection  - ability of a program to examine itself
+reflection     - ability of a program to examine and modify itself
+
+----
+wide contract
+narrow contract
+
+----
+IIFE - immediately invoked function expression
+
+----
+logging
+tracing
+
+traceability
+
+====================================
+first 8 registers:
+A register  (R0) - "accumulator"
+C register  (R1) - "counter"
+D register  (R2) - "data"
+B register  (R3) - "base"
+SI register (R4) - "source index"
+DI register (R5) - "destination index"
+BP register (R6) - "base pointer"
+SP register (R7) - "stack pointer"
+
+----
+ A  -  8-bit A register
+ AX - 16-bit A register
+EAX - 32-bit A register
+RAX - 64-bit A register
+
+AH - high 8 bits of AX
+AL - low 8 bits of AX
+
+====================================
+ahead-of-time (AOT) compilation
+just-in-time (JIT) compilation
+
+TODO: compiler phases
+
+----
+LLVM IR
+MLIR
+
+----
+llvm-mca - LLVM Machine Code Analyzer
+IACA - Intel Architecture Code Analyzer
+
+
+==========================================================================================
+kod znak-moduł - sign–magnitude
+kod z przesunięciem - offset binary, excess-K
+kod uzupełnień do jedności (U1) - ones' complement
+kod uzupełnień do dwóch (U2) - two's complement
+
+====================================
+IEEE 754
+float:
+    size: 32 bits
+    sign: 1 bit
+    exponent: 8 bits (excess-127; min:-126, max:127)
+    mantissa: 23 bits
+    length: -3.4E+38 to +3.4E+38
+    precision: around 7 significant decimal digits
+double:
+    size: 64 bits
+    sign: 1 bit
+    exponent: 11 bits (excess-1023; min:-1022, max:1023)
+    mantissa: 52 bits
+    length: -1.7E+308 to +1.7E+308
+    precision: around 15 significant decimal digits
+
+----
+significand    - 1.01101
+characteristic - 1
+mantissa       -   01101
+
+normal binary value    - characteristic is 1
+subnormal binary value - characteristic is 0
+
+TODO: ULP
+
+----
+round-trip conversions:
+binary -> decimal -> binary (BDB)
+decimal -> binary -> decimal (DBD)
+
+binary - binary floating point
+decimal - e.g. decimal string
+
+min decimal digits for BDB round-trip:
+float - 9
+double - 17
+
+
+==========================================================================================
+efficiency (efektywność)
+performance (wydajność)
+
+a program can run faster by increasing its efficiency (performing fewer steps, e.g. by using a faster algorithm) or its performance (performing faster steps, e.g. by parallelizing the program)
+
+====================================
+concurrency (współbieżność)
+parallelism (równoległość)
+
+====================================
+multiprogramming (wieloprogramowość) - multiple programs running one at a time with possibility to switch between programs (e.g. during waiting for I/O)
+multitasking (wielozadaniowość)      - multiple programs running "all at once" using time-slicing
+
+multiprocessing (wieloprocesorowość)
+multithreading (wielowątkowość)
+
+----
+multiprocessing:
+symmetric multiprocessing (SMP)
+asymmetric multiprocessing (AMP / ASMP)
+
+----
+multithreading:
+temporal multithreading (TMT)
+simultaneous multithreading (SMT)
+
+hyper-threading (HT) - SMT implementation from Intel
+
+----
+OS thread (user-level and kernel-level)
+
+CPU physical core
+CPU logical core (in CPU with SMT)
+
+====================================
+time (czas)
+speedup (przyśpieszenie)
+efficiency (efektywność)
+serial fraction / Karp-Flatt metric (część sekwencyjna / miara Karpa-Flatta)
+
+METRIC            FORMULA                            IDEAL CURVE
+time               T(p)                               T(p) = 1/p
+speedup            S(p) = T(1)/T(p)                   S(p) = p
+efficiency         E(p) = S(p)/p                      E(p) = 1
+serial fraction   sf(p) = (1/S(p) - 1/p)/(1 - 1/p)   sf(p) = 0
+
+p - number of processes or threads
+
+----
+Amdahl's law
+speedup = 1/(Ser + Par/p)
+
+Gustafson's law / Gustafson-Barsis's law
+scaled speedup = Ser + Par*p
+
+Ser - serial part
+Par - parallel part
+Ser + Par = 1
+
+strong scaling - how the time varies with the number of processors for a fixed total problem size
+weak scaling   - how the time varies with the number of processors for a fixed problem size per processor
+
+Amdahl's law is connected with strong scaling
+Gustafson's law is connected with weak scaling
+
+----
+relative speedup (with respect to the same parallel algorithm on a single process or thread)
+absolute speedup (with respect to the best sequential algorithm)
+
+====================================
+shared resource
+critical section/region
+
+----
+synchronization primitives:
+lock / mutex - mutual exclusion
+spinlock
+semaphore (binary or counting)
+condition variable
+monitor
+atomic variable
+thread barrier, process barrier
+
+lock uses passive waiting (sleeping), and spinlock uses busy waiting (spinning)
+
+semaphore operations:
+P - prolaag (probeer verlaag) - try to decrease
+V - verhoog - increase
+
+monitor = mutex + condition variable(s)
+
+----
+promise - setter/writer/producer of initially unknown result
+future  - getter/reader/consumer of initially unknown result
+
+promise completes a future
+https://stackoverflow.com/a/66082407
+
+async/await pattern
+
+synchronous  - blocking
+asynchronous - non-blocking
+
+----
+memory barrier / fence
+compiler barrier / compiler memory barrier / compiler fence
+
+memory barrier stops both compiler and CPU reordering of instructions, but compiler barrier stops only compiler reordering
+
+----
+test-and-set
+compare-and-swap (CAS)
+fetch-and-add (FAA)
+
+----
+blocking algorithm
+non-blocking algorithm (lock-free or wait-free)
+
+----
+race condition/hazard - different order or timing of threads execution gives different results
+data race - unsynchronised access to memory, where at least one thread is writing to memory
+deadlock
+livelock
+resource starvation
+priority inversion
+ABA problem
+
+spurious wakeup
+lost wakeup
+these 2 are specific to condition variables
+
+====================================
+CUDA (NVIDIA) - Compute Unified Device Architecture
+ROCm (AMD) - Radeon Open Compute Ecosystem
+
+AMD HIP - Heterogeneous-Compute Interface for Portability
+HIPIFY (https://github.com/ROCm/HIPIFY)
+
+SYCL
+openCL - Open Computing Language
+TODO: SYCL vs OpenCL
+
+----
+DPC++ (Intel) - Data Parallel C++
+Kokkos
+Thrust (Nvidia)
+Nvidia HPC SDK
+C++ AMP (Microsoft) - C++ Accelerated Massive Parallelism - DEPRECATED
+
+PPL (Microsoft) - Parallel Patterns Library
+PPL (Embarcadero) - Parallel Programming Library
+
+HPX (https://github.com/STEllAR-GROUP/hpx) - High Performance ParalleX
+Taskflow (https://github.com/taskflow/taskflow)
+FastFlow (https://github.com/fastflow/fastflow)
+
+Halide (https://github.com/halide/Halide)
+
+Legion (https://github.com/StanfordLegion/legion)
+RAJA (https://github.com/LLNL/RAJA)
+
+ZLUDA (https://github.com/vosen/ZLUDA)
+
+----
+TBB (Intel) - Threading Building Blocks
+PSTL (Intel) - Parallel STL
+oneTBB (Intel) - oneAPI TBB
+oneDPL (Intel) - oneAPI DPC++ Library
+
+poolSTL (https://github.com/alugowski/poolSTL) - supplement to fill in the support gaps
+
+gcc C++ parallel algorithms can be done using TBB, PSTL, oneDPL or HPX
+
+----
+icc, icpc - Intel C++ Compiler - OLD
+icx, icpx - Intel oneAPI DPC++/C++ Compiler
+https://community.intel.com/t5/Intel-oneAPI-IoT-Toolkit/DEPRECATION-NOTICE-Intel-C-Compiler-Classic/m-p/1412267
+
+AOCC - AMD Optimizing C/C++ Compiler
+
+----
+Intel oneAPI
+https://www.intel.com/content/www/us/en/developer/tools/oneapi/components.html
+https://en.wikipedia.org/wiki/OneAPI_(compute_acceleration)
+
+----
+OpenMP - Open Multi-Processing
+OpenACC - Open Accelerators
+
+OpenMP compilers and tools:
+https://www.openmp.org/resources/openmp-compilers-tools/
+
+====================================
+MPI - Message Passing Interface
+
+MPI implementations:
+MPICH - MPI Chameleon
+OpenMPI
+MSMPI - Microsoft MPI (based on MPICH)
+IMPI - Intel MPI (based on MPICH)
+
+
+==========================================================================================
+continuous development:
+CI - continuous integration
+CD - continuous delivery
+CD - continuous deployment
+
+----
+CI/CD tools:
+Jenkins
+GitHub Actions
+GitLab CI/CD
+Bitbucket Pipelines
+Azure Pipelines
+Circle CI
+AppVeyor
+Travis CI
+
+====================================
+GitHub Actions
+
+workflow
+job
+step
+
+----
+runner (github-hosted or self-hosted)
+each job is run on its own runner
+
+workflow run
+job run
+
+----
+javascript action         - action with using: 'node<version>'
+composite action          - action with using: "composite"
+docker container action   - action with using: 'docker'
+
+reusable workflow         - workflow with workflow_call event
+
+----
+.github/workflows
+
+GA workspace: /home/runner/work/<repo>/<repo>
+
+${{ <context>.<property> }}
+
+a step cannot have both the 'uses' and 'run' keys
+
+----
+actions/cache, actions/cache/restore, actions/cache/save
+
+cache entries are accessible across workflow runs
+cache entry is automatically removed if it hasn't been accessed in over 7 days
+
+possible outputs for actions/cache step (restore):
+1. Cache not found for input keys: <cache_entry_key>
+2. Cache hit for: <cache_entry_key>
+
+possible outputs for actions/cache post-job step (save):
+1. Cache saved with key: <cache_entry_key>
+2. Cache hit occurred on the primary key <cache_entry_key>, not saving cache.
+3. Failed to save: Unable to reserve cache with key <cache_entry_key>, another job may be creating this cache.
+4. Step is skipped in case of failed job.
+
+----
+actions/upload-artifact, actions/download-artifact
+
+artifacts are accessible only within the same workflow run
+artifact is automatically removed after retention period from creation time (default is 90 days)
+
+----
+https://docs.github.com/en/actions
+
+runners:
+https://docs.github.com/en/actions/writing-workflows/choosing-where-your-workflow-runs/choosing-the-runner-for-a-job#choosing-github-hosted-runners
+
+syntax:
+https://docs.github.com/en/actions/writing-workflows/workflow-syntax-for-github-actions
+
+variables contexts:
+https://docs.github.com/en/actions/writing-workflows/choosing-what-your-workflow-does/accessing-contextual-information-about-workflow-runs
+
+functions:
+https://docs.github.com/en/actions/writing-workflows/choosing-what-your-workflow-does/evaluate-expressions-in-workflows-and-actions#functions
+
+workflow triggers / events:
+https://docs.github.com/en/actions/writing-workflows/choosing-when-your-workflow-runs/events-that-trigger-workflows
+
+permissions:
+https://docs.github.com/en/actions/writing-workflows/choosing-what-your-workflow-does/controlling-permissions-for-github_token
+
+starter workflows:
+https://github.com/actions/starter-workflows
+
+
+==========================================================================================
+GitHub Copilot - AI tool for generating code
+GitHub Actions - CI/CD tool
+GitHub Pages - static site hosting service
+GitHub Codespaces - development environment hosted in the cloud
+CodeQL - code scanning tool, static analysis tool
+Copilot Autofix - AI tool for generating fixes for CodeQL alerts
+Dependabot - automated dependency update tool, tool for finding vulnerable or outdated dependencies
+
+https://github.com/features
+https://docs.github.com/en
+
+====================================
+GitHub Copilot != Microsoft Copilot
+
+GitHub Copilot
+GitHub Copilot Chat
+
+GitHub Copilot was released in 2021 and GitHub Copilot Chat was released in 2023
+
+----
+code completion
+ghost text
+Next Edit Suggestions (NES)
+code completion model: GPT-4o Copilot
+
+chat
+chat modes: ask, edit, agent, custom
+chat models: GPT, o-series (by OpenAI); Claude (by Anthropic); Gemini (by Google)
+participant (@), command (/), variable (#)
+workspace index (remote, local or basic)
+.github/copilot-instructions.md - repository custom instructions file
+
+----
+https://github.com/copilot
+
+----
+https://docs.github.com/en/copilot/about-github-copilot/plans-for-github-copilot
+https://docs.github.com/en/copilot/using-github-copilot/ai-models/choosing-the-right-ai-model-for-your-task
+
+https://docs.github.com/en/copilot
+https://code.visualstudio.com/docs/copilot/overview
+
+====================================
+GitHub Pages
+
+<user|org>.github.io/          - user or organization site
+<user|org>.github.io/<repo>/   - project site
+
+default static site generator (SSG): Jekyll
+Jekyll builds the site from source into the '_site' directory
+to disable Jekyll, create an empty .nojekyll file on pages branch
+
+----
+actions/configure-pages
+actions/jekyll-build-pages
+actions/upload-pages-artifact
+actions/deploy-pages
+
+peaceiris/actions-gh-pages (Jekyll is disabled by default in this action)
+
+====================================
+GitHub Codespaces != github.dev editor
+https://github.com/codespaces
+
+.devcontainer/devcontainer.json  or  .devcontainer.json   - container configuration
+
+====================================
+CodeQL uses object-oriented query language in .ql files
+
+https://github.com/github/codeql
+https://codeql.github.com/
+https://codeql.github.com/codeql-query-help/
+https://docs.github.com/en/code-security/code-scanning/managing-your-code-scanning-configuration/c-cpp-built-in-queries
+
+----
+https://github.com/github/codeql-action
+github/codeql-action/init
+github/codeql-action/analyze
+
+====================================
+Dependabot security updates
+Dependabot version updates
+
+.github/dependabot.yml
+configuration file is mandatory only for Dependabot version updates
+https://docs.github.com/en/code-security/supply-chain-security/understanding-your-software-supply-chain/about-supply-chain-security#what-are-dependabot-updates
+
+
+==========================================================================================
+program analysis:
+static analysis / static program analysis / static code analysis (SCA)
+dynamic analysis / dynamic program analysis / dynamic code analysis (DCA)
+
+linter - type of static analyzer focused on coding conventions and best practices
+SAST - type of static analysis focused on security
+
+----
+static analysis tools:
+CodeQL
+DeepSource
+SonarQube
+PVS-Studio
+Coverity
+Klocwork
+Understand by SciTools (CodeCheck)
+
+C/C++ specific static analysis tools:
+cppcheck
+Clang Static Analyzer (using clang-tidy; wrappers: scan-build and CodeChecker)
+GCC Static Analyzer (only for C; -fanalyzer flag)
+Visual Studio Code Analysis (/analyze flag)
+Parasoft C/C++test
+
+https://en.wikipedia.org/wiki/List_of_tools_for_static_code_analysis
+https://github.com/analysis-tools-dev/static-analysis
+
+----
+SARIF - Static Analysis Results Interchange Format (JSON-based format)
+
+----
+TODO: dynamic analysis tools
+
+====================================
+TODO: code coverage tools
+TODO: code formatting tools; clang-format
+TODO: debuggers
+TODO: profilers
+
+====================================
+code comprehension / code navigation
+
+code comprehension tools:
+built-in tools in IDEs
+OpenGrok
+CodeCompass
+Sourcegraph
+Understand by SciTools
+ctags
+cscope
+GNU Global
+
+
+==========================================================================================
+secure coding standards for C/C++:
+SEI CERT C and SEI CERT C++
+MISRA C and MISRA C++
+HIC++
+
+SEI - Software Engineering Institute
+CERT - Computer Emergency Response Team
+MISRA - Motor Industry Software Reliability Association
+HIC++ - High Integrity C++
+
+----
+CVE - Common Vulnerabilities and Exposures
+CWE - Common Weakness Enumeration
+
+----
+security testing (program analysis focused on security):
+SAST - Static Application Security Testing
+DAST - Dynamic Application Security Testing
+IAST - Interactive Application Security Testing
+SCA - Software Composition Analysis
+
+
+==========================================================================================
+system architecture
+system design
+system architecture is more high-level than system design
+
+database
+storage
+caching
+message queue
+API gateway
+load balancer
+API protocol
+
+----
+monolith
+microservices
+
+----
+vertical scaling   - e.g. better CPU, more RAM
+horizontal scaling - more machines
+
+autoscaling
+
+----
+availability
+
+uptime
+downtime
+
+nines (e.g. 99.999% - 5 nines)
+
+----
+latency - delay in response
+throughput - operations per time unit
+
+----
+read-heavy system
+write-heavy system
+
+----
+DAU - daily active users
+QPS - queries per second
+
+====================================
+SQL database / relational database
+NoSQL database
+
+NoSQL databases:
+key-value store
+document database
+column-family store
+graph database
+
+other:
+time-series database
+vector database
+
+----
+ACID - Atomicity, Consistency, Isolation, Durability           (consistency over availability)
+BASE - Basically Available, Soft state, Eventually consistent  (availability over consistency)
+
+----
+strong/immediate consistency
+causal consistency
+eventual consistency
+
+----
+CAP theorem / Brewer's theorem
+CAP - Consistency, Availability, network Partition tolerance
+
+PACELC theorem
+PAC - Partition, Availability, Consistency
+ELC - Else, Latency, Consistency
+
+----
+sharding / horizontal partitioning
+replication
+
+replication types:
+single-master / master-slave / leader-follower
+multi-master / master-master / leader-leader
+leaderless
+
+synchronous replication or asynchronous replication
+
+----
+CDC - change data capture
+
+----
+DBMS - database management system
+RDBMS - relational DBMS
+
+----
+column-family store = wide-column store with column-families support
+
+keyspace = database
+column family = flexible table
+
+====================================
+block storage
+file storage
+object storage / blob storage
+
+----
+hierarchical structure
+flat structure
+
+====================================
+caching
+
+in-memory or disk-based
+client-side or server-side
+
+----
+read strategies:
+cache-aside / read-aside cache / lazy loading
+read-through cache
+
+write strategies:
+write-around cache
+write-through cache
+write-back cache / write-behind cache
+
+----
+invalidation strategies:
+time-based (TTL - time-to-live)
+event-based
+manual
+
+eviction policies:
+FIFO - first in, first out
+LRU - least recently used
+LFU - least frequently used
+RR - random replacement
+
+----
+CDN - Content Delivery Network
+
+origin server
+edge server/node (CDN server)
+
+PoP - Point of Presence
+
+====================================
+message queue
+
+producer/publisher
+consumer/subscriber
+
+message broker / queue manager
+
+----
+messaging patterns:
+point-to-point (P2P)
+publish-subscribe (Pub/Sub)
+
+delivery semantics:
+at-most-once
+at-least-once
+exactly-once
+
+----
+FIFO queue or priority queue
+
+DLQ - dead letter queue
+
+----
+AMQP - Advanced Message Queuing Protocol
+
+====================================
+API gateway
+
+possible functionalities:
+API security
+API rate limiting
+API throttling
+access control
+API monitoring and logging
+API transformation
+SSL/TLS termination
+circuit breaker
+
+====================================
+load balancer
+
+network-based (in layer 4)
+application-based (in layer 7)
+DNS-based (in layer 7)
+
+static load balancing algorithms:
+round-robin
+IP hash
+URL hash
+geographic
+random
+
+dynamic load balancing algorithms:
+least connections
+least response time
+
+====================================
+API - application programming interface
+
+API protocols:
+SOAP - Simple Object Access Protocol
+REST - Representational State Transfer
+GraphQL (by Facebook)
+gRPC (by Google)
+
+request
+response
+
+SOAP uses XML
+REST usually uses JSON
+GraphQL uses GraphQL and JSON
+gRPC uses Protocol Buffers (protobuf)
+
+RPC - remote procedure call
+
+====================================
+batch processing
+stream processing
+
+----
+event time
+processing time
+
+----
+time-based windows:
+tumbling window
+hopping window
+sliding window
+
+count-based window
+
+other:
+global window
+session window
+
+====================================
+forward proxy (client-side proxy, e.g. VPN)
+reverse proxy (server-side proxy, e.g. API gateway)
+
+----
+fan-out - one-to-many
+fan-in  - many-to-one
+
+----
+retry
+retry with exponential backoff
+retry with exponential backoff and jitter
+
+----
+TODO: consensus protocols, 2PC, 3PC, Paxos, Raft
+
+----
+the big 3 cloud platforms:
+Amazon Web Services (AWS)
+Microsoft Azure
+Google Cloud Platform (GCP)
